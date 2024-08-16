@@ -34,11 +34,70 @@ CampusBet aims to foster a sense of community and excitement around university s
 
 # 2. Interview Structures
 
+## Interview 1: Campus interactive map application
+
+## Interview 2: Los Andes ParkingApp
+
+## Interview 3: Access App
+
+## Interview 4: CampusBet
+
+
+
 # 3. Interview Summaries
 
-# 4. Situations Identification
+## Interview 1: Campus interactive map application
 
-# 5. Journey Map
+## Interview 2: Los Andes ParkingApp
+
+## Interview 3: Access App
+
+## Interview 4: CampusBet
+
+
+# 4. Situations' Identification
+
+## Interview 1: Campus interactive map application
+### Situation 1: 
+
+### Situation 2: 
+
+### Situation 3: 
+
+### Situation 4: 
+
+
+## Interview 2: Los Andes ParkingApp
+### Situation 1: 
+
+### Situation 2: 
+
+### Situation 3: 
+
+### Situation 4: 
+
+
+## Interview 3: Access App
+### Situation 1: 
+
+### Situation 2: 
+
+### Situation 3: 
+
+### Situation 4: 
+
+
+## Interview 4: CampusBet
+### Situation 1: 
+
+### Situation 2: 
+
+### Situation 3: 
+
+### Situation 4: 
+
+
+# 5. Journey Maps
 
 # 6. Brainstorming Process
 
