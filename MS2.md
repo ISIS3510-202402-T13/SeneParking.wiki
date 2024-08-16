@@ -87,6 +87,8 @@ R10: To gather ideas, expectations, and requirements for a potential parking app
 
 ## Interview 4: CampusBet
 
+[Questions](https://1drv.ms/t/s!ArGoqBOEYY1snqkVFuW91CigQC2xAA?e=Ib8YBH)
+
 [Audio of the interview](https://1drv.ms/u/s!ArGoqBOEYY1snqkSdQ9aqzG5KWZ1Bg?e=d1BWzu)
 
 [Transcript of the audio](https://1drv.ms/t/s!ArGoqBOEYY1snqkTo7q-2F6Nm5vShA?e=wRV2Cp)
