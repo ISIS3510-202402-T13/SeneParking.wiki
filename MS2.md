@@ -51,6 +51,12 @@ CampusBet aims to foster a sense of community and excitement around university s
 ### 5. **Would you use an app like this on a daily basis? If not, what would make it more appealing to you?**
    - **Purpose:** The goal of this question is to assess the user's likelihood of adopting the app as a regular part of their campus experience. It also seeks to identify potential barriers to daily use and gather suggestions for making the app more attractive. Understanding these factors can guide the app’s design and functionality, ensuring it meets user needs and encourages frequent use.
 
+### Follow-Up Questions:
+
+a) How did you initially learn to navigate campus?
+b) Are you claiming that knowing the shortest/easiest path is important to you?
+c) Which resources did you use in addition to the overhead campus photo?
+
 ## Interview 2: Los Andes ParkingApp
 
 Q1: Can you please tell us a little bit about yourself?\
