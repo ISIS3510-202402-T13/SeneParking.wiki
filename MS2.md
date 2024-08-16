@@ -35,11 +35,11 @@ CampusBet aims to foster a sense of community and excitement around university s
 # 2. Interview Structures
 
 ## Interview 1: Campus interactive map application
-### Q1: Can you please tell us a little bit about yourself?
-### R1: To get to know the interviewee, establish a connection, understand the stakeholder's background, and tailor the conversation.
+Q1: Can you please tell us a little bit about yourself?
+R1: To get to know the interviewee, establish a connection, understand the stakeholder's background, and tailor the conversation.
 
-### Q2: How many days a week to you look for a parking lot at Uniandes?
-### R2: To gauge the frequency of parking attempts and understand the stakeholder's usage patterns.
+Q2: How many days a week to you look for a parking lot at Uniandes?
+R2: To gauge the frequency of parking attempts and understand the stakeholder's usage patterns.
 
 ### Q3: Can you describe your typical experience when trying to park at Los Andes University?
 ### R3: To gather detailed, firsthand information about the stakeholder's parking experiences and pain points.
