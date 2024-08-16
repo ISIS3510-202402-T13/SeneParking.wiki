@@ -106,6 +106,8 @@ R10: To gather ideas, expectations, and requirements for a potential parking app
 
 ## Interview 1: Campus interactive map application
 
+[Edited interview audio: 5 minutes](https://drive.google.com/file/d/1sBgT-CatvLRAObNLo_vb0qedDtJSy_Bq/view?usp=sharing)
+
 [Full interview audio](https://drive.google.com/file/d/1R3QMbFceV-s4jipwlQ7aksBCFVfcQijF/view?usp=drive_link)
 
 ## Interview 2: Los Andes ParkingApp
