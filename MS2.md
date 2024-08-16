@@ -95,13 +95,13 @@ Purpose: The interview aimed to better understand the issue of low engagement in
 
 Key Points of the Summary:
 
-    - Current Participation: Gabriel participates in sports events, mainly soccer and esports, though not as much as he would like.
-    - Motivation: His primary motivation is his interest in a healthy lifestyle.
-    - Interest in the Platform: Gabriel would be willing to use a platform like CampusBet because he is interested in sports and believes that any additional tools surrounding this world would make it more interesting.
-    - Attractive Features: Gabriel considers information about players, teams, and scores to be attractive features. He also notes that Colombia lacks a strong university sports culture, unlike the United States, and that a platform like CampusBet could help build this culture.
-    - Shared Experience: He believes that CampusBet could create a more connected community around university sports, fostering greater participation and recognition for the university.
-    - Impact on Sports Performance: Gabriel thinks the platform would not only improve the experience for spectators but also for the players, making them feel more professional and excited.
-    - Increased Interest: Gabriel is convinced that a platform offering personalized bets and a social community would increase his interest in university sports.
+1. Current Participation: Gabriel participates in sports events, mainly soccer and esports, though not as much as he would like or as he used to.
+2. Motivation: His primary motivation is his interest in a healthy lifestyle.
+3. Interest in the Platform: Gabriel would be willing to use a platform like CampusBet because he is interested in sports and believes that any additional tools surrounding this world would make it more interesting and fun.
+4. Attractive Features: Gabriel considers information about players, teams, and scores to be attractive features. He also notes that Colombia lacks a strong university sports culture, unlike the United States, and that a platform like CampusBet could help build this culture.
+5. Shared Experience: He believes that CampusBet could create a more connected community or culture as he calls it, around university sports, fostering greater participation and recognition for the university.
+6. Impact on Sports Performance: Gabriel thinks the platform would not only improve the experience for spectators but also for the players, making them feel more professional and excited.
+7. Increased Interest: Gabriel is convinced that a platform offering personalized bets and a social community would increase his interest in university sports.
 
 # 4. Situations' Identification
 
