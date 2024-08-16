@@ -37,19 +37,19 @@ CampusBet aims to foster a sense of community and excitement around university s
 ## Interview 1: Campus interactive map application
 
 ### 1. **How familiar are you with navigating the campus?**
-   - **Purpose:** This question helps to gauge the interviewee's level of familiarity with the campus layout. Understanding their familiarity is crucial because it will help you determine whether they fall into the target user group for your app—typically, newcomers or less familiar individuals. If they are already very familiar, their feedback might focus more on advanced features, whereas someone unfamiliar might highlight more basic needs.
+   - **Purpose:** This question helps to gauge the interviewee's level of familiarity with the campus layout. Understanding their familiarity is crucial because it will help determine whether they fall into the target user group for the app—typically, newcomers or less familiar individuals. If they are already very familiar, their feedback might focus more on advanced features, whereas someone unfamiliar might highlight more basic needs.
 
 ### 2. **How important is it to you to know the best route to a location on campus? Why?**
-   - **Purpose:** This question seeks to uncover the significance of efficient navigation to the user. By asking this, you can understand the user's priorities and pain points related to getting around campus. Their response will indicate whether they value convenience, time-saving, or reducing stress, which can inform how essential certain features of your app, like real-time routing, are to potential users.
+   - **Purpose:** This question seeks to uncover the significance of efficient navigation to the user. By asking this, we can understand the user's priorities and pain points related to getting around campus. Their response will indicate whether they value convenience, time-saving, or reducing stress, which can inform how essential certain features of the app, like real-time routing, are to potential users.
 
 ### 3. **What resources (maps, apps, signs, asking others) do you currently use to navigate the campus? How effective are they?**
-   - **Purpose:** This question aims to identify the tools and methods the interviewee currently relies on to navigate the campus. By understanding the effectiveness of these resources, you can pinpoint the gaps and limitations in existing solutions. This information is vital for ensuring that your app addresses unmet needs and offers a superior experience compared to what is already available.
+   - **Purpose:** This question aims to identify the tools and methods the interviewee currently relies on to navigate the campus. By understanding the effectiveness of these resources, we can pinpoint the gaps and limitations in existing solutions. This information is vital for ensuring that the app addresses unmet needs and offers a superior experience compared to what is already available.
 
 ### 4. **Can you recall a time when you were late or inconvenienced because you couldn’t find a location on campus? How could an app have helped?**
-   - **Purpose:** This question helps you understand real-life scenarios where the user faced difficulties due to navigation issues. By asking for specific examples, you can gain insights into the situations where your app could provide the most value. It also allows you to empathize with the user's frustrations and design features that directly address these pain points.
+   - **Purpose:** This question helps us understand real-life scenarios where the user faced difficulties due to navigation issues. By asking for specific examples, we can gain insights into the situations where the app could provide the most value. It also allows us to empathize with the user's frustrations and design features that directly address these pain points.
 
 ### 5. **Would you use an app like this on a daily basis? If not, what would make it more appealing to you?**
-   - **Purpose:** The goal of this question is to assess the user's likelihood of adopting the app as a regular part of their campus experience. It also seeks to identify potential barriers to daily use and gather suggestions for making the app more attractive. Understanding these factors can guide your app’s design and functionality, ensuring it meets user needs and encourages frequent use.
+   - **Purpose:** The goal of this question is to assess the user's likelihood of adopting the app as a regular part of their campus experience. It also seeks to identify potential barriers to daily use and gather suggestions for making the app more attractive. Understanding these factors can guide the app’s design and functionality, ensuring it meets user needs and encourages frequent use.
 
 ## Interview 2: Los Andes ParkingApp
 
