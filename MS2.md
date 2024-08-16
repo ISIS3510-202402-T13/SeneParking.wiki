@@ -54,7 +54,9 @@ CampusBet aims to foster a sense of community and excitement around university s
 ### Follow-Up Questions:
 
 a) How did you initially learn to navigate campus?
+
 b) Are you claiming that knowing the shortest/easiest path is important to you?
+
 c) Which resources did you use in addition to the overhead campus photo?
 
 ## Interview 2: Los Andes ParkingApp
