@@ -1,5 +1,37 @@
 # 1. Chosen Problems
 
+## Problem 1: Campus interactive map application
+Newcomers to the campus usually have difficulties getting around it and knowing where to go to have lunch/coffee or finding nice places to study.
+An interactive map that includes these features, as well as being able to locate a building and/or showing the best way to get to it from the current location could really be helpful for them.
+
+## Problem 2: Los Andes ParkingApp
+It's well known that Los Andes University's parking lots are limited, all potential users (specially students), have to make long lines and wait tens of minutes for being able to park inside the only parking lot that this institution has. One of the biggest problems is not knowing when a parking lot is free, if are they full or what's the approximate time in line for getting a place to park.
+Knowing the actual situation, if the potential users of the parking lot could get real time information about the parking lot state,
+statistics about it or even make a reservation, lots of problems related with it could be solved.
+
+## Problem 3: Access App
+Having a disability represents a constant barrier for getting access to several services and facilities inside the Uniandes campus. Despite the several access points and protocols defined by the campus manager, it is hard for handicapped population to have knowledge of all this information and even more when you are a visitor.
+We propose an application that can lead people with disability to explore and learn routes they can use in order to move around campus. For example, if you are in the Aulas building and need to get to the SD building, the app must be able to show you the shortest and safest path for you taking in consideration your limitations.
+Users will have access to thorough descriptions of all the access points, elevators, ramps, etc, so they can identify them easily. Besides this, they could leave comments for the campus managers so they can enhance the experience for handicaps inside the campus.
+
+## Problem 4: CampusBet
+University sports events often lack engagement from the students community, and there are no platforms that allow for friendly, responsible betting within a controlled environment. Current sports betting apps do not cater specifically to university sports in Colombia, or the unique needs of university communities, potentially leading to lower participation and interest in these events.
+CampusBet is a mobile application designed to enhance student engagement in university sports by offering a tailored platform for responsible betting on university matches and friendly games. The app is focused on the Universidad de los Andes and other
+participating institutions, providing a unique and secure environment for sports enthusiasts to place bets, join betting poois, and create fantasy sports teams centered around university athletes.
+Some features are:
+1. University-Centric Betting:
+Focused exclusively on university sports, with customizable betting options and real-time updates.
+2. Social Betting Pools:
+Encourages community
+participation by allowing users to create and join pools with friends or fellow students.
+3. Fantasy Sports: Integrates a fantasy league where students can draft university athletes, fostering deeper engagement with sports events.
+4. Educational Resources:
+Provides information on responsible betting practices, ensuring that users are well-Informed
+5. Security and Compliance:
+Adheres to local gambling regulations with robust security measures to protect users and their data.
+CampusBet aims to foster a sense of community and excitement around university sports while promoting responsible gaming practices.
+
+
 # 2. Interview Structures
 
 # 3. Interview Summaries
