@@ -38,32 +38,32 @@ CampusBet aims to foster a sense of community and excitement around university s
 Q1: Can you please tell us a little bit about yourself?\
 R1: To get to know the interviewee, establish a connection, understand the stakeholder's background, and tailor the conversation.
 
-Q2: How many days a week to you look for a parking lot at Uniandes?\n
+Q2: How many days a week to you look for a parking lot at Uniandes?\
 R2: To gauge the frequency of parking attempts and understand the stakeholder's usage patterns.
 
-### Q3: Can you describe your typical experience when trying to park at Los Andes University?
-### R3: To gather detailed, firsthand information about the stakeholder's parking experiences and pain points.
+Q3: Can you describe your typical experience when trying to park at Los Andes University?\
+R3: To gather detailed, firsthand information about the stakeholder's parking experiences and pain points.
 
-### Q4: Have you ever parked at the Santodomingo building?
-### R4: To understand the stakeholder's familiarity with specific parking locations and potential alternatives.
+Q4: Have you ever parked at the Santodomingo building?\
+R4: To understand the stakeholder's familiarity with specific parking locations and potential alternatives.
 
-### Q5: How often do you encounter long lines or full parking lots?
-### R5: To quantify the frequency and severity of parking congestion and wait times.
+Q5: How often do you encounter long lines or full parking lots?\
+R5: To quantify the frequency and severity of parking congestion and wait times.
 
-### Q6: Have you noticed any differences in parking availability or congestion at different times of day or days of the week?
-### R6: To identify patterns, trends, or variations in parking demand and availability.
+Q6: Have you noticed any differences in parking availability or congestion at different times of day or days of the week?\
+R6: To identify patterns, trends, or variations in parking demand and availability.
 
-### Q7: How do you currently find out if parking is available or not? (e.g. social media, word of mouth, driving around)
-### R7: To understand existing methods for checking parking availability and their effectiveness.
+Q7: How do you currently find out if parking is available or not? (e.g. social media, word of mouth, driving around)\
+R7: To understand existing methods for checking parking availability and their effectiveness.
 
-### Q8: Are there any existing solutions or workarounds that you've found helpful (or not helpful)?
-### R8: To map current coping mechanisms and potential areas for improvement.
+Q8: Are there any existing solutions or workarounds that you've found helpful (or not helpful)?\
+R8: To map current coping mechanisms and potential areas for improvement.
 
-### Q9: Do you know of any digital solution for this problem such as a website or an app?
-### R9: To explore awareness of existing digital solutions and potential competition or inspirations.
+Q9: Do you know of any digital solution for this problem such as a website or an app?\
+R9: To explore awareness of existing digital solutions and potential competition or inspirations.
 
-### Q10: What features would you like to see in a parking app to help alleviate these issues? (e.g. real-time availability, reservations, wait time estimates)
-### R10: To gather ideas, expectations, and requirements for a potential parking app solution, directly from the stakeholder's perspective.
+Q10: What features would you like to see in a parking app to help alleviate these issues? (e.g. real-time availability, reservations, wait time estimates)\
+R10: To gather ideas, expectations, and requirements for a potential parking app solution, directly from the stakeholder's perspective.
 
 
 ## Interview 2: Los Andes ParkingApp
