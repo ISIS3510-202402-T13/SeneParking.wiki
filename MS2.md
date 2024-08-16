@@ -136,13 +136,30 @@ Key Points of the Summary:
 
 
 ## Interview 4: CampusBet
-### Situation 1: 
 
-### Situation 2: 
+### Situation 1: Limited Participation in University Sports
 
-### Situation 3: 
+What: Gabriel does not participate in as many sports events as he would like, despite his interest in a healthy lifestyle.
+How: A lack of time and the absence of a strong university sports culture are factors limiting his participation.
+Why: If there were a platform that made university sports more accessible and interesting, he and other students might be more motivated to participate.
 
-### Situation 4: 
+Situation 2: Lack of University Sports Culture in Colombia
+
+What: Gabriel notes that Colombia does not have a strong university sports culture compared to countries like the United States.
+How: This results in less interest and participation in university sports events.
+Why: A platform like CampusBet could help create and strengthen this culture by making university sports more visible and exciting.
+
+Situation 3: Interest in Sports Information and Statistics
+
+What: Gabriel expresses interest in obtaining more information about university teams, their players, and match results.
+How: The lack of access to this information currently limits his interest and participation in sports events.
+Why: CampusBet could provide this information in a centralized way, increasing students' interest in university sports.
+
+Situation 4: Need for a Sports Community
+
+What: Gabriel believes that a platform allowing interaction among students who support the same teams could foster a sense of community.
+How: Currently, there is no platform that meaningfully connects students around university sports.
+Why: CampusBet could be the means to build a more united community around sports, which could also improve team performance by boosting morale and support.
 
 
 # 5. Journey Maps
