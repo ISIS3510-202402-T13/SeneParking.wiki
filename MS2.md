@@ -59,6 +59,8 @@ b) Are you claiming that knowing the shortest/easiest path is important to you?
 
 c) Which resources did you use in addition to the overhead campus photo?
 
+These follow-up questions are used to gain a bit of insight on any answers the interviewee might give, after gaining a bit of context on their specific situation via the main questions.
+
 ## Interview 2: Los Andes ParkingApp
 
 Q1: Can you please tell us a little bit about yourself?\
