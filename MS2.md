@@ -35,6 +35,9 @@ CampusBet aims to foster a sense of community and excitement around university s
 # 2. Interview Structures
 
 ## Interview 1: Campus interactive map application
+
+## Interview 2: Los Andes ParkingApp
+
 Q1: Can you please tell us a little bit about yourself?\
 R1: To get to know the interviewee, establish a connection, understand the stakeholder's background, and tailor the conversation.
 
@@ -64,9 +67,6 @@ R9: To explore awareness of existing digital solutions and potential competition
 
 Q10: What features would you like to see in a parking app to help alleviate these issues? (e.g. real-time availability, reservations, wait time estimates)\
 R10: To gather ideas, expectations, and requirements for a potential parking app solution, directly from the stakeholder's perspective.
-
-
-## Interview 2: Los Andes ParkingApp
 
 ## Interview 3: Access App
 
