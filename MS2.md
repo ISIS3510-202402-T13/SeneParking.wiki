@@ -282,13 +282,30 @@ Purpose: The interview aimed to better understand the issue of low engagement in
 
 
 ## Interview 3: Food Waste App
-### Situation 1: 
+### Situation 1: Uncertainty About Surplus Food Availability
+- **What?** Students are unsure when surplus food is available on campus.
+- **How?** There's no notification system or real-time updates about leftover food, leaving students uninformed.
+- **Why?** Lack of timely information discourages students from utilizing available surplus food, leading to missed opportunities for both saving money and reducing food waste.
+- **Who?** Students who rely on campus food services, especially those looking to save money on meals.
 
-### Situation 2: 
+### Situation 2: Inflexible Pickup Times
+- **What?** Students face difficulties in picking up surplus food due to rigid or inconvenient pickup schedules.
+- **How?** The system used by students requires them to pick up food within a narrow time window, often resulting in long waits or missed opportunities.
+- **Why?** Inflexible pickup times make it hard for students with busy or unpredictable schedules to take advantage of the surplus food, leading to potential food waste.
+- **Who?** Students with varied schedules, particularly those balancing classes, part-time jobs, and other commitments.
 
-### Situation 3: 
+### Situation 3: Lack of ability to notify in dietary restrictions
+- **What?** Students receive surplus food items that may not align with their dietary preferences.
+- **How?** The current system provides pre-packed food bundles without allowing students to choose specific items.
+- **Why?** Receiving unwanted food items leads to additional waste as students may not use all the food they receive.
+- **Who?** Students with dietary restrictions, specific preferences, or allergies.
 
-### Situation 4: 
+### Situation 4: Limited Awareness of the App’s Benefits
+- **What?** Students are unaware of the potential benefits of using the food waste reduction initiatives.
+- **How?** Already-existing initiatives lack clear communication about their features, such as discounts, loyalty rewards, or the environmental impact of reducing food waste.
+- **Why?** Without understanding the full range of benefits, students may be less motivated to use the app regularly, reducing its effectiveness in tackling food waste.
+- **Who?** All students on campus, especially those who are price-sensitive or interested in sustainability.
+
 
 
 ## Interview 4: CampusBet
