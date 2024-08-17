@@ -299,6 +299,9 @@ Purpose: The interview aimed to better understand the issue of low engagement in
 # 5. Journey Maps
 
 # 6. Brainstorming Process
+![Imagen de WhatsApp 2024-08-14 a las 09 48 59_01488735](https://github.com/user-attachments/assets/6f04ebc6-03c7-4906-acde-53f349de5fc3)
+![Imagen de WhatsApp 2024-08-14 a las 09 48 59_980317b2](https://github.com/user-attachments/assets/951cc166-0a55-495f-86c0-3c18d4302003)
+![Imagen de WhatsApp 2024-08-14 a las 09 48 59_aebf13dd](https://github.com/user-attachments/assets/c76f41d4-4071-49bf-a664-d632c3dfeee9)
 
 ## Context and Methodology
 As part of a Mobile Applications development class following the Design Thinking methodology, a comprehensive brainstorming session was conducted to generate ideas for three identified problems: campus navigation, parking at Universidad de los Andes, and lack of interest in university sports. This ideation phase followed the empathize and define stages of the Design Thinking process.
