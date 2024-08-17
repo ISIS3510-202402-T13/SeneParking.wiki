@@ -318,6 +318,8 @@ Purpose: The interview aimed to better understand the issue of low engagement in
 
 - **Why**: If there were a platform that made university sports more accessible and interesting, he and other students might be more motivated to participate.
 
+- **Who**: Gabriel and other students at Universidad de los Andes.
+
 ### Situation 2: Lack of University Sports Culture in Colombia
 
 - **What**: Gabriel notes that Colombia does not have a strong university sports culture compared to countries like the United States.
@@ -325,6 +327,8 @@ Purpose: The interview aimed to better understand the issue of low engagement in
 - **How**: This results in less interest and participation in university sports events.
 
 - **Why**: A platform like CampusBet could help create and strengthen this culture by making university sports more visible and exciting.
+
+- **Who**: Gabriel and the broader university community in Colombia.
 
 ### Situation 3: Interest in Sports Information and Statistics
 
@@ -334,6 +338,8 @@ Purpose: The interview aimed to better understand the issue of low engagement in
 
 - **Why**: CampusBet could provide this information in a centralized way, increasing students' interest in university sports.
 
+- **Who**: Gabriel and other students interested in university sports.
+
 ### Situation 4: Need for a Sports Community
 
 - **What**: Gabriel believes that a platform allowing interaction among students who support the same teams could foster a sense of community.
@@ -341,6 +347,8 @@ Purpose: The interview aimed to better understand the issue of low engagement in
 - **How**: Currently, there is no platform that meaningfully connects students around university sports.
 
 - **Why**: CampusBet could be the means to build a more united community around sports, which could also improve team performance by boosting morale and support.
+
+- **Who**: Gabriel and students who support university sports teams.
 
 
 # 5. Journey Maps
