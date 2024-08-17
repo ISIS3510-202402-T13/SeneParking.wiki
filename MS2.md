@@ -118,11 +118,13 @@ R10: To gather ideas, expectations, and requirements for a potential parking app
 ### 1. General Curiosity
 **Question**:
 "Do you regularly participate in sports events at Universidad de los Andes? Why or why not?"
+
 **Purpose**:
 To understand the interviewee's current level of engagement with university sports and the underlying reasons for their participation or lack thereof.
 
 **Question**:
 "What would motivate you to participate more in these events?"
+
 **Purpose**:
 To identify potential factors that could increase the interviewee's engagement in university sports, providing insights into what motivates students.
 
@@ -130,11 +132,13 @@ To identify potential factors that could increase the interviewee's engagement i
 
 **Question**:
 "If there were a betting platform focused on university sports, do you think you would use it? Why?"
+
 **Purpose**:
 To gauge the interviewee’s interest in a university sports betting platform and understand the reasons behind their potential engagement with such a platform.
 
 **Question**:
 "What features do you think would be most attractive in an app like CampusBet?"
+
 **Purpose**:
 To explore which features the interviewee finds appealing in a university sports betting platform, helping to tailor the app to student preferences.
 
@@ -142,11 +146,13 @@ To explore which features the interviewee finds appealing in a university sports
 
 **Question**:
 "You mentioned that you don’t/do participate much in sports events. What kind of incentive could change that for you?"
+
 **Purpose**:
 To delve deeper into the interviewee’s reasons for limited participation and identify specific incentives that could increase engagement.
 
 **Question**:
 "If you use a betting platform, who would you like to share this experience with?"
+
 **Purpose**:
 To understand the social dynamics and potential community-building aspects of a betting platform, identifying who the interviewee might want to engage with through the app.
 
@@ -154,6 +160,7 @@ To understand the social dynamics and potential community-building aspects of a 
 
 **Question**:
 "So, if CampusBet offered personalized bets and a social community, would that increase your interest in university sports? Is that correct?"
+
 **Purpose**:
 To confirm the interviewee’s interest in the platform’s key features and ensure that these aspects align with their needs and preferences.
 
@@ -161,6 +168,7 @@ To confirm the interviewee’s interest in the platform’s key features and ens
 
 **Question**:
 "Do you think the lack of a platform like CampusBet is one of the reasons people don’t engage much in university sports?"
+
 **Purpose**:
 To challenge the interviewee’s perspective and encourage them to consider whether the absence of such a platform contributes to the low engagement in university sports.
 
@@ -185,7 +193,7 @@ Purpose: This interview had the purpose of better understanding the difficulties
 
 ## Interview 4: CampusBet
 
-Interviewer: Carlos Monroy, developer of CampusBet.
+Interviewer: Carlos Monroy.
 
 Interviewee: Gabriel, student at Universidad de los Andes.
 
@@ -248,25 +256,33 @@ Purpose: The interview aimed to better understand the issue of low engagement in
 ### Situation 1: Limited Participation in University Sports
 
 **What**: Gabriel does not participate in as many sports events as he would like, despite his interest in a healthy lifestyle.
+
 **How**: A lack of time and the absence of a strong university sports culture are factors limiting his participation.
+
 **Why**: If there were a platform that made university sports more accessible and interesting, he and other students might be more motivated to participate.
 
 ### Situation 2: Lack of University Sports Culture in Colombia
 
 **What**: Gabriel notes that Colombia does not have a strong university sports culture compared to countries like the United States.
+
 **How**: This results in less interest and participation in university sports events.
+
 **Why**: A platform like CampusBet could help create and strengthen this culture by making university sports more visible and exciting.
 
 ### Situation 3: Interest in Sports Information and Statistics
 
 **What**: Gabriel expresses interest in obtaining more information about university teams, their players, and match results.
+
 **How**: The lack of access to this information currently limits his interest and participation in sports events.
+
 **Why**: CampusBet could provide this information in a centralized way, increasing students' interest in university sports.
 
 ### Situation 4: Need for a Sports Community
 
 **What**: Gabriel believes that a platform allowing interaction among students who support the same teams could foster a sense of community.
+
 **How**: Currently, there is no platform that meaningfully connects students around university sports.
+
 **Why**: CampusBet could be the means to build a more united community around sports, which could also improve team performance by boosting morale and support.
 
 
