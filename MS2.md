@@ -300,4 +300,16 @@ Purpose: The interview aimed to better understand the issue of low engagement in
 
 # 6. Brainstorming Process
 
+## Context and Methodology
+As part of a Mobile Applications development class following the Design Thinking methodology, a comprehensive brainstorming session was conducted to generate ideas for three identified problems: campus navigation, parking at Universidad de los Andes, and lack of interest in university sports. This ideation phase followed the empathize and define stages of the Design Thinking process.
+
+The brainstorming session took place in a classroom setting, with students working collaboratively. The methodology emphasized quantity over quality of ideas, using post-it notes to record thoughts quickly and visibly. Participants were encouraged to generate as many solutions as possible without initial judgment, fostering a creative and open environment. This non-judgmental approach allowed for a wide range of ideas to emerge, with evaluation deferred until after the ideation phase.
+
+## Ideas Generated and Problem Focus
+For the campus navigation problem, ideas ranged from interactive maps and points of interest to more advanced concepts like shortest path algorithms and camera-assisted navigation. The parking issue at Universidad de los Andes generated solutions such as real-time availability information, integration with official and external parking lots, and features like in-app payments and spot reservations. To address the lack of interest in university sports, suggestions included developing a platform for player stats, match schedules, and even a betting feature.
+After the initial divergent thinking phase, the group converged on the parking problem at Universidad de los Andes as their primary focus. This led to the conceptualization of the SenePArking app, aiming to address the difficulties students face with parking. The app concept incorporates many of the brainstormed ideas, including real-time availability, booking, and payment features.
+
+## Outcome and Next Steps
+While the parking solution became the main focus, there remains interest in exploring the campus navigation problem further, highlighting the iterative nature of the Design Thinking process. This approach demonstrates how brainstorming within the Design Thinking framework can lead to innovative, user-focused solutions while remaining open to future iterations and improvements.
+
 # 7. Prototype
