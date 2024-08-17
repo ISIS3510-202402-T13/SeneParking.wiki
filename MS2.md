@@ -115,11 +115,54 @@ R10: To gather ideas, expectations, and requirements for a potential parking app
 
 ## Interview 4: CampusBet
 
-[Questions](https://1drv.ms/t/s!ArGoqBOEYY1snqkVFuW91CigQC2xAA?e=Ib8YBH)
+### 1. General Curiosity
+**Question**:
+"Do you regularly participate in sports events at Universidad de los Andes? Why or why not?"
+**Purpose**:
+To understand the interviewee's current level of engagement with university sports and the underlying reasons for their participation or lack thereof.
 
-[Audio of the interview](https://1drv.ms/u/s!ArGoqBOEYY1snqkSdQ9aqzG5KWZ1Bg?e=d1BWzu)
+**Question**:
+"What would motivate you to participate more in these events?"
+**Purpose**:
+To identify potential factors that could increase the interviewee's engagement in university sports, providing insights into what motivates students.
 
-[Transcript of the audio](https://1drv.ms/t/s!ArGoqBOEYY1snqkTo7q-2F6Nm5vShA?e=wRV2Cp)
+### 2. Focused Curiosity
+
+**Question**:
+"If there were a betting platform focused on university sports, do you think you would use it? Why?"
+**Purpose**:
+To gauge the interviewee’s interest in a university sports betting platform and understand the reasons behind their potential engagement with such a platform.
+
+**Question**:
+"What features do you think would be most attractive in an app like CampusBet?"
+**Purpose**:
+To explore which features the interviewee finds appealing in a university sports betting platform, helping to tailor the app to student preferences.
+
+### 3. Probing Questions
+
+**Question**:
+"You mentioned that you don’t/do participate much in sports events. What kind of incentive could change that for you?"
+**Purpose**:
+To delve deeper into the interviewee’s reasons for limited participation and identify specific incentives that could increase engagement.
+
+**Question**:
+"If you use a betting platform, who would you like to share this experience with?"
+**Purpose**:
+To understand the social dynamics and potential community-building aspects of a betting platform, identifying who the interviewee might want to engage with through the app.
+
+### 4. Checking Question
+
+**Question**:
+"So, if CampusBet offered personalized bets and a social community, would that increase your interest in university sports? Is that correct?"
+**Purpose**:
+To confirm the interviewee’s interest in the platform’s key features and ensure that these aspects align with their needs and preferences.
+
+### 5. Confrontational Curiosity
+
+**Question**:
+"Do you think the lack of a platform like CampusBet is one of the reasons people don’t engage much in university sports?"
+**Purpose**:
+To challenge the interviewee’s perspective and encourage them to consider whether the absence of such a platform contributes to the low engagement in university sports.
 
 
 # 3. Interview Summaries
@@ -148,15 +191,9 @@ Interviewee: Gabriel, student at Universidad de los Andes.
 
 Purpose: The interview aimed to better understand the issue of low engagement in university sports and explore how a platform like CampusBet could help improve this situation.
 
-Key Points of the Summary:
+[Audio of the interview](https://1drv.ms/u/s!ArGoqBOEYY1snqkSdQ9aqzG5KWZ1Bg?e=d1BWzu)
 
-1. Current Participation: Gabriel participates in sports events, mainly soccer and esports, though not as much as he would like or as he used to.
-2. Motivation: His primary motivation is his interest in a healthy lifestyle.
-3. Interest in the Platform: Gabriel would be willing to use a platform like CampusBet because he is interested in sports and believes that any additional tools surrounding this world would make it more interesting and fun.
-4. Attractive Features: Gabriel considers information about players, teams, and scores to be attractive features. He also notes that Colombia lacks a strong university sports culture, unlike the United States, and that a platform like CampusBet could help build this culture.
-5. Shared Experience: He believes that CampusBet could create a more connected community or culture as he calls it, around university sports, fostering greater participation and recognition for the university.
-6. Impact on Sports Performance: Gabriel thinks the platform would not only improve the experience for spectators but also for the players, making them feel more professional and excited.
-7. Increased Interest: Gabriel is convinced that a platform offering personalized bets and a social community would increase his interest in university sports.
+[Transcript of the audio](https://1drv.ms/t/s!ArGoqBOEYY1snqkTo7q-2F6Nm5vShA?e=wRV2Cp)
 
 # 4. Situations' Identification
 
