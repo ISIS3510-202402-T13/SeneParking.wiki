@@ -112,6 +112,12 @@ R10: To gather ideas, expectations, and requirements for a potential parking app
 
 [Full interview audio](https://drive.google.com/file/d/1R3QMbFceV-s4jipwlQ7aksBCFVfcQijF/view?usp=drive_link)
 
+Interviewer: Juan Pablo Hernández T.
+
+Interviewee: Isabella Hernández, 3rd semester student at Uniandes.
+
+Purpose: This interview had the purpose of better understanding the difficulties of navigating the campus, especially as a newcomer, and the possibility of alleviating this issue with the use of an app.
+
 ## Interview 2: Los Andes ParkingApp
 
 ## Interview 3: Access App
