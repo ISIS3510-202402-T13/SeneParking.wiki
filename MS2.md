@@ -356,5 +356,5 @@ After the initial divergent thinking phase, the group converged on the parking p
 While the parking solution became the main focus, there remains interest in exploring the campus navigation problem further, highlighting the iterative nature of the Design Thinking process. This approach demonstrates how brainstorming within the Design Thinking framework can lead to innovative, user-focused solutions while remaining open to future iterations and improvements.
 
 # 7. Prototype
-##[Link to Figma](https://www.figma.com/design/kLOryCRhnUDhjn3xJPx2qU/M%C3%B3viles?node-id=1-3&t=b0TK9aKyQLlJkODv-1)
-##[Link to the video](https://youtu.be/CkQ7tkKNHpo)
+* [Link to Figma](https://www.figma.com/design/kLOryCRhnUDhjn3xJPx2qU/M%C3%B3viles?node-id=1-3&t=b0TK9aKyQLlJkODv-1)
+* [Link to the video](https://youtu.be/CkQ7tkKNHpo)
