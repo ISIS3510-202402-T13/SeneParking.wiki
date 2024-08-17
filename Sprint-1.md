@@ -2,4 +2,4 @@ Sprint 1 marks the beginning of our project, where we focus on laying the ground
 
 For detailed documentation and deliverables, please refer to the following item list:
 
-* [MS2 Deliverable](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/MS2).
+* [MS2 Deliverable](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/MS2)
