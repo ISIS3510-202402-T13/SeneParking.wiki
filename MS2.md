@@ -321,7 +321,7 @@ Purpose: The interview aimed to better understand the issue of low engagement in
 
 ## Campus Parking
 
-![Journey Map - Campus Parking](https://github.com/user-attachments/assets/b0d32474-1e5a-4b7d-aa8c-1cf32c3af4c2)
+![Journey Map - Campus Parking](https://github.com/user-attachments/assets/e51c2c44-6ab1-488b-adbc-7e891bd529fb)
 
 # 6. Brainstorming Process
 ![Imagen de WhatsApp 2024-08-14 a las 09 48 59_01488735](https://github.com/user-attachments/assets/6f04ebc6-03c7-4906-acde-53f349de5fc3)
