@@ -242,13 +242,30 @@ Purpose: The interview aimed to better understand the issue of low engagement in
 - **Who?** New students, visitors, or anyone unfamiliar with the dining facilities on campus.
 
 ## Interview 2: Los Andes ParkingApp
-### Situation 1: 
+### Situation 1: Uncertainty about Parking Availability
+- **What?** Students are unsure whether there are available parking spots on campus.
+- **How?** There's no real-time information system about parking availability, leading students to assume the parking is full.
+- **Why?** Lack of information discourages students from even attempting to park on campus, potentially missing out on available spots.
+- **Who?** Students who drive to campus, particularly those with tight schedules or coming from far away.
 
-### Situation 2: 
+### Situation 2: Long Waiting Times for Parking
+- **What?** Students spend excessive time waiting in line to park their cars.
+- **How?** The current parking system doesn't manage inflow efficiently, resulting in long queues.
+- **Why?** Extended waiting times cause students to be late for classes, affecting their academic performance and stress levels.
+- **Who?** All students who drive to campus, especially those with classes early in the day or during peak hours.
 
-### Situation 3: 
+### Situation 3: High Parking Costs
 
-### Situation 4: 
+- **What?** Students find the parking fees at Universidad de los Andes too expensive.
+- **How?** The current pricing model may involve high daily rates or inflexible payment options.
+- **Why?** High costs discourage regular use of campus parking, pushing students to seek alternatives that may be less convenient or safe.
+- **Who?** Students from various economic backgrounds, particularly those who need to drive to campus frequently.
+
+### Situation 4: Inconvenient Payment Process
+- **What?** Students find the current parking payment system inconvenient.
+- **How?** The payment process might involve cash transactions or require students to visit a specific location to pay.
+- **Why?** An inconvenient payment process adds time and stress to the parking experience, discouraging use of campus parking facilities.
+- **Who?** All students who use campus parking, especially those with busy schedules or who prefer digital payment methods.
 
 
 ## Interview 3: Food Waste App
