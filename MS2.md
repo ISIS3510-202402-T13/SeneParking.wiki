@@ -189,6 +189,16 @@ Purpose: This interview had the purpose of better understanding the difficulties
 
 ## Interview 2: Los Andes ParkingApp
 
+[Edited interview audio: 5 minutes](https://uniandes-my.sharepoint.com/:u:/g/personal/p_pastranav_uniandes_edu_co/EaKPi0LqfINBheaUSRB6K9YBmSKhbMUE8AsIiFJoFMxhRA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=rZGlkO)
+
+[Full interview audio](https://uniandes-my.sharepoint.com/:u:/g/personal/p_pastranav_uniandes_edu_co/EUr-3CqZWrNGqWwDOVxuNkQBGHMJFFPih-6IyW9-TVGY5A?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=xkgIPc)
+
+Interviewer: PabloPastrana
+
+Interviewee: Laura Pastrana, 7th semester Architecture student at Uniandes.
+
+Purpose: Have a better understanding of the pain points of students who try to park at the official parking lot of the Universidad de Los Andes, and empathize with them in order to dilucidate some ideas for the brainstorming process.
+
 ## Interview 3: Food Waste App
 
 ## Interview 4: CampusBet
