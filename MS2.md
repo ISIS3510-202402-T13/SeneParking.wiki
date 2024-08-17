@@ -119,13 +119,13 @@ These follow-up questions are used to gain a bit of insight on any answers the i
 **Question**:
 "Do you regularly participate in sports events at Universidad de los Andes? Why or why not?"
 
-**Purpose**:
+- **Purpose**:
 To understand the interviewee's current level of engagement with university sports and the underlying reasons for their participation or lack thereof.
 
 **Question**:
 "What would motivate you to participate more in these events?"
 
-**Purpose**:
+- **Purpose**:
 To identify potential factors that could increase the interviewee's engagement in university sports, providing insights into what motivates students.
 
 ### 2. Focused Curiosity
@@ -133,13 +133,13 @@ To identify potential factors that could increase the interviewee's engagement i
 **Question**:
 "If there were a betting platform focused on university sports, do you think you would use it? Why?"
 
-**Purpose**:
+- **Purpose**:
 To gauge the interviewee’s interest in a university sports betting platform and understand the reasons behind their potential engagement with such a platform.
 
 **Question**:
 "What features do you think would be most attractive in an app like CampusBet?"
 
-**Purpose**:
+- **Purpose**:
 To explore which features the interviewee finds appealing in a university sports betting platform, helping to tailor the app to student preferences.
 
 ### 3. Probing Questions
@@ -147,13 +147,13 @@ To explore which features the interviewee finds appealing in a university sports
 **Question**:
 "You mentioned that you don’t/do participate much in sports events. What kind of incentive could change that for you?"
 
-**Purpose**:
+- **Purpose**:
 To delve deeper into the interviewee’s reasons for limited participation and identify specific incentives that could increase engagement.
 
 **Question**:
 "If you use a betting platform, who would you like to share this experience with?"
 
-**Purpose**:
+- **Purpose**:
 To understand the social dynamics and potential community-building aspects of a betting platform, identifying who the interviewee might want to engage with through the app.
 
 ### 4. Checking Question
@@ -161,7 +161,7 @@ To understand the social dynamics and potential community-building aspects of a 
 **Question**:
 "So, if CampusBet offered personalized bets and a social community, would that increase your interest in university sports? Is that correct?"
 
-**Purpose**:
+- **Purpose**:
 To confirm the interviewee’s interest in the platform’s key features and ensure that these aspects align with their needs and preferences.
 
 ### 5. Confrontational Curiosity
@@ -169,7 +169,7 @@ To confirm the interviewee’s interest in the platform’s key features and ens
 **Question**:
 "Do you think the lack of a platform like CampusBet is one of the reasons people don’t engage much in university sports?"
 
-**Purpose**:
+- **Purpose**:
 To challenge the interviewee’s perspective and encourage them to consider whether the absence of such a platform contributes to the low engagement in university sports.
 
 
