@@ -357,11 +357,11 @@ The journey maps were constructed for the two ideas that were deemed the most vi
 
 ## Campus Navigation
 
-![Journey Map - Campus Navigation](https://github.com/user-attachments/assets/a2d8ef9e-59ec-4a63-8fd3-d2630837a218)
+![Journey Map - Campus Navigation](https://github.com/user-attachments/assets/6ada88fe-2e42-45b3-b297-994ae71d09ec)
 
 ## Campus Parking
 
-![Journey Map - Campus Parking](https://github.com/user-attachments/assets/e51c2c44-6ab1-488b-adbc-7e891bd529fb)
+![Journey Map - Campus Parking](https://github.com/user-attachments/assets/15b3dab3-50ae-443d-92de-911c221e8f90)
 
 # 6. Brainstorming Process
 ![Imagen de WhatsApp 2024-08-14 a las 09 48 59_01488735](https://github.com/user-attachments/assets/6f04ebc6-03c7-4906-acde-53f349de5fc3)
