@@ -143,14 +143,30 @@ Key Points of the Summary:
 # 4. Situations' Identification
 
 ## Interview 1: Campus interactive map application
-### Situation 1: 
 
-### Situation 2: 
+### Situation 1: Difficulty Finding a Specific Building
+- **What?** A student is struggling to locate a specific building on campus.
+- **How?** The student relies on asking others for directions or using a static map, which may not always be accurate or clear.
+- **Why?** The student is unfamiliar with the campus layout and has a limited amount of time to reach the building.
+- **Who?** New students, visitors, or anyone unfamiliar with the campus.
 
-### Situation 3: 
+### Situation 2: Lack of Information on Study Spots
+- **What?** A student is looking for a quiet place to study.
+- **How?** The student wanders around the campus or asks for recommendations, often wasting time and effort.
+- **Why?** The student is unaware of the best study spots on campus and needs a convenient way to find them.
+- **Who?** Students who are new to the campus or those who are not aware of all available study areas.
 
-### Situation 4: 
+### Situation 3: Being Late Due to Navigation Issues
+- **What?** A student arrives late to class because they couldn’t find the correct building or room.
+- **How?** The student misinterpreted the directions or was misled by outdated or confusing signs.
+- **Why?** The campus layout is complex, and the current navigation tools are not sufficient for quick and accurate directions.
+- **Who?** Students under time pressure, especially during the first few weeks of a new semester.
 
+### Situation 4: Difficulty Locating Places to Eat
+- **What?** A student wants to find a place to eat that is nearby and suits their preferences.
+- **How?** The student might use a generic map app, which doesn’t highlight dining options or doesn’t provide real-time data on availability.
+- **Why?** The student is unfamiliar with the campus dining options and needs quick access to this information during breaks.
+- **Who?** New students, visitors, or anyone unfamiliar with the dining facilities on campus.
 
 ## Interview 2: Los Andes ParkingApp
 ### Situation 1: 
