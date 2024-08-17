@@ -9,10 +9,8 @@ It's well known that Los Andes University's parking lots are limited, all potent
 Knowing the actual situation, if the potential users of the parking lot could get real time information about the parking lot state,
 statistics about it or even make a reservation, lots of problems related with it could be solved.
 
-## Problem 3: Access App
-Having a disability represents a constant barrier for getting access to several services and facilities inside the Uniandes campus. Despite the several access points and protocols defined by the campus manager, it is hard for handicapped population to have knowledge of all this information and even more when you are a visitor.
-We propose an application that can lead people with disability to explore and learn routes they can use in order to move around campus. For example, if you are in the Aulas building and need to get to the SD building, the app must be able to show you the shortest and safest path for you taking in consideration your limitations.
-Users will have access to thorough descriptions of all the access points, elevators, ramps, etc, so they can identify them easily. Besides this, they could leave comments for the campus managers so they can enhance the experience for handicaps inside the campus.
+## Problem 3: Food Waste App
+Food waste is a major problem and one of the main sources of waste. Businesses in the food industry often produce more than they need to meet customer demand. To address this issue, there are two solutions that can be implemented. One is to change the business model to one where food is only prepared once an order is placed. The other solution is to sell or give away excess food. An app can be used to connect nearby consumers with businesses that have leftover food. This allows customers to "rescue" the food and prevents it from going to waste. The app can also help users find nearby shops, such as restaurants, cafes, and bakeries. While there may not be discounts on the food, the service is still developing and the concept of rescuing food is still meaningful.
 
 ## Problem 4: CampusBet
 University sports events often lack engagement from the students community, and there are no platforms that allow for friendly, responsible betting within a controlled environment. Current sports betting apps do not cater specifically to university sports in Colombia, or the unique needs of university communities, potentially leading to lower participation and interest in these events.
@@ -93,7 +91,27 @@ R9: To explore awareness of existing digital solutions and potential competition
 Q10: What features would you like to see in a parking app to help alleviate these issues? (e.g. real-time availability, reservations, wait time estimates)\
 R10: To gather ideas, expectations, and requirements for a potential parking app solution, directly from the stakeholder's perspective.
 
-## Interview 3: Access App
+## Interview 3: Food Waste App
+### **1. How often do you notice surplus food at campus businesses, and what typically happens to it?**
+  - **Purpose:** This question aims to gather insights about the frequency and visibility of surplus food on campus. It helps identify the scale of the problem and whether students are aware of it. Understanding what typically happens to the surplus also provides context on current practices and potential opportunities for improvement.
+
+### **2. How do you currently handle situations where you have leftover food or see surplus food available on campus? Would you be interested in a service that allows you to purchase this surplus at a discount?**
+  - **Purpose:** This question is designed to explore current behaviors and solutions students use to deal with surplus food. It also tests the appeal of a potential solution (a service to purchase surplus food), which helps in assessing the demand for such a service and understanding user openness to new approaches.
+
+### **3. What features would you find most valuable in an app designed to help reduce food waste on campus? (e.g., notifications about available surplus, easy payment options, pickup time flexibility)**
+  - **Purpose:** This question seeks to identify the key functionalities that would make the app user-friendly and effective. By understanding the features that users value most, designers can prioritize these in the app’s development to ensure it meets user needs and expectations.
+
+### **4. What would motivate you to use an app like this regularly? Are there specific incentives (like discounts, loyalty rewards, or environmental impact tracking) that would encourage your participation?**
+  - **Purpose:** This question focuses on uncovering the drivers of user engagement and sustained usage. By identifying what motivates users, designers can incorporate elements that increase user retention and encourage regular interaction with the app.
+
+### **5. How likely are you to purchase discounted food from campus outlets if it’s close to expiration?**
+  - **Purpose:** This question assesses the likelihood of students engaging with the service, especially when it involves food that is close to expiration. It helps gauge potential user concerns and acceptance levels, which are critical for understanding the app's market viability.
+
+### **6. How do you think this app could benefit both students and campus businesses?**
+  - **Purpose:** This question explores the perceived value of the app for both students and campus businesses. Understanding the benefits from multiple perspectives helps ensure that the solution is mutually beneficial, thereby increasing its chances of adoption and success.
+
+### **7. What challenges or concerns do you think might arise with an app like this? How could these challenges be addressed to ensure the app's success on your campus?**
+  - **Purpose:** This question is intended to surface potential obstacles and user concerns that could hinder the app’s effectiveness. By identifying these challenges early, designers can proactively address them in the design process, leading to a more robust and user-centered solution.
 
 ## Interview 4: CampusBet
 
@@ -120,7 +138,7 @@ Purpose: This interview had the purpose of better understanding the difficulties
 
 ## Interview 2: Los Andes ParkingApp
 
-## Interview 3: Access App
+## Interview 3: Food Waste App
 
 ## Interview 4: CampusBet
 
@@ -178,7 +196,7 @@ Key Points of the Summary:
 ### Situation 4: 
 
 
-## Interview 3: Access App
+## Interview 3: Food Waste App
 ### Situation 1: 
 
 ### Situation 2: 
