@@ -34,19 +34,19 @@ CampusBet aims to foster a sense of community and excitement around university s
 
 ## Interview 1: Campus interactive map application
 
-### 1. **How familiar are you with navigating the campus?**
+### 1. **How familiar are you with navigating the campus?** (General Curiosity)
    - **Purpose:** This question helps to gauge the interviewee's level of familiarity with the campus layout. Understanding their familiarity is crucial because it will help determine whether they fall into the target user group for the app—typically, newcomers or less familiar individuals. If they are already very familiar, their feedback might focus more on advanced features, whereas someone unfamiliar might highlight more basic needs.
 
-### 2. **How important is it to you to know the best route to a location on campus? Why?**
+### 2. **How important is it to you to know the best route to a location on campus? Why?** (Focused Curiosity)
    - **Purpose:** This question seeks to uncover the significance of efficient navigation to the user. By asking this, we can understand the user's priorities and pain points related to getting around campus. Their response will indicate whether they value convenience, time-saving, or reducing stress, which can inform how essential certain features of the app, like real-time routing, are to potential users.
 
-### 3. **What resources (maps, apps, signs, asking others) do you currently use to navigate the campus? How effective are they?**
+### 3. **What resources (maps, apps, signs, asking others) do you currently use to navigate the campus? How effective are they?** (Probing)
    - **Purpose:** This question aims to identify the tools and methods the interviewee currently relies on to navigate the campus. By understanding the effectiveness of these resources, we can pinpoint the gaps and limitations in existing solutions. This information is vital for ensuring that the app addresses unmet needs and offers a superior experience compared to what is already available.
 
-### 4. **Can you recall a time when you were late or inconvenienced because you couldn’t find a location on campus? How could an app have helped?**
+### 4. **Can you recall a time when you were late or inconvenienced because you couldn’t find a location on campus? How could an app have helped?** (Probing)
    - **Purpose:** This question helps us understand real-life scenarios where the user faced difficulties due to navigation issues. By asking for specific examples, we can gain insights into the situations where the app could provide the most value. It also allows us to empathize with the user's frustrations and design features that directly address these pain points.
 
-### 5. **Would you use an app like this on a daily basis? If not, what would make it more appealing to you?**
+### 5. **Would you use an app like this on a daily basis? If not, what would make it more appealing to you?** (Focused Curiosity)
    - **Purpose:** The goal of this question is to assess the user's likelihood of adopting the app as a regular part of their campus experience. It also seeks to identify potential barriers to daily use and gather suggestions for making the app more attractive. Understanding these factors can guide the app’s design and functionality, ensuring it meets user needs and encourages frequent use.
 
 ### Follow-Up Questions:
@@ -255,35 +255,35 @@ Purpose: The interview aimed to better understand the issue of low engagement in
 
 ### Situation 1: Limited Participation in University Sports
 
-**What**: Gabriel does not participate in as many sports events as he would like, despite his interest in a healthy lifestyle.
+- **What**: Gabriel does not participate in as many sports events as he would like, despite his interest in a healthy lifestyle.
 
-**How**: A lack of time and the absence of a strong university sports culture are factors limiting his participation.
+- **How**: A lack of time and the absence of a strong university sports culture are factors limiting his participation.
 
-**Why**: If there were a platform that made university sports more accessible and interesting, he and other students might be more motivated to participate.
+- **Why**: If there were a platform that made university sports more accessible and interesting, he and other students might be more motivated to participate.
 
 ### Situation 2: Lack of University Sports Culture in Colombia
 
-**What**: Gabriel notes that Colombia does not have a strong university sports culture compared to countries like the United States.
+- **What**: Gabriel notes that Colombia does not have a strong university sports culture compared to countries like the United States.
 
-**How**: This results in less interest and participation in university sports events.
+- **How**: This results in less interest and participation in university sports events.
 
-**Why**: A platform like CampusBet could help create and strengthen this culture by making university sports more visible and exciting.
+- **Why**: A platform like CampusBet could help create and strengthen this culture by making university sports more visible and exciting.
 
 ### Situation 3: Interest in Sports Information and Statistics
 
-**What**: Gabriel expresses interest in obtaining more information about university teams, their players, and match results.
+- **What**: Gabriel expresses interest in obtaining more information about university teams, their players, and match results.
 
-**How**: The lack of access to this information currently limits his interest and participation in sports events.
+- **How**: The lack of access to this information currently limits his interest and participation in sports events.
 
-**Why**: CampusBet could provide this information in a centralized way, increasing students' interest in university sports.
+- **Why**: CampusBet could provide this information in a centralized way, increasing students' interest in university sports.
 
 ### Situation 4: Need for a Sports Community
 
-**What**: Gabriel believes that a platform allowing interaction among students who support the same teams could foster a sense of community.
+- **What**: Gabriel believes that a platform allowing interaction among students who support the same teams could foster a sense of community.
 
-**How**: Currently, there is no platform that meaningfully connects students around university sports.
+- **How**: Currently, there is no platform that meaningfully connects students around university sports.
 
-**Why**: CampusBet could be the means to build a more united community around sports, which could also improve team performance by boosting morale and support.
+- **Why**: CampusBet could be the means to build a more united community around sports, which could also improve team performance by boosting morale and support.
 
 
 # 5. Journey Maps
