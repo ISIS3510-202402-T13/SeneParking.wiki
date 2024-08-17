@@ -315,6 +315,8 @@ Purpose: The interview aimed to better understand the issue of low engagement in
 
 # 5. Journey Maps
 
+The journey maps were constructed for the two ideas that were deemed the most viable out of the four.
+
 ## Campus Navigation
 
 ![Journey Map - Campus Navigation](https://github.com/user-attachments/assets/a2d8ef9e-59ec-4a63-8fd3-d2630837a218)
