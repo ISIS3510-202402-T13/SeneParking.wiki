@@ -201,6 +201,19 @@ Purpose: Have a better understanding of the pain points of students who try to p
 
 ## Interview 3: Food Waste App
 
+[Edited interview audio: 5 minutes](https://uniandes-my.sharepoint.com/:u:/g/personal/ds_valderrama_uniandes_edu_co/EfIiJ5tO73xNkp12zna0gVEBW4iG0XlUkvHfBvWnG-7-zg?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=qi50iK)
+
+[Full interview audio](https://uniandes-my.sharepoint.com/:u:/g/personal/ds_valderrama_uniandes_edu_co/EThKdonqLv5Onz97i9eBB4UBjU4DBASMgGsE9gzQV4t9vA?nav=eyJyZWZlcnJhbEluZm8iOnsicmVmZXJyYWxBcHAiOiJPbmVEcml2ZUZvckJ1c2luZXNzIiwicmVmZXJyYWxBcHBQbGF0Zm9ybSI6IldlYiIsInJlZmVycmFsTW9kZSI6InZpZXciLCJyZWZlcnJhbFZpZXciOiJNeUZpbGVzTGlua0NvcHkifX0&e=KUXDlb)
+
+[Transcript of the full interview audio](https://uniandes-my.sharepoint.com/:w:/g/personal/ds_valderrama_uniandes_edu_co/EVSr8NTEztFClkVqAH1OF0kBblWkGA2pwp7dRHYULNQM3g?e=6CSQ7K)
+
+Interviewer: David Valderrama
+
+Interviewee: Deni Shkembi, 3rd year student at Université Libre de Bruxelles
+
+Purpose: 
+This interview with Deni aimed to collect user insights and feedback during the empathize and define stages of the design thinking process. The goal was to understand his experiences with surplus food on campus, identify the features he would find great value in for a surplus food sale app, and uncover potential challenges. These insights are crucial for validating the problem, understanding user needs, and ensuring the app's design is practical and user-centered.
+
 ## Interview 4: CampusBet
 
 Interviewer: Carlos Monroy.
