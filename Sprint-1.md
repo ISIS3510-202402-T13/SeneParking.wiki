@@ -1,3 +1,5 @@
 Sprint 1 marks the beginning of our project, where we focus on laying the groundwork for the tasks ahead. During this sprint, the team will concentrate on understanding the project scope, setting up the necessary tools, and planning the initial phases of development. Key objectives include defining the project requirements, outlining the architecture, and starting the initial implementation.
 
-For detailed documentation and deliverables, please refer to [MS2 Deliverable](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/MS2).
+For detailed documentation and deliverables, please refer to the following item list:
+
+* [MS2 Deliverable](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/MS2).
