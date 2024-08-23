@@ -96,13 +96,19 @@ Description: This map highlights Felipe's daily struggles as a student searching
 
 ## Empathy Map: Professor Sandra (Faculty Member)
 
+[Empathy Map Professor](https://1drv.ms/i/s!ArGoqBOEYY1snqo8sFsE1GK0f_W5RQ?e=HamwwR)
+
 Description: Professor Sandra's map focuses on her time management challenges and the inefficiencies of the current parking system. It underscores the importance of reducing stress through better parking information.
 
 ## Empathy Map: Lewis (Visitor)
 
+[Empathy Map Visitor](https://1drv.ms/i/s!ArGoqBOEYY1snqo7ksmU9KeQdK3T_A?e=jEt6LQ)
+
 Description: Lewis's map details the anxiety of visiting an unfamiliar campus, particularly concerning parking. It stresses the need for clear guidance and accessible parking options for visitors.
 
 ## Empathy Map: Carlos (Wheelchair User)
+
+[Empathy Map Person with Disability](https://1drv.ms/i/s!ArGoqBOEYY1snqo9l0KXeF_cCSq2UQ?e=Xfnb8r)
 
 Description: Carlos's map addresses the challenges faced by a wheelchair user, focusing on accessible parking and campus navigation. It highlights the importance of ensuring the ParkingApp is inclusive and supportive of all users.
 
