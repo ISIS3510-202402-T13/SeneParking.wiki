@@ -84,6 +84,26 @@ By using this structured approach to evaluate our ideas, we were able to converg
 
 # 3. Empathy Maps
 
+## Overall Description for All Empathy Maps
+
+These empathy maps represent the key user groups at Los Andes University, revealing their unique parking-related challenges. Together, they provide essential insights for developing a user-centered ParkingApp that meets the diverse needs of students, faculty (university staff), visitors, and individuals with disabilities.
+
+## Empathy Map: Felipe (Student)
+
+Description: This map highlights Felipe's daily struggles as a student searching for parking at Los Andes University. It reveals his frustration and stress, emphasizing the need for a more efficient and reliable parking solution.
+
+Empathy Map: Professor García (Faculty Member)
+
+    Description: Professor García's map focuses on her time management challenges and the inefficiencies of the current parking system. It underscores the importance of reducing stress through better parking information.
+
+Empathy Map: Carlos (Visitor)
+
+    Description: Carlos's map details the anxiety of visiting an unfamiliar campus, particularly concerning parking. It stresses the need for clear guidance and accessible parking options for visitors.
+
+Empathy Map: Laura (Wheelchair User)
+
+    Description: Laura's map addresses the challenges faced by a wheelchair user, focusing on accessible parking and campus navigation. It highlights the importance of ensuring the ParkingApp is inclusive and supportive of all users.
+
 # 4. Personas
 
 # 5. Solution
