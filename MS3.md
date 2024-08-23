@@ -7,9 +7,11 @@ The process we followed took us to multiple places:
 ### PUT ON THE USERS' SHOES:
 We started by empathizing with the users, considering their pain points and needs for each problem. This involved reviewing interview data and situational analyses for each problem area. Most of our problems deal with life at university, which is great since we all know this experience and also know multiple people who we were able to interview.
 
-### UNDERSTANDING: We analyzed the situations and contexts surrounding each problem, diving deep into the "What?", "How?", "Why?", and "Who?" aspects of each issue.
+### UNDERSTANDING:
+We analyzed the situations and contexts surrounding each problem, diving deep into the "What?", "How?", "Why?", and "Who?" aspects of each issue.
 
-### CAME UP WITH CRAZY IDEAS: We encouraged wild ideas without judgment, focusing on quantity over quality initially. We used techniques like rapid ideation and round-robin brainstorming to generate as many ideas as possible, especially those incorporating smart features. Eliminating the word "But" from our vocabulary was a great practice for he development of this excercise.
+### CAME UP WITH CRAZY IDEAS:
+We encouraged wild ideas without judgment, focusing on quantity over quality initially. We used techniques like rapid ideation and round-robin brainstorming to generate as many ideas as possible, especially those incorporating smart features. Eliminating the word "But" from our vocabulary was a great practice for he development of this excercise.
 
 Below are the ideas derived from the process, with an emphasis on smart features:
 
@@ -43,33 +45,36 @@ Below are the ideas derived from the process, with an emphasis on smart features
 - Automated real-time captioning and sign language interpretation for lectures and events
 - IoT-enabled smart buildings that adapt to individual user needs (e.g., automatic door opening, adjustable desk heights)
 
-Evidence of this task is demonstrated through the comprehensive list of ideas generated, particularly those incorporating smart features. The process applied concepts taught in class, such as empathizing with users and encouraging divergent thinking. Screenshots of our brainstorming sessions, including digital whiteboards or mind maps, would typically be included here to provide visual evidence of the process.
+![Imagen de WhatsApp 2024-08-14 a las 09 48 59_01488735](https://github.com/user-attachments/assets/6f04ebc6-03c7-4906-acde-53f349de5fc3)
+![Imagen de WhatsApp 2024-08-14 a las 09 48 59_980317b2](https://github.com/user-attachments/assets/951cc166-0a55-495f-86c0-3c18d4302003)
+![Imagen de WhatsApp 2024-08-14 a las 09 48 59_aebf13dd](https://github.com/user-attachments/assets/c76f41d4-4071-49bf-a664-d632c3dfeee9)
+
+Apart from the shown photos, evidence of this task is demonstrated through the comprehensive list of ideas generated, which was made in a Google Document in which we were all able to add text. The process applied concepts taught in class, such as empathizing with users and encouraging divergent thinking. Screenshots of our brainstorming sessions, including digital whiteboards or mind maps, would typically be included here to provide visual evidence of the process.
 
 # 2. Decision Process
 
 After generating ideas through divergent thinking, we employed a convergence strategy to evaluate and categorize them. We used the following categories to help us analyze our ideas:
-THE RATIONAL CHOICE:
 
+## THE RATIONAL CHOICE:
 Parking at Universidad de los Andes: This problem is ubiquitous, feasible, and directly affects many students. The smart features proposed, such as AI-powered predictive availability and IoT sensors, seemed achievable within our technological constraints.
 
-THE MOST LIKELY TO DELIGHT:
-
+## THE MOST LIKELY TO DELIGHT:
 Food Waste App: This idea appeals to both cost-conscious students and those interested in sustainability. The smart notification system and AI-powered surplus prediction could significantly improve user experience and engagement.
 
-THE DARLING:
-
+## THE DARLING:
 University Sports Engagement: This was our team's favorite due to its potential for increasing campus spirit and social interaction. The AR features and gamification elements were particularly exciting to us.
 
-THE LONG SHOT:
-
+## THE LONG SHOT:
 Accessibility for Disabled People: While incredibly impactful, this solution might require significant technological investment and infrastructure changes across the campus.
 
-To choose the idea for the semester, we used a decision matrix, a technique taught in class for convergent thinking. We evaluated each idea based on criteria such as feasibility, potential impact, alignment with course objectives, and integration of smart features.
-Train of thought for choosing the Parking at Uni problem:
+To choose the idea for the semester, we used a decision matrix, a technique used for convergent thinking. We evaluated each idea based on criteria such as feasibility, potential impact, alignment with course objectives, and integration of smart features.
+
+## Train of thought for choosing the Parking at Uni problem:
 
 We recognized that as potential users, we had a deep understanding of the problem, which would aid in creating a user-centered solution.
 The ubiquity of the issue meant a large potential user base, increasing the impact of our solution.
 The problem allowed for the integration of various smart features (AI, IoT, machine learning), aligning well with course objectives and our learning goals.
+
 Implementation seemed feasible within the semester timeframe, considering our technical skills and available resources.
 The potential for immediate, tangible impact on student life was high, which could lead to strong user adoption and feedback.
 The smart features proposed for this problem struck a balance between innovation and practicality, making it an ideal learning opportunity.
