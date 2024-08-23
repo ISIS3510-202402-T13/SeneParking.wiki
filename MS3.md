@@ -90,7 +90,7 @@ These empathy maps represent the key user groups at Los Andes University, reveal
 
 ## Empathy Map: Felipe (Student)
 
-![Empathy Map Student](https://1drv.ms/i/s!ArGoqBOEYY1snqo6B2brCEzVzrC3Zg?e=VrKzdx)
+[Empathy Map Student](https://1drv.ms/i/s!ArGoqBOEYY1snqo6B2brCEzVzrC3Zg?e=XKDe9l)
 
 Description: This map highlights Felipe's daily struggles as a student searching for parking at Los Andes University. It reveals his frustration and stress, emphasizing the need for a more efficient and reliable parking solution.
 
