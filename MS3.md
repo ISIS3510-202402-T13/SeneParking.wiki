@@ -115,3 +115,18 @@ Description: Carlos's map addresses the challenges faced by a wheelchair user, f
 # 4. Personas
 
 # 5. Solution
+
+## **Suggested Solution: Los Andes ParkingApp**
+
+The Los Andes ParkingApp solves parking problems at the Los Andes University, providing a friendly and efficient solution to the needs of students, faculty, visitors, and persons with disabilities.
+
+## **Key Features:**
+
+- **AI-powered predictions:** Predict the availability of parking based on AI techniques from historical data and real-time updates to help plan user arrival.
+- **Real-Time Spot Detection:** The presence of sensors within the IoT determines real-time parking availability.
+- **Smart Access:** Recognition of the license plate that would facilitate access to parking, payment, and customized suggestions on places.
+- **Accessibility Support:** Features helping to search for and receive directions to designated accessible parking spaces, thus promoting independence for those with disabilities.
+- **Navigation Assistance:** Guides users in finding their way around complex parking facilities using indoor positioning.
+
+**Solved Problem:** Cut back on time wasted looking for parking, reduce stress in trying to find parking, and increase access directly through the empathy maps' discovery of the pain point. This app, using smart technology, offers an inclusive solution that will concretely improve the campus experience for all users.
+
