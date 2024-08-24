@@ -122,11 +122,12 @@ The Los Andes ParkingApp solves parking problems at the Los Andes University, pr
 
 ## **Key Features:**
 
-- **AI-powered predictions:** Predict the availability of parking based on AI techniques from historical data and real-time updates to help plan user arrival.
 - **Real-Time Spot Detection:** The presence of sensors within the IoT determines real-time parking availability.
-- **Smart Access:** Recognition of the license plate that would facilitate access to parking, payment, and customized suggestions on places.
+- **Smart Access:** Recognition/input of the license plate that would facilitate access to parking, payment, and customized suggestions on places.
 - **Accessibility Support:** Features helping to search for and receive directions to designated accessible parking spaces, thus promoting independence for those with disabilities.
 - **Navigation Assistance:** Guides users in finding their way around complex parking facilities using indoor positioning.
+- **Spot Reservation:** Users can reserve a parking spot in advance, ensuring availability upon arrival.
+- **In-App Payments:** Securely pay for parking directly through the app, simplifying the payment process.
 
-**Solved Problem:** Cut back on time wasted looking for parking, reduce stress in trying to find parking, and increase access directly through the empathy maps' discovery of the pain point. This app, using smart technology, offers an inclusive solution that will concretely improve the campus experience for all users.
+**Solved Problem:** It will reduce the time spent searching for parking spaces, reduce stress, and improve access. Features such as spot reservations and in-app payments make the application even more convenient, with one able to secure a parking spot and handle all payments from the app hassle-free. This holistic approach directly responds to the pain points at the base of empathy maps, offering a practical and inclusive solution to all users of Los Andes University.
 
