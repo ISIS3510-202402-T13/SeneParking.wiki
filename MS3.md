@@ -114,6 +114,14 @@ Description: Carlos's map addresses the challenges faced by a wheelchair user, f
 
 # 4. Personas
 
+## Persona 1
+
+![Personas-Page-1](https://github.com/user-attachments/assets/cf9fff7f-1c3b-4c1c-a23a-920c3c315a90)
+
+## Persona 2
+
+![Personas-Page-2](https://github.com/user-attachments/assets/642ab9e3-0990-4fc7-972a-135236a84e95)
+
 # 5. Solution
 
 ## **Suggested Solution: Los Andes ParkingApp**
