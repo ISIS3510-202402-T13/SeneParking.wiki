@@ -120,7 +120,7 @@ Description: Carlos's map addresses the challenges faced by a wheelchair user, f
 
 ## Persona 2
 
-![Personas-Page-2](https://github.com/user-attachments/assets/642ab9e3-0990-4fc7-972a-135236a84e95)
+![Personas-Page-2](https://github.com/user-attachments/assets/9c523bc4-3a59-4e35-b29c-454d46ccfc9f)
 
 # 5. Solution
 
