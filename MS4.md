@@ -7,7 +7,7 @@ Juan Pablo
 
 
 # 3. PAS
-### PAS Diagram 1
+## PAS Diagram 1
 
 **Problem:** 
 There is a lack of real-time information about parking lot availability near Universidad de los Andes.
@@ -18,7 +18,7 @@ There is a lack of real-time information about parking lot availability near Uni
 - **Sensors and Cameras for computer vision:** Use and communicate the implement sensors and cameras in each parking space to provide availability information. The idea is to take advantage of parking spots that already have this kind of infrastructure.
 - **Integration with payment/registration system:** The most economical option, though less precise. Implemented on parking lots that do not have cameras nor sensors.
 
-### PAS Diagram 2
+## PAS Diagram 2
 
 **Problem:** 
 The estimated wait time in the queue is unknown.
@@ -31,7 +31,7 @@ The estimated wait time in the queue is unknown.
 - **User manual input:** Easy to implement but relies on active user participation (like waze).
 - **Predictive analysis:** Offers estimates based on historical data but is less accurate in real-time. The more data the users provides, the more accurate can the prediction be.
 
-### PAS Diagram 3
+## PAS Diagram 3
 
 **Problem:** 
 Inability to make advance reservations for parking.
@@ -44,7 +44,7 @@ Inability to make advance reservations for parking.
 - **Reservations based on schedules:** Reduces peak demand but is less flexible. Will change each semester.
 - **Reservations for priority groups:** Guarantees space for key users who may need it.
 
-### PAS Diagram 4
+## PAS Diagram 4
 
 **Problem:** 
 Users cannot access historical statistics on parking lot usage.
@@ -57,7 +57,7 @@ Users cannot access historical statistics on parking lot usage.
 - **Weekly reports:** Easy to implement but less interactive. Allows for a general overview of the occupation of the parking.
 - **Interactive graphs:** Visually appealing and useful, though requires more complex development.
 
-### PAS Diagram 5
+## PAS Diagram 5
 
 **Problem:** 
 Lack of information on alternative parking options if no space is available.
@@ -68,7 +68,7 @@ Lack of information on alternative parking options if no space is available.
 **Solutions:**
 - **Information on alternative parking lots:** Provides immediate solutions, creating a network of parking options, although quick it may be less convenient (distance).
 
-### PAS Diagram 6
+## PAS Diagram 6
 
 **Problem:** 
 Users cannot receive real-time notifications about changes in parking lot availability.
@@ -79,7 +79,7 @@ Users cannot receive real-time notifications about changes in parking lot availa
 - **Push notifications:** Fast and direct but may be ignored if too frequent.
 - **Email alerts:** Useful for infrequent app users, but not ideal for immediate notifications.
 
-### PAS Diagram 7
+## PAS Diagram 7
 
 **Problem:** 
 Difficulty in finding the exact location of an available parking space.
@@ -92,7 +92,7 @@ Difficulty in finding the exact location of an available parking space.
 - **Interactive maps:** Intuitive and useful, though dependent on data accuracy.
 - **Numerating parking lots**: Easy to implement but may vary depending on the parking lot. May be easier to find the available parking lot (as it is numbered).
 
-### PAS Diagram 8
+## PAS Diagram 8
 
 **Problem:** 
 Users cannot access information on parking rates and payment methods before entering.
