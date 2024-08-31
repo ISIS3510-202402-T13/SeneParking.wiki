@@ -7,8 +7,8 @@ SeneParking is a mobile application designed to streamline the parking experienc
 
 
 # 2. Analytics Persona
-Juan Pablo
 
+![Personas-Page-3 drawio](https://github.com/user-attachments/assets/c346877a-ee26-402f-b4b7-7da480635f17)
 
 # 3. PAS
 ## PAS Diagram 1
