@@ -73,7 +73,7 @@ Lack of information on alternative parking options if no space is available.
 **Problem:** 
 Users cannot receive real-time notifications about changes in parking lot availability.
 
-- **Alternative 1:** User has to be aware of the parking queue to know if it moves. Be aware of sings and other indicates that there is parking lot availability.
+- **Alternative:** User has to be aware of the parking queue to know if it moves. Be aware of sings and other indicates that there is parking lot availability.
 
 **Solutions:**
 - **Push notifications:** Fast and direct but may be ignored if too frequent.
@@ -97,8 +97,8 @@ Difficulty in finding the exact location of an available parking space.
 **Problem:** 
 Users cannot access information on parking rates and payment methods before entering.
 
-- **Alternative 1:** Display rates and payment methods in sings sometimes difficult to read or not updated.
-- **Alternative 2:** Provide rate information at the entrance of the parking lot.
+- **Alternative:** Display rates and payment methods in sings sometimes difficult to read or not updated.
+- **Alternative:** Provide rate information at the entrance of the parking lot.
 
 **Solutions:**
 - **Payment in the app:** Convenient and fast but requires trust in mobile payments.
