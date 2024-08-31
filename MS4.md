@@ -1,5 +1,9 @@
 # 1. Chosen Problem and Proposed Solution
-Pablo
+## Problem
+Students at Universidad de los Andes face significant challenges with campus parking. The limited parking spaces result in long wait times, uncertainty about availability, and stress for students trying to make it to class on time. The lack of real-time information on parking availability and the inefficient current system lead to wasted time, frustration, and potentially missed academic opportunities.
+
+## Description
+SeneParking is a mobile application designed to streamline the parking experience at Universidad de los Andes. It offers real-time parking spot detection, smart access through license plate recognition, and in-app payments. The app also provides navigation assistance, spot reservation capabilities, and special spots for electric cars. By leveraging IoT sensors and user-friendly interfaces, SeneParking aims to reduce search times, minimize stress, and improve parking efficiency (initially in the Santodomingo building with the option of expanding to nearby parking lots) for students, faculty, and visitors.
 
 
 # 2. Analytics Persona
@@ -109,36 +113,40 @@ Users cannot access information on parking rates and payment methods before ente
 David
 
 # 5. Business Questions
-Pablo
 ## Type 1:
 ### 1. 
-sdf
+What is the average response time for real-time parking spot availability updates, and does it exceed our target of 1 second?
 
 ## Type 2:
 ### 2. 
-sdf
+How many users successfully found and parked in a reserved spot within 5 minutes of arrival at the university?
+
 ### 3. 
-sdf
+What percentage of users activate the in-app navigation feature when approaching the campus parking areas?
+
 ### 4. 
-sdf
+On average, how long does it take for a user to complete the parking payment process through the app?
+
 ### 5. 
-sdf
+What is the daily utilization rate of electric-car-excuslive spots?
 
 ## Type 3:
 ### 6. 
-sdf
-### 7. 
-sdf
-### 8. 
-sdf
+Which parking-related feature (spot reservation, real-time availability, or navigation assistance) is used most frequently by our users on a weekly basis?
 
-## Type 34
+### 7. 
+What percentage of users have clicked on the license plate recognition beta feature for automated entry?
+
+### 8.
+Is the usage frequency of parking sports in the Santodomingo building through our app exceeding the parking lot's capacity? Consequently, should we expand to nearby independent parking lots?
+
+## Type 4
 ### 9. 
-sdf
+Based on our collected data on peak parking hours and user demographics, which local businesses near campus might be interested in partnering for targeted promotions or discounts to our users?
 
 ## Type 5:
 ### 10. 
-sdf
+How does the implementation of our real-time spot detection system impact both the app's performance metrics (such as server response time and data accuracy) and user behavior patterns (like frequency of app usage and time spent searching for parking)?
 
 
 # 6. VD Map
