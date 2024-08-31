@@ -110,7 +110,10 @@ Users cannot access information on parking rates and payment methods before ente
 
 
 # 4. Context Canvas
-David
+
+![ContextCanvasMS4T13 drawio](https://github.com/user-attachments/assets/0569e69c-3803-48aa-aec1-62a399ab7637)
+
+[High Resolution Context Canva](https://drive.google.com/file/d/1IgO8QawjZJKaB-R1NSlfLKVlzcTacikf/view?usp=sharing)
 
 # 5. Business Questions
 ## Type 1:
