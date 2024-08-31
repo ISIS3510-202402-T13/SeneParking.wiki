@@ -154,7 +154,6 @@ How does the implementation of our real-time spot detection system impact both t
 
 # 6. VD Map
 
-![VD Map](https://drive.google.com/file/d/1PV57KyOboPK02Xt1qjxXfy1KszoS2nu8/view?usp=sharing)
 ![VDMap](https://github.com/user-attachments/assets/2d9784a9-c73f-42bc-9726-f4892ed44a8d)
 
 [High Resolution VD Map](https://drive.google.com/file/d/1HKD2lXVGQEwVzTQ9FRzSRrVi5WEsDph4/view?usp=sharing)
