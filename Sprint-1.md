@@ -7,3 +7,5 @@ For detailed documentation and deliverables, please refer to the following item 
 * [MS3: Deliverable](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/MS3)
 
 * [MS4: Deliverable](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/MS4)
+
+# Sprint 1 – Solution context and design
