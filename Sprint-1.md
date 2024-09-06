@@ -9,3 +9,39 @@ For detailed documentation and deliverables, please refer to the following item 
 * [MS4: Deliverable](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/MS4)
 
 # Sprint 1 – Solution context and design
+
+## Problem and value proposition
+
+
+
+## PAS structure
+
+
+
+## Context canvas
+
+
+
+## Persona descriptions
+
+
+
+## Empathy maps
+
+
+
+## Business questions
+
+
+
+## VD Map
+
+
+
+## Functional scenarios
+
+
+
+## Quality scenarios
+
+
