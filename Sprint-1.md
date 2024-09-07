@@ -109,7 +109,33 @@ For detailed documentation and deliverables, please refer to the following item 
 
 ## Empathy maps
 
+## Overall Description for All Empathy Maps
 
+These empathy maps represent the key user groups at Los Andes University, revealing their unique parking-related challenges. Together, they provide essential insights for developing a user-centered ParkingApp that meets the diverse needs of students, faculty (university staff), visitors, and individuals with disabilities.
+
+## Empathy Map: Felipe (Student)
+
+Description: Felipe is a 21-year-old undergraduate student at Los Andes University, balancing a busy schedule of classes and extracurricular activities. His main frustration stems from the daily struggle to find parking on time, adding unnecessary stress to his academic commitments. His goal is to find a reliable and efficient parking solution that allows him to focus on his studies without worrying about parking availability.
+
+[Empathy Map Student](https://1drv.ms/i/s!ArGoqBOEYY1snqo6B2brCEzVzrC3Zg?e=XKDe9l)
+
+## Empathy Map: Professor Sandra (Faculty Member)
+
+Description: Sandra is a 45-year-old professor at Los Andes University, juggling teaching, research, administrative duties and professional carrer. Time is a critical resource for her, and the current inefficient parking system often causes delays in her tight schedule. Her priority is to reduce stress through timely and accurate parking information, ensuring that she can arrive at her lectures and meetings on time.
+
+[Empathy Map Professor](https://1drv.ms/i/s!ArGoqBOEYY1snqo8sFsE1GK0f_W5RQ?e=HamwwR)
+
+## Empathy Map: Lewis (Visitor)
+
+Description: Lewis, a 35-year-old visitor attending a conference at Los Andes University, experiences anxiety due to his unfamiliarity with the campus layout, particularly the parking facilities. As a first-time visitor, he values clear guidance on parking availability and accessible routes, ensuring he can find his way without stress or delay.
+
+[Empathy Map Visitor](https://1drv.ms/i/s!ArGoqBOEYY1snqo7ksmU9KeQdK3T_A?e=jEt6LQ)
+
+## Empathy Map: Carlos (Wheelchair User)
+
+Description: Carlos, a 28-year-old wheelchair user, frequently visits Los Andes University for academic and social purposes. His primary concern is the accessibility of parking spaces and campus navigation, as current facilities often lack clear information on accessible routes. Carlos needs a solution that prioritizes accessibility, allowing him to move freely and comfortably throughout the campus.
+
+[Empathy Map Person with Disability](https://1drv.ms/i/s!ArGoqBOEYY1snqo9l0KXeF_cCSq2UQ?e=Xfnb8r)
 
 ## Business questions
 
