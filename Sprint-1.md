@@ -112,6 +112,9 @@ To monetize its services, SeneParking could charge small transaction fees for pa
 
 
 ## 4. Persona descriptions
+### Analytics Persona
+### Prospective Persona 1
+### Prospective Persona 2
 
 
 ## 5. Empathy maps
