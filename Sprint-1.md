@@ -150,7 +150,7 @@ These empathy maps represent the key user groups at Los Andes University, reveal
 
 
 ## Quality scenarios
-### 1. 
+### First quality scenario
 | Scenario name                             | User attempts to find a parking spot without granting location access.            |
 |-------------------------------------------|-----------------------------------------------------------------------------------|
 | Quality attributes involved in the scenario | Usability                                                                         |
