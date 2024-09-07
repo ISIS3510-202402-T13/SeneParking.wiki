@@ -209,5 +209,64 @@ This question combines both app telemetry (performance metrics like server respo
 | Changes in the context (includes what the persona is doing) | The user attempts to find a parking spot by selecting the "Find Parking Near Me" option, but they have not granted the app permission to access their phone’s location. |
 | System reaction to the changes in the context | The app detects the lack of location access and prompts the user with a message indicating that location services are disabled. It provides two options: 1. **Enable Location Services:** Redirects the user to the device settings to enable location access for the app. 2. **Manual Location Entry:** Allows the user to manually enter a location (e.g., city, street) to search for parking spots near that specified location. |
 
+### Second quality scenario
+| Scenario name                             | App is running on a device with low memory.                                       |
+|-------------------------------------------|-----------------------------------------------------------------------------------|
+| Quality attributes involved in the scenario | Performance, Resilience                                                           |
+| App status and context                    | The app is active, and the user is searching for parking spots. The device's memory is low due to other running apps or background processes. |
+| Changes in the context (includes what the persona is doing) | The user continues using the app while the device’s memory availability decreases. |
+| System reaction to the changes in the context | The app detects low memory conditions and optimizes its performance by reducing non-essential background processes, lowering the refresh rate of real-time data, and prioritizing core functionalities to prevent crashes. |
+
+### Third quality scenario
+| Scenario name                             | User is in an area with poor or no internet connectivity.                          |
+|-------------------------------------------|-----------------------------------------------------------------------------------|
+| Quality attributes involved in the scenario | Connectivity, Resilience                                                          |
+| App status and context                    | The app is launched, and the user is trying to find a parking spot while moving through an area with poor or fluctuating connectivity. |
+| Changes in the context (includes what the persona is doing) | The user tries to search for parking spots or access map data, but the connection becomes unstable or is lost entirely. |
+| System reaction to the changes in the context | The app detects connectivity issues and switches to offline mode, providing previously cached maps and parking data. It also notifies the user about the connectivity status and attempts to sync when the connection is restored. |
+
+### Fourth quality scenario
+| Scenario name                             | The app experiences a surge in traffic as many users try to access the service simultaneously. |
+|-------------------------------------------|-----------------------------------------------------------------------------------|
+| Quality attributes involved in the scenario | Scalability, Availability, Performance                                            |
+| App status and context                    | The app is fully operational, but the backend server is experiencing high traffic due to a large number of users searching for parking spots at the same time. |
+| Changes in the context (includes what the persona is doing) | The user tries to search for a parking spot or reserve one, but the server is under heavy load. |
+| System reaction to the changes in the context | The app gracefully handles the server load by implementing load balancing, queuing user requests, and providing real-time feedback to users about any delays. It also ensures that critical operations are prioritized. |
+
+### Fifth quality scenario
+| Scenario name                             | Device shuts down unexpectedly while the app is in use.                           |
+|-------------------------------------------|-----------------------------------------------------------------------------------|
+| Quality attributes involved in the scenario | Resilience, Availability                                                          |
+| App status and context                    | The app is actively being used to navigate to a parking spot when the device suddenly shuts down due to low battery or a system error. |
+| Changes in the context (includes what the persona is doing) | The user is navigating to a parking spot when the device shuts down unexpectedly. |
+| System reaction to the changes in the context | Upon restarting the device, the app automatically resumes the previous session, restoring the user's progress and route information without requiring them to start over. |
+
+
+### Sixth quality scenario
+| Scenario name                             | User interacts with the app in a low-light environment.                           |
+|-------------------------------------------|-----------------------------------------------------------------------------------|
+| Quality attributes involved in the scenario | Usability, Accessibility                                                          |
+| App status and context                    | The app is being used in an environment with low ambient light, such as a dimly lit parking garage at night. |
+| Changes in the context (includes what the persona is doing) | The user attempts to search for parking spots or view the map in low-light conditions. |
+| System reaction to the changes in the context | The app automatically switches to a dark mode or low-light mode, adjusting the brightness and contrast for optimal visibility. It also enlarges key text and icons to enhance readability. |
+
+### Seventh quality scenario
+| Scenario name                             | App is placed on hold by quick accessing other active apps.                       |
+|-------------------------------------------|-----------------------------------------------------------------------------------|
+| Quality attributes involved in the scenario | Resilience, Usability, Performance                                                |
+| App status and context                    | The app is in active use, for example, showing directions to a parking spot, when the user quickly switches to another app (e.g., messaging or call) without closing the parking app. |
+| Changes in the context (includes what the persona is doing) | The user accesses another app, such as answering a call or responding to a message, putting the parking app in the background. |
+| System reaction to the changes in the context | The app pauses its active operations (e.g., map updates or GPS tracking) and conserves resources while in the background. When the user returns to the app, it resumes from where it was left off, ensuring the navigation or search process continues seamlessly without loss of data or context. |
+
+### Eighth quality scenario
+| Scenario name                             | Caching frequent parking spot searches.                                           |
+|-------------------------------------------|-----------------------------------------------------------------------------------|
+| Quality attributes involved in the scenario | Performance, Usability, Connectivity                                              |
+| App status and context                    | The user frequently searches for parking spots in the same area (e.g., near their workplace or home) while using the app over a period of time. |
+| Changes in the context (includes what the persona is doing) | The user initiates a search for parking spots in an area they have searched for multiple times before, potentially during a period of poor internet connectivity. |
+| System reaction to the changes in the context | The app utilizes cached data from previous searches to quickly provide the user with parking spot information, even if the current internet connection is weak or temporarily unavailable. The app then updates the information in the background when connectivity improves, ensuring the user receives both fast and accurate results. |
+
+
+
 
 
