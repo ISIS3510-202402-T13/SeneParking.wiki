@@ -14,7 +14,7 @@ For detailed documentation and deliverables, please refer to the following item 
 
 
 
-## PAS structure
+## Problem-Alternative-Solution structure
 
 ### PAS Diagram 1
 **Problem**: Users do not have access to real-time information about parking lot availability near Universidad de los Andes, causing frustration and time loss.
