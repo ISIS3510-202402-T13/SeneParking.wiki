@@ -111,6 +111,8 @@ To monetize its services, SeneParking could charge small transaction fees for pa
 ## 3. Context canvas
 ![ContextCanvasMS4T13-DEFINITIVO drawio](https://github.com/user-attachments/assets/846564f9-5d51-40ef-aa6b-bd3816e8e797)
 
+[Context Canva PNG (Google Drive)](https://drive.google.com/file/d/1i1k7Xwmp86YdgwIsqwv1XmHwH_so0-vA/view?usp=sharing)
+
 ## 4. Persona descriptions
 ### Analytics Persona
 ![Analytics](https://github.com/user-attachments/assets/c1599f83-76b2-4a59-b860-7324fffbac9e)
