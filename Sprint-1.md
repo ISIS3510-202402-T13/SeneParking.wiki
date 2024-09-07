@@ -10,11 +10,20 @@ For detailed documentation and deliverables, please refer to the following item 
 
 # Deliverable Sprint 1: Solution context and design
 
-## Problem and value proposition
+## 1. Problem and value proposition
+### Problem
+Students at Universidad de los Andes face significant challenges with campus parking. The limited parking spaces result in long wait times, uncertainty about availability, and stress for students trying to make it to class on time. The lack of real-time information on parking availability and the inefficient current system lead to wasted time, frustration, and potentially missed academic opportunities.
 
+### Description
+SeneParking is a mobile application designed to streamline the parking experience at Universidad de los Andes. It offers real-time parking spot detection, smart access through license plate recognition, and in-app payments. The app also provides navigation assistance, spot reservation capabilities, and special spots for electric cars. By leveraging IoT sensors and user-friendly interfaces, SeneParking aims to reduce search times, minimize stress, and improve parking efficiency (initially in the Santodomingo building with the option of expanding to nearby parking lots) for students, faculty, and visitors.
 
+### Revenue model
+SeneParking is a comprehensive mobile application designed to revolutionize the parking experience at Universidad de los Andes. It offers a suite of features including real-time parking spot detection, smart access through license plate recognition, in-app payments, navigation assistance, spot reservation capabilities, and dedicated spaces for electric vehicles. By leveraging IoT sensors and user-friendly interfaces, SeneParking aims to significantly reduce search times, minimize stress, and improve overall parking efficiency. The app addresses key pain points such as long wait times, uncertainty about availability, and the pressure of finding parking before class, thereby enhancing the daily experience for students, faculty, and visitors alike.
 
-## Problem-Alternative-Solution structure
+### Value proposal
+To monetize its services, SeneParking could implement a multi-faceted revenue model. This might include charging small transaction fees for parking payments processed through the app and premium fees for spot reservations. A tiered subscription model could offer basic services for free while providing advanced features to paying users. The app could generate additional revenue through partnerships with local businesses, offering targeted promotions to users and earning commissions on resulting transactions. As the service expands, SeneParking could charge inclusion fees to nearby independent parking lots. With user consent, valuable data on parking patterns and user behavior could be monetized for urban planning and research purposes. Lastly, the app could display targeted, non-intrusive ads to free-tier users. This diverse approach to revenue generation would allow SeneParking to maintain a sustainable business model while continuing to deliver significant value to its users.
+
+## 2. Problem-Alternative-Solution structure
 
 ### PAS Diagram 1
 **Problem**: Users do not have access to real-time information about parking lot availability near Universidad de los Andes, causing frustration and time loss.
@@ -99,15 +108,13 @@ For detailed documentation and deliverables, please refer to the following item 
 * _Payment in the app_: Convenient for users but requires trust in digital payments.
 * _Display rates and payment methods_: Ensures transparency by providing accessible and up-to-date information for all parking lots nearby.
 
-## Context canvas
+## 3. Context canvas
 
 
-
-## Persona descriptions
-
+## 4. Persona descriptions
 
 
-## Empathy maps
+## 5. Empathy maps
 
 ### Overall Description for All Empathy Maps
 
@@ -137,7 +144,7 @@ These empathy maps represent the key user groups at Los Andes University, reveal
 
 [Empathy Map Person with Disability](https://1drv.ms/i/s!ArGoqBOEYY1snqo9l0KXeF_cCSq2UQ?e=Xfnb8r)
 
-## Business questions
+## 6. Business questions
 
 ### Type 1: App’s telemetry
 #### 1. *What is the average response time for real-time parking spot availability updates, and does it exceed our target of 1 second?*
@@ -192,15 +199,15 @@ This is a Type 4 question because it leverages data (peak hours, demographics) t
 
 This question combines both app telemetry (performance metrics like server response time) and user experience data (behavior patterns like frequency of app usage). Hence, it falls under Type 5 since it connects both technical and experiential factors.
 
-## VD Map
+## 7. VD Map
 
 
 
-## Functional scenarios
+## 8. Functional scenarios
 
 
 
-## Quality scenarios
+## 9. Quality scenarios
 ### First quality scenario
 | Scenario name                             | User attempts to find a parking spot without granting location access.            |
 |-------------------------------------------|-----------------------------------------------------------------------------------|
