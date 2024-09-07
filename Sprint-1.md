@@ -225,6 +225,59 @@ This combines the telemetry of notification performance with its effect on user 
 
 ## 8. Functional scenarios
 
+### 1. Real-Time Parking Availability Check
+| Category | Description |
+|-------------------------------------------|-----------------------------------------------------------------------------------|
+| User Action | Sofia, a part-time student, opens the SeneParking app as she drives towards campus for her evening class. |
+|System Response | The app displays a map of the campus parking areas with real-time availability, showing 3 open spots in the Santodomingo building. |
+|Execution Context | The system uses data from IoT sensors to update the parking spot status every 30 seconds. The app interface adjusts to show Sofia's current location and the nearest available parking. |
+
+### 2. Smart Access Using License Plate Recognition
+| Category | Description |
+|-------------------------------------------|-----------------------------------------------------------------------------------|
+|User Action | Professor Sandra approaches the Santodomingo building parking entrance in her white Toyota Corolla at 8:45 AM for her 9:15 AM lecture. She slows down as she nears the barrier, having forgotten her staff ID card at home.|
+|System Response | As Sandra's car approaches, high-resolution cameras capture her license plate number (ABC 123). Within 2 seconds, the system recognizes the plate, matches it to Sandra's faculty profile, and automatically raises the yellow-striped barrier. A digital display at the entrance flashes "Welcome, Prof. Sandra" as she enters.|
+|Execution Context | The system's AI-powered image recognition software processes the license plate image in real-time. It cross-references the plate number with the database of registered users, identifying Sandra as a faculty member with parking privileges. The system logs her entry time (8:46 AM), updates the parking occupancy data from 45 to 46 cars, and initiates Sandra's parking session timer for potential billing purposes. It also sends a silent notification to Sandra's app confirming her entry.|
+
+### 3. In-App Payment for Parking
+| Category | Description |
+|-------------------------------------------|-----------------------------------------------------------------------------------|
+|User Action | Carlos, a visitor attending a campus seminar, ends his 3-hour parking session at 2 PM. He opens the SeneParking app and taps on "End Parking & Pay". He then selects his preferred payment method from the options displayed: saved credit card, PayPal, or campus debit account.|
+|System Response | The app calculates Carlos's parking duration as 3 hours and 12 minutes. It displays a breakdown: "Parking Fee: $9.60 (3 hrs @ $3/hr) + $1.20 (12 mins @ $0.10/min) = Total $10.80". After Carlos confirms, the app processes the payment using his stored credit card, showing a loading animation for 5 seconds. A green checkmark appears with "Payment Successful" and a digital receipt number.|
+|Execution Context | The system updates the parking transaction database with Carlos's payment details. It generates a PDF receipt and sends it to Carlos's email address on file. The system also sends a signal to the exit barrier control unit, flagging Carlos's license plate as "paid" for the next 15 minutes. When Carlos approaches the exit in his car, the barrier will automatically raise. The parking spot Carlos occupied is immediately marked as available in the system for other users to see.|
+
+### 4. Navigation to Assigned Parking Spot
+| Category | Description |
+|-------------------------------------------|-----------------------------------------------------------------------------------|
+| User Action | Lewis, a new student, arrives on campus at 10:30 AM for his 11:00 AM class. He's reserved spot B24 in the Santodomingo building. After parking in the general area, he taps "Navigate to My Spot" in the SeneParking app.|
+|System Response | The app switches to an indoor map view of the Santodomingo building. A blue dot represents Lewis's current position. A pulsing green marker shows the location of spot B24. The app provides audio and visual turn-by-turn directions: "Walk straight for 20 meters, then turn right at the elevator bank."|
+|Execution Context | The system uses a network of Bluetooth beacons installed throughout the parking structure to determine Lewis's precise location. As he moves, his position updates every 2 seconds. The pathfinding algorithm continuously recalculates the optimal route, taking into account any obstacles or closed pathways. If Lewis goes off-route, the app automatically recalculates and provides updated directions. Once Lewis reaches within 5 meters of his spot, the app switches to camera view, using AR to highlight his exact parking spot.|
+
+### 5. Electric Vehicle Charging Spot Reservation
+| Category | Description |
+|-------------------------------------------|-----------------------------------------------------------------------------------|
+|User Action | Maria, an eco-conscious faculty member, uses the app at 7:30 AM to find an EV charging spot for her afternoon faculty meeting. She taps on "Find EV Charging" and sets her arrival time for 1:00 PM.|
+|System Response | The app shows a dedicated EV charging section on the parking map. Out of 10 total spots, it shows 3 available for Maria's selected time. She chooses spot EV-05. The app displays: "Spot EV-05 reserved from 1:00 PM - 5:00 PM. Charging rate: $0.15/kWh. Estimated full charge time for your Tesla Model 3: 3 hours 20 minutes."|
+|Execution Context | The system updates the EV charging spot availability database, marking EV-05 as reserved from 1:00 PM. It initiates a reservation timer, which will release the spot if Maria doesn't arrive by 1:15 PM. The system also communicates with the charging station at EV-05, preparing it for Maria's specific vehicle model. At 12:45 PM, the app will send Maria a reminder notification about her reservation.|
+
+### 6. Parking History and Analytics Review
+|User Action | Felipe, a junior student, accesses his parking history and analytics in the app on a Sunday evening. He taps on "My Parking Insights" from the main menu.|
+|System Response | The app displays Felipe's parking history for the past month in a scrollable list. It shows a bar graph of his weekly usage: Mon (3hrs), Tue (2hrs), Wed (4hrs), Thu (3hrs), Fri (1hr). A pie chart breaks down his parking by location: 70% Santodomingo, 20% Central Lot, 10% North Campus. The app also shows personalized insights: "You typically park for 3 hours on Mondays. Arriving at 8:45 AM could save you an average of 10 minutes search time based on current trends."|
+|Execution Context | The system retrieves Felipe's historical parking data from the last 6 months. It processes this data using machine learning algorithms to identify patterns and generate insights. The system cross-references Felipe's parking habits with overall parking trends and his class schedule. It presents the information in an easy-to-understand format with interactive graphs and charts. Felipe can tap on any data point for more detailed information.|
+
+### 7. Reporting a Parking Issue
+|User Action: Ana, a graduate student, notices that the payment machine on Level 2 of the Santodomingo building is displaying an error message at 3:15 PM. She opens the SeneParking app, taps on "Report an Issue," selects "Payment Machine Problem" from a dropdown menu, and adds a photo of the malfunctioning machine.
+|System Response: The app acknowledges Ana's report with a message: "Thank you for reporting this issue. Ticket #1234 has been created." It then shows a status tracker: "Issue reported > Under review > Assigned to technician > Resolved". The current status is highlighted as "Issue reported". The app also provides an estimated resolution time: "We aim to resolve this within 2 hours."
+|Execution Context: The system logs the reported issue in the maintenance database, including the timestamp, location, issue type, and attached photo. It automatically assigns a priority level based on the type of issue. The system triggers an alert to the on-duty maintenance team via their work devices. As the issue progresses through different stages, Ana will receive push notifications updating her on the status. If the issue isn't resolved within the estimated time, the system will escalate it to senior maintenance staff.
+
+### 8. Switching to Nearby Parking When University Lot is Full
+|User Action | Juan, a senior student, arrives at the university at 9:50 AM for his 10:30 AM class, only to find the Santodomingo building parking full. He taps the "Find Nearby Parking" option in the app.|
+|System Response | The app displays a list of three nearby partner parking lots with available spaces:
+- "CityPark - 0.3 miles away - 15 spots - $5/hour"
+- "GreenLot - 0.5 miles away - 30 spots - $4/hour"
+- "QuickPark - 0.7 miles away - 50 spots - $3/hour"
+Each option includes a "Navigate" button and an estimated walking time to Juan's class location.|
+|Execution Context | The system queries its database of partner parking lots within a 1-mile radius. It retrieves real-time availability data from these lots through API integrations. The system then calculates distances and walking times based on Juan's current location and his known destination (derived from his class schedule). It presents Juan with options, ordered by distance. When Juan selects an option, the app integrates with his phone's default map application to provide turn-by-turn driving directions to the chosen lot. The system also sends an anonymized data point to the university's transportation department, logging that a student was redirected to off-campus parking, which helps in future parking capacity planning.|
 
 
 ## 9. Quality scenarios
