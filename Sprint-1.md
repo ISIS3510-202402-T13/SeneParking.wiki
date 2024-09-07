@@ -109,7 +109,7 @@ To monetize its services, SeneParking could charge small transaction fees for pa
 * _Display rates and payment methods_: Ensures transparency by providing accessible and up-to-date information for all parking lots nearby.
 
 ## 3. Context canvas
-
+![ContextCanvasMS4T13-DEFINITIVO drawio](https://github.com/user-attachments/assets/846564f9-5d51-40ef-aa6b-bd3816e8e797)
 
 ## 4. Persona descriptions
 ### Analytics Persona
