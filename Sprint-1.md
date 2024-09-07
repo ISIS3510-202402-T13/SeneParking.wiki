@@ -218,7 +218,7 @@ This is a combination of app telemetry (performance metrics) and user experience
 This combines the telemetry of notification performance with its effect on user engagement, making it a Type 5 question.
 
 ## 7. VD Map
-![VDMap](https://drive.google.com/file/d/1U8vTZluT2llwUpLEXBF_Rw8zptindM1-/view?usp=sharing)
+![VDMap](https://drive.google.com/file/d/1bmgT1HtH0Y8nNsJncf5ZV_SFQsqfGuUb/view?usp=sharing)
 
 [High Resolution VD Map](https://drive.google.com/file/d/1oU4N2KWx7oBNwq9UbD4vPEfFNJBGSv3k/view?usp=sharing)
 
