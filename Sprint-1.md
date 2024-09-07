@@ -140,9 +140,9 @@ These empathy maps represent the key user groups at Los Andes University, reveal
 
 [Empathy Map Professor](https://1drv.ms/i/s!ArGoqBOEYY1snqo8sFsE1GK0f_W5RQ?e=HamwwR)
 
-### Empathy Map: Lewis (Visitor)
+### Empathy Map: Luis (Visitor)
 
-**Description**: Lewis, a 35-year-old visitor attending a conference at Los Andes University, experiences anxiety due to his unfamiliarity with the campus layout, particularly the parking facilities. As a first-time visitor, he values clear guidance on parking availability and accessible routes, ensuring he can find his way without stress or delay.
+**Description**: Luis, a 35-year-old visitor attending a conference at Los Andes University, experiences anxiety due to his unfamiliarity with the campus layout, particularly the parking facilities. As a first-time visitor, he values clear guidance on parking availability and accessible routes, ensuring he can find his way without stress or delay.
 
 [Empathy Map Visitor](https://1drv.ms/i/s!ArGoqBOEYY1snqo7ksmU9KeQdK3T_A?e=jEt6LQ)
 
@@ -249,9 +249,9 @@ This combines the telemetry of notification performance with its effect on user 
 ### 4. Navigation to Assigned Parking Spot
 | Category | Description |
 |-------------------------------------------|-----------------------------------------------------------------------------------|
-| User Action | Lewis, a new student, arrives on campus at 10:30 AM for his 11:00 AM class. He's reserved spot B24 in the Santodomingo building. After parking in the general area, he taps "Navigate to My Spot" in the SeneParking app.|
-|System Response | The app switches to an indoor map view of the Santodomingo building. A blue dot represents Lewis's current position. A pulsing green marker shows the location of spot B24. The app provides audio and visual turn-by-turn directions: "Walk straight for 20 meters, then turn right at the elevator bank."|
-|Execution Context | The system uses a network of Bluetooth beacons installed throughout the parking structure to determine Lewis's precise location. As he moves, his position updates every 2 seconds. The pathfinding algorithm continuously recalculates the optimal route, taking into account any obstacles or closed pathways. If Lewis goes off-route, the app automatically recalculates and provides updated directions. Once Lewis reaches within 5 meters of his spot, the app switches to camera view, using AR to highlight his exact parking spot.|
+| User Action | Luis, a new student, arrives on campus at 10:30 AM for his 11:00 AM class. He's reserved spot B24 in the Santodomingo building. After parking in the general area, he taps "Navigate to My Spot" in the SeneParking app.|
+|System Response | The app switches to an indoor map view of the Santodomingo building. A blue dot represents Luis's current position. A pulsing green marker shows the location of spot B24. The app provides audio and visual turn-by-turn directions: "Walk straight for 20 meters, then turn right at the elevator bank."|
+|Execution Context | The system uses a network of Bluetooth beacons installed throughout the parking structure to determine Luis's precise location. As he moves, his position updates every 2 seconds. The pathfinding algorithm continuously recalculates the optimal route, taking into account any obstacles or closed pathways. If Luis goes off-route, the app automatically recalculates and provides updated directions. Once Luis reaches within 5 meters of his spot, the app switches to camera view, using AR to highlight his exact parking spot.|
 
 ### 5. Electric Vehicle Charging Spot Reservation
 | Category | Description |
@@ -261,16 +261,22 @@ This combines the telemetry of notification performance with its effect on user 
 |Execution Context | The system updates the EV charging spot availability database, marking EV-05 as reserved from 1:00 PM. It initiates a reservation timer, which will release the spot if Maria doesn't arrive by 1:15 PM. The system also communicates with the charging station at EV-05, preparing it for Maria's specific vehicle model. At 12:45 PM, the app will send Maria a reminder notification about her reservation.|
 
 ### 6. Parking History and Analytics Review
+| Category | Description |
+|-------------------------------------------|-----------------------------------------------------------------------------------|
 |User Action | Felipe, a junior student, accesses his parking history and analytics in the app on a Sunday evening. He taps on "My Parking Insights" from the main menu.|
 |System Response | The app displays Felipe's parking history for the past month in a scrollable list. It shows a bar graph of his weekly usage: Mon (3hrs), Tue (2hrs), Wed (4hrs), Thu (3hrs), Fri (1hr). A pie chart breaks down his parking by location: 70% Santodomingo, 20% Central Lot, 10% North Campus. The app also shows personalized insights: "You typically park for 3 hours on Mondays. Arriving at 8:45 AM could save you an average of 10 minutes search time based on current trends."|
 |Execution Context | The system retrieves Felipe's historical parking data from the last 6 months. It processes this data using machine learning algorithms to identify patterns and generate insights. The system cross-references Felipe's parking habits with overall parking trends and his class schedule. It presents the information in an easy-to-understand format with interactive graphs and charts. Felipe can tap on any data point for more detailed information.|
 
 ### 7. Reporting a Parking Issue
+| Category | Description |
+|-------------------------------------------|-----------------------------------------------------------------------------------|
 |User Action: Ana, a graduate student, notices that the payment machine on Level 2 of the Santodomingo building is displaying an error message at 3:15 PM. She opens the SeneParking app, taps on "Report an Issue," selects "Payment Machine Problem" from a dropdown menu, and adds a photo of the malfunctioning machine.
 |System Response: The app acknowledges Ana's report with a message: "Thank you for reporting this issue. Ticket #1234 has been created." It then shows a status tracker: "Issue reported > Under review > Assigned to technician > Resolved". The current status is highlighted as "Issue reported". The app also provides an estimated resolution time: "We aim to resolve this within 2 hours."
 |Execution Context: The system logs the reported issue in the maintenance database, including the timestamp, location, issue type, and attached photo. It automatically assigns a priority level based on the type of issue. The system triggers an alert to the on-duty maintenance team via their work devices. As the issue progresses through different stages, Ana will receive push notifications updating her on the status. If the issue isn't resolved within the estimated time, the system will escalate it to senior maintenance staff.
 
 ### 8. Switching to Nearby Parking When University Lot is Full
+| Category | Description |
+|-------------------------------------------|-----------------------------------------------------------------------------------|
 |User Action | Juan, a senior student, arrives at the university at 9:50 AM for his 10:30 AM class, only to find the Santodomingo building parking full. He taps the "Find Nearby Parking" option in the app.|
 |System Response | The app displays a list of three nearby partner parking lots with available spaces:
 - "CityPark - 0.3 miles away - 15 spots - $5/hour"
