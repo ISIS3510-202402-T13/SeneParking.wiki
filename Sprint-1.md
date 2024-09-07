@@ -150,5 +150,13 @@ These empathy maps represent the key user groups at Los Andes University, reveal
 
 
 ## Quality scenarios
+### 1. 
+| Scenario name                             | User attempts to find a parking spot without granting location access.            |
+|-------------------------------------------|-----------------------------------------------------------------------------------|
+| Quality attributes involved in the scenario | Usability                                                                         |
+| App status and context                    | The app is launched, and the user is on the main screen where they can search for parking spots. The app is designed to use the phone's GPS to suggest nearby parking spots. |
+| Changes in the context (includes what the persona is doing) | The user attempts to find a parking spot by selecting the "Find Parking Near Me" option, but they have not granted the app permission to access their phone’s location. |
+| System reaction to the changes in the context | The app detects the lack of location access and prompts the user with a message indicating that location services are disabled. It provides two options: 1. **Enable Location Services:** Redirects the user to the device settings to enable location access for the app. 2. **Manual Location Entry:** Allows the user to manually enter a location (e.g., city, street) to search for parking spots near that specified location. |
+
 
 
