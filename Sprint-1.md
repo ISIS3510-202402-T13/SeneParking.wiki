@@ -147,57 +147,72 @@ These empathy maps represent the key user groups at Los Andes University, reveal
 ## 6. Business questions
 
 ### Type 1: App’s telemetry
-#### 1. *What is the average response time for real-time parking spot availability updates, and does it exceed our target of 1 second?*
+We already have one telemetry question. Let’s add another to meet the required two.
 
-This is a Type 1 question because it focuses on app performance metrics—specifically, response time. Telemetry questions monitor and measure technical performance, and this question aims to assess whether the app is meeting the target speed for updating parking spot availability.
+#### 1. *What is the average response time for real-time parking spot availability updates, and does it exceed our target of 1 second?*
+This focuses on app performance metrics—response time, which is critical for app telemetry.
+
+#### 2. *What is the error rate of our real-time spot detection system, and does it fluctuate significantly during peak hours?*
+This is also a telemetry question because it measures the technical reliability (error rate) of the spot detection system, which is an important performance indicator.
 
 ---
 
 ### Type 2: Direct user experience improvement
-#### 2. *How many users successfully found and parked in a reserved spot within 5 minutes of arrival at the university?*
+We already have four Type 2 questions. To meet the requirement, we can add one more for a total of five.
 
-This is a Type 2 question because it measures a key aspect of user experience: how quickly users find parking upon arrival. Understanding this helps improve the app’s ease of use and overall satisfaction.
+#### 2. *How many users successfully found and parked in a reserved spot within 5 minutes of arrival at the university?*
+This assesses how efficiently users can find parking, which is a direct measure of user experience.
 
 #### 3. *What percentage of users activate the in-app navigation feature when approaching the campus parking areas?*
-
-This question is focused on a specific user interaction (activating the navigation feature). It evaluates how helpful users find this feature, which directly informs how to improve their experience.
+This examines a key feature's effectiveness in improving user navigation.
 
 #### 4. *On average, how long does it take for a user to complete the parking payment process through the app?*
-
-The focus is on the user’s interaction with the payment process. Identifying delays or friction points would help enhance the payment experience, making it smoother and more user-friendly.
+This looks at the user interaction with the payment system, aiming to streamline the process.
 
 #### 5. *What is the daily utilization rate of electric-car-exclusive spots?*
+This checks how specific groups of users (electric car owners) interact with specialized parking features.
 
-The daily utilization of electric-car spots ties into how users interact with these exclusive spots. Understanding this metric helps improve resource allocation and user satisfaction for a specific demographic (electric car owners).
+#### 6. *How many users cancel their reserved parking spots before arrival, and what is the primary reason for cancellations?*
+This adds another element of user behavior, focusing on why reservations are being canceled, which can lead to improvements in the app’s reservation feature.
 
 ---
 
 ### Type 3: New or deprecated/updated features
-#### 6. *Which parking-related feature (spot reservation, real-time availability, or navigation assistance) is used most frequently by our users on a weekly basis?*
+We currently have three Type 3 questions. To meet the requirement of four, we can add another.
 
-This question evaluates the popularity of specific features, providing insights into which are most useful. It informs decisions on updating or improving these features based on their usage.
+#### 6. *Which parking-related feature (spot reservation, real-time availability, or navigation assistance) is used most frequently by our users on a weekly basis?*
+This question evaluates feature popularity, driving decisions about feature updates.
 
 #### 7. *What percentage of users have clicked on the license plate recognition beta feature for automated entry?*
-
-Since this is about the beta feature of license plate recognition, it fits under Type 3. The question helps track adoption and inform whether the feature should be expanded or improved.
+It’s important to assess feature adoption during beta testing to decide whether to continue development.
 
 #### 8. *Is the usage frequency of parking spots in the Santodomingo building through our app exceeding the parking lot's capacity? Consequently, should we expand to nearby independent parking lots?*
+This focuses on the scalability of current features based on real-world usage patterns.
 
-This question assesses a feature’s impact (app-based parking reservations) and its relationship with real-world capacity. It can lead to feature expansion or integration with external lots if demand exceeds supply.
+#### 9. *Which in-app notifications related to parking spot availability or reservation reminders are ignored or dismissed by users most often?*
+This examines the effectiveness of notifications as a feature and helps guide decisions about modifying or deprecating ineffective alerts.
 
 ---
 
 ### Type 4: Benefits from data
-#### 9. *Based on our collected data on peak parking hours and user demographics, which local businesses near campus might be interested in partnering for targeted promotions or discounts to our users?*
+We need to add one more question to meet the two required Type 4 questions.
 
-This is a Type 4 question because it leverages data (peak hours, demographics) to explore new business opportunities, such as partnerships with local businesses. It uses insights to create value outside of the app’s core parking functionality.
+#### 9. *Based on our collected data on peak parking hours and user demographics, which local businesses near campus might be interested in partnering for targeted promotions or discounts to our users?*
+This explores the commercial benefits of data, like creating partnerships with local businesses.
+
+#### 10. *What trends can be identified from data on electric vehicle usage on campus, and how can we use these trends to propose future app features or promotions for EV users?*
+This builds on the data related to electric vehicle parking and allows the business to explore ways to incentivize or introduce new features for electric car users based on insights.
 
 ---
 
 ### Type 5: Combination of two or more types
-#### 10. *How does the implementation of our real-time spot detection system impact both the app's performance metrics (such as server response time and data accuracy) and user behavior patterns (like frequency of app usage and time spent searching for parking)?*
+We currently have one Type 5 question. To meet the requirement, let’s add another.
 
-This question combines both app telemetry (performance metrics like server response time) and user experience data (behavior patterns like frequency of app usage). Hence, it falls under Type 5 since it connects both technical and experiential factors.
+#### 10. *How does the implementation of our real-time spot detection system impact both the app's performance metrics (such as server response time and data accuracy) and user behavior patterns (like frequency of app usage and time spent searching for parking)?*
+This is a combination of app telemetry (performance metrics) and user experience.
+
+#### 11. *What impact does the introduction of our app's push notifications for parking availability have on both app performance (e.g., notification delivery time) and user engagement (e.g., parking success rate)?*
+This combines the telemetry of notification performance with its effect on user engagement, making it a Type 5 question.
 
 ## 7. VD Map
 
