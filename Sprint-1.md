@@ -17,11 +17,11 @@ Students at Universidad de los Andes face significant challenges with campus par
 ### Description
 SeneParking is a mobile application designed to streamline the parking experience at Universidad de los Andes. It offers real-time parking spot detection, smart access through license plate recognition, and in-app payments. The app also provides navigation assistance, spot reservation capabilities, and special spots for electric cars. By leveraging IoT sensors and user-friendly interfaces, SeneParking aims to reduce search times, minimize stress, and improve parking efficiency (initially in the Santodomingo building with the option of expanding to nearby parking lots) for students, faculty, and visitors.
 
-### Revenue model
+### Value proposal
 SeneParking is a comprehensive mobile application designed to revolutionize the parking experience at Universidad de los Andes. It offers a suite of features including real-time parking spot detection, smart access through license plate recognition, in-app payments, navigation assistance, spot reservation capabilities, and dedicated spaces for electric vehicles. By leveraging IoT sensors and user-friendly interfaces, SeneParking aims to significantly reduce search times, minimize stress, and improve overall parking efficiency. The app addresses key pain points such as long wait times, uncertainty about availability, and the pressure of finding parking before class, thereby enhancing the daily experience for students, faculty, and visitors alike.
 
-### Value proposal
-To monetize its services, SeneParking could implement a multi-faceted revenue model. This might include charging small transaction fees for parking payments processed through the app and premium fees for spot reservations. A tiered subscription model could offer basic services for free while providing advanced features to paying users. The app could generate additional revenue through partnerships with local businesses, offering targeted promotions to users and earning commissions on resulting transactions. As the service expands, SeneParking could charge inclusion fees to nearby independent parking lots. With user consent, valuable data on parking patterns and user behavior could be monetized for urban planning and research purposes. Lastly, the app could display targeted, non-intrusive ads to free-tier users. This diverse approach to revenue generation would allow SeneParking to maintain a sustainable business model while continuing to deliver significant value to its users.
+### Revenue model
+To monetize its services, SeneParking could charge small transaction fees for parking payments processed through the app and premium fees for spot reservations. A subscription model could offer basic services for free while providing advanced features to paying users. The app could generate additional revenue through partnerships with local businesses, offering targeted promotions to users and earning commissions on resulting transactions. As the service expands, SeneParking could charge inclusion fees to nearby independent parking lots. With user consent, valuable data on parking patterns and user behavior could be monetized for urban planning and research purposes. Lastly, the app could display ads to free-tier users. 
 
 ## 2. Problem-Alternative-Solution structure
 
@@ -147,72 +147,57 @@ These empathy maps represent the key user groups at Los Andes University, reveal
 ## 6. Business questions
 
 ### Type 1: App’s telemetry
-We already have one telemetry question. Let’s add another to meet the required two.
-
 #### 1. *What is the average response time for real-time parking spot availability updates, and does it exceed our target of 1 second?*
-This focuses on app performance metrics—response time, which is critical for app telemetry.
 
-#### 2. *What is the error rate of our real-time spot detection system, and does it fluctuate significantly during peak hours?*
-This is also a telemetry question because it measures the technical reliability (error rate) of the spot detection system, which is an important performance indicator.
+This is a Type 1 question because it focuses on app performance metrics—specifically, response time. Telemetry questions monitor and measure technical performance, and this question aims to assess whether the app is meeting the target speed for updating parking spot availability.
 
 ---
 
 ### Type 2: Direct user experience improvement
-We already have four Type 2 questions. To meet the requirement, we can add one more for a total of five.
-
 #### 2. *How many users successfully found and parked in a reserved spot within 5 minutes of arrival at the university?*
-This assesses how efficiently users can find parking, which is a direct measure of user experience.
+
+This is a Type 2 question because it measures a key aspect of user experience: how quickly users find parking upon arrival. Understanding this helps improve the app’s ease of use and overall satisfaction.
 
 #### 3. *What percentage of users activate the in-app navigation feature when approaching the campus parking areas?*
-This examines a key feature's effectiveness in improving user navigation.
+
+This question is focused on a specific user interaction (activating the navigation feature). It evaluates how helpful users find this feature, which directly informs how to improve their experience.
 
 #### 4. *On average, how long does it take for a user to complete the parking payment process through the app?*
-This looks at the user interaction with the payment system, aiming to streamline the process.
+
+The focus is on the user’s interaction with the payment process. Identifying delays or friction points would help enhance the payment experience, making it smoother and more user-friendly.
 
 #### 5. *What is the daily utilization rate of electric-car-exclusive spots?*
-This checks how specific groups of users (electric car owners) interact with specialized parking features.
 
-#### 6. *How many users cancel their reserved parking spots before arrival, and what is the primary reason for cancellations?*
-This adds another element of user behavior, focusing on why reservations are being canceled, which can lead to improvements in the app’s reservation feature.
+The daily utilization of electric-car spots ties into how users interact with these exclusive spots. Understanding this metric helps improve resource allocation and user satisfaction for a specific demographic (electric car owners).
 
 ---
 
 ### Type 3: New or deprecated/updated features
-We currently have three Type 3 questions. To meet the requirement of four, we can add another.
-
 #### 6. *Which parking-related feature (spot reservation, real-time availability, or navigation assistance) is used most frequently by our users on a weekly basis?*
-This question evaluates feature popularity, driving decisions about feature updates.
+
+This question evaluates the popularity of specific features, providing insights into which are most useful. It informs decisions on updating or improving these features based on their usage.
 
 #### 7. *What percentage of users have clicked on the license plate recognition beta feature for automated entry?*
-It’s important to assess feature adoption during beta testing to decide whether to continue development.
+
+Since this is about the beta feature of license plate recognition, it fits under Type 3. The question helps track adoption and inform whether the feature should be expanded or improved.
 
 #### 8. *Is the usage frequency of parking spots in the Santodomingo building through our app exceeding the parking lot's capacity? Consequently, should we expand to nearby independent parking lots?*
-This focuses on the scalability of current features based on real-world usage patterns.
 
-#### 9. *Which in-app notifications related to parking spot availability or reservation reminders are ignored or dismissed by users most often?*
-This examines the effectiveness of notifications as a feature and helps guide decisions about modifying or deprecating ineffective alerts.
+This question assesses a feature’s impact (app-based parking reservations) and its relationship with real-world capacity. It can lead to feature expansion or integration with external lots if demand exceeds supply.
 
 ---
 
 ### Type 4: Benefits from data
-We need to add one more question to meet the two required Type 4 questions.
-
 #### 9. *Based on our collected data on peak parking hours and user demographics, which local businesses near campus might be interested in partnering for targeted promotions or discounts to our users?*
-This explores the commercial benefits of data, like creating partnerships with local businesses.
 
-#### 10. *What trends can be identified from data on electric vehicle usage on campus, and how can we use these trends to propose future app features or promotions for EV users?*
-This builds on the data related to electric vehicle parking and allows the business to explore ways to incentivize or introduce new features for electric car users based on insights.
+This is a Type 4 question because it leverages data (peak hours, demographics) to explore new business opportunities, such as partnerships with local businesses. It uses insights to create value outside of the app’s core parking functionality.
 
 ---
 
 ### Type 5: Combination of two or more types
-We currently have one Type 5 question. To meet the requirement, let’s add another.
-
 #### 10. *How does the implementation of our real-time spot detection system impact both the app's performance metrics (such as server response time and data accuracy) and user behavior patterns (like frequency of app usage and time spent searching for parking)?*
-This is a combination of app telemetry (performance metrics) and user experience.
 
-#### 11. *What impact does the introduction of our app's push notifications for parking availability have on both app performance (e.g., notification delivery time) and user engagement (e.g., parking success rate)?*
-This combines the telemetry of notification performance with its effect on user engagement, making it a Type 5 question.
+This question combines both app telemetry (performance metrics like server response time) and user experience data (behavior patterns like frequency of app usage). Hence, it falls under Type 5 since it connects both technical and experiential factors.
 
 ## 7. VD Map
 
