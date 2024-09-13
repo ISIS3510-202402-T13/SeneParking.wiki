@@ -2,4 +2,4 @@ Sprint 2 marks the transition from conceptualization to actualization in our pro
 
 For detailed documentation and deliverables, please refer to the following item list:
 
-* [MS5: Deliverable](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/MS5)
+* [MS6: Deliverable](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/MS6)
