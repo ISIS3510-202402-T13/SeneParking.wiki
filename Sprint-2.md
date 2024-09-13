@@ -1,0 +1,5 @@
+Sprint 2 marks the transition from conceptualization to actualization in our project development process. During this sprint, our team will focus on bringing our ideas to life through user interface design and initial coding. We'll start by translating our design thinking outcomes into a visually appealing and functional UI, ensuring it aligns with user needs and project goals. Subsequently, we'll dive into the development phase, building our product backlog and implementing core features. Throughout this process, we'll apply the architectural concepts, design principles, and patterns discussed in class, laying a solid foundation for our application. This sprint represents a crucial step in transforming our vision into a tangible product, setting the stage for further refinement and feature development in subsequent sprints.
+
+For detailed documentation and deliverables, please refer to the following item list:
+
+* [MS5: Deliverable](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/MS5)
