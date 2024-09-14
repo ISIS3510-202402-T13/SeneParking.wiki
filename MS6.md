@@ -1,10 +1,5 @@
 # MS6: Optional Deliverable
 
-Juan Pablo Hernández T. - 202122707  
-Pablo Pastrana - 201822920  
-Carlos Monroy  
-David Valderrama - 201910987
-
 ---
 
 ## Value Proposition:
