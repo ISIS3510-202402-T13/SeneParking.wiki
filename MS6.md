@@ -1,6 +1,8 @@
 # MS6: Optional Deliverable
 
+
 ---
+
 
 ## Value Proposition:
 
@@ -13,6 +15,8 @@ What truly sets SeneParking apart is its user-centric approach. Unlike generic p
 ## UI/UX Design Aspects:
 
 ### I. Color Palette and Rationale:
+
+![colorreco](https://github.com/user-attachments/assets/8699d48c-e8f1-4b41-bf9b-374544e7bdce)
 
 This color palette is great for SeneParking because it balances functional clarity with engaging, modern aesthetics:
 
@@ -33,6 +37,8 @@ This color scheme aligns well with SeneParking's core values and objectives. The
 ---
 
 ### II. Fonts:
+![roboto](https://github.com/user-attachments/assets/27bac579-ec3d-4661-9179-793920df5cc2)
+
 
 Designed by Christian Robertson, **Roboto** has, according to the Google Fonts website:  
 “a dual nature. It has a mechanical skeleton and the forms are largely geometric. At the same time, the font features friendly and open curves. While some grotesks distort their letterforms to force a rigid rhythm, Roboto doesn’t compromise, allowing letters to be settled into their natural width. This makes for a more natural reading rhythm more commonly found in humanist and serif types” (Google Fonts).
@@ -44,6 +50,8 @@ This font shares a contemporary, tech-forward aesthetic that aligns well with Se
 ---
 
 ### III. Icons and Images:
+![seq](https://github.com/user-attachments/assets/589df25f-9f87-461c-b742-f36f8016c27a)
+
 
 This icon set for SeneParking is designed with the needs of a smart parking app for the campus in mind. Each icon reflects the app’s core functionalities, including real-time parking updates, reservation, and payment features, while maintaining a consistent, minimalistic design. The use of dark blues, vibrant yellows, and greens reinforces the brand identity, providing users with a seamless, intuitive interface that aligns with the app’s mission to create a stress-free, efficient parking experience at Universidad de los Andes. Icons are provided in black as to review them but in the app they will have the representative colors. The icons are clear, modern, and user-friendly, ensuring quick comprehension and smooth navigation.
 
