@@ -53,7 +53,7 @@ This icon set for SeneParking is designed with the needs of a smart parking app 
 
 ### IV. UI Prototype:
 
-You can visit this link in order to see the full prototype.
+You can visit this [link](https://www.figma.com/design/kLOryCRhnUDhjn3xJPx2qU/M%C3%B3viles?node-id=0-1&t=yPxtGRsPTp4SLzDA-1) in order to see the full prototype.
 
 ---
 
