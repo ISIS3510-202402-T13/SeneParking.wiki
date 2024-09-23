@@ -15,3 +15,8 @@
 - [Sprint 2: Home](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/Sprint-2)
 
     - [MS6: Deliverable](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/MS6)
+- [MS7: Deliverable](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/MS6)
+
+
+
+
