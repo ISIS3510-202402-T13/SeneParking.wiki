@@ -4,6 +4,29 @@ SeneParking offers a revolutionary, smart parking solution tailored specifically
 
 What truly sets SeneParking apart is its user-centric approach. Unlike generic parking apps or traditional parking systems, SeneParking is designed with the unique needs of the university community in mind. It offers an integrated experience that includes spot reservation, navigation assistance, and accessibility support for users with electric cars. SeneParking's expandable design allows for future integration with nearby parking lots, potentially creating a broad parking network for the entire university area. By addressing the major pain points of campus parking - long waits, uncertainty, and time wastage - SeneParking not only improves parking efficiency but also significantly reduces stress, enhancing the overall campus experience. This holistic, data-driven approach to parking management represents a significant leap forward from existing solutions, positioning SeneParking as a valuable asset for Universidad de los Andes’ students, faculty, and staff.
 
+### How do the smart features help me generate value?
+
+The **smart features** in **SeneParking** provide:
+
+- **Real-time parking spot detection**, reducing search time.
+- **Smart access** via **license plate recognition**, streamlining entry/exit.
+- **In-app payments**, making the process more convenient.
+
+These features create a seamless, time-saving experience that directly improves parking efficiency and user satisfaction.
+
+---
+
+### How do the CAS features help me generate value?
+
+The **Context-Aware System (CAS)** features in **SeneParking**:
+
+- **Adapt to user context** (location, vehicle type, etc.) for personalized suggestions.
+- Provide **predictive analysis** to optimize parking spot recommendations.
+- Offer **context-aware navigation** for efficient guidance and accessibility.
+
+These features ensure a responsive, efficient parking experience, directly aligning with the app's smart, user-centric value proposition.
+
+
 ---
 
 ## UI/UX Design Aspects:
