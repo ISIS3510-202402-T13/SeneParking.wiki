@@ -1,9 +1,3 @@
-# MS7
-
-
----
-
-
 ## Value Proposition:
 
 SeneParking offers a revolutionary, smart parking solution tailored specifically for Universidad de los Andes, transforming the campus parking experience. At its core, the app leverages cutting-edge IoT technology to provide real-time parking spot detection, a feature that significantly reduces the time and frustration typically associated with finding a parking space. This real-time capability, combined with smart access through license plate recognition and in-app payments, creates a seamless, efficient parking process from arrival to departure.
