@@ -29,8 +29,6 @@ The **Context-Aware System (CAS)** features in **SeneParking**:
 These features ensure a responsive, efficient parking experience, directly aligning with the app's smart, user-centric value proposition.
 
 
----
-
 ## UI/UX Design Aspects:
 
 ### I. Color Palette and Rationale:
