@@ -12,7 +12,6 @@ The **smart features** in **SeneParking** provide:
 
 - **Real-time parking spot detection**, reducing search time.
 - **Smart access** via **license plate recognition**, streamlining entry/exit.
-- **In-app payments**, making the process more convenient.
 
 These features create a seamless, time-saving experience that directly improves parking efficiency and user satisfaction.
 
@@ -20,13 +19,11 @@ These features create a seamless, time-saving experience that directly improves 
 
 ### How do the CAS features help me generate value?
 
-The **Context-Aware System (CAS)** features in **SeneParking**:
+The **Context-Aware System (CAS)** feature in **SeneParking** is:
 
-- **Adapt to user context** (location, vehicle type, etc.) for personalized suggestions.
 - Provide **predictive analysis** to optimize parking spot recommendations.
-- Offer **context-aware navigation** for efficient guidance and accessibility.
 
-These features ensure a responsive, efficient parking experience, directly aligning with the app's smart, user-centric value proposition.
+This feature ensures a responsive, efficient parking experience, directly aligning with the app's smart, user-centric value proposition.
 
 
 ## UI/UX Design Aspects:
