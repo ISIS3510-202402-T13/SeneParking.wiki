@@ -46,10 +46,10 @@ For detailed documentation and deliverables, please refer to the following item 
 ![image](https://github.com/user-attachments/assets/55c1c29b-1730-430f-b5d0-3c3dc568a5c5)
 
 This class-entity diagram represents the core structure of the SeneParking app, designed to streamline parking management at Universidad de los Andes. The diagram illustrates the key entities and their relationships within the system.
-The User class is central, connecting to Vehicle, ParkingHistory, Reservation, Payment, and Notification classes. This structure allows for comprehensive user management, including vehicle registration, parking activities tracking, and communication.
-The ParkingLot and ParkingSpot classes represent the physical parking infrastructure, with attributes that enable real-time availability tracking and special parking designations, such as EV charging.
+
+The User class is central, connecting to Vehicle, ParkingHistory, Reservation, Payment, and Notification classes. This structure allows for comprehensive user management, including vehicle registration, parking activities tracking, and communication. The ParkingLot and ParkingSpot classes represent the physical parking infrastructure, with attributes that enable real-time availability tracking and special parking designations, such as EV charging.
 Reservation and Payment classes handle the booking and financial aspects of the system, ensuring smooth transactions and accurate record-keeping.
-This structure supports the app's core functionalities, including real-time parking spot detection, smart access, and in-app payments, while also allowing for future expansions such as integration with nearby parking lots.
-The relationships between classes represent the real-world interactions between these entities, ensuring a scalable system architecture for SeneParking.
+
+This structure supports the app's core functionalities, including real-time parking spot detection, smart access, and in-app payments, while also allowing for future expansions such as integration with nearby parking lots. The relationships between classes represent the real-world interactions between these entities, ensuring a scalable system architecture for SeneParking.
 
 # Implemented Features
