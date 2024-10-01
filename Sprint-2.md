@@ -41,6 +41,8 @@ For detailed documentation and deliverables, please refer to the following item 
 
 ![DataPipeline drawio](https://github.com/user-attachments/assets/db6f2c4c-8de6-481e-bb6d-6bb6e246ee38)
 
+Above, is the defined Data Pipeline for the project. Each of the layers shown were chosen based on the specifications of the app being built, our familiarity with each technology, and how well we thought they worked with eachother.
+
 # Architectural Design
 
 ## Class-Entity Diagram
