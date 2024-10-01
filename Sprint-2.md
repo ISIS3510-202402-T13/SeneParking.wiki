@@ -39,6 +39,8 @@ For detailed documentation and deliverables, please refer to the following item 
 
 # Analytics Pipeline
 
+![DataPipeline drawio](https://github.com/user-attachments/assets/db6f2c4c-8de6-481e-bb6d-6bb6e246ee38)
+
 # Architectural Design
 
 ## Class-Entity Diagram
