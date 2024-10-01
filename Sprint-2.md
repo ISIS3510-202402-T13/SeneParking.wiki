@@ -4,3 +4,35 @@ For detailed documentation and deliverables, please refer to the following item 
 
 * [MS6: Deliverable](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/MS6)
 * [MS7: Deliverable](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/MS7)
+
+# Business Questions
+
+## Type 1:
+1. **What is the average response time for real-time parking spot availability updates, and does it exceed our target of 1 second?**
+
+## Type 2:
+2. **Do we have information on the cheapest spots to park?**  
+   Yes, then we can recommend a user park on one of those spots.
+
+3. **Do we have information on what parking lots have spots available for EV use?**  
+   Yes, then we can recommend an EV user park on one of those spots.
+
+4. **What percentage of users activate the in-app navigation feature when approaching the campus parking areas?**  
+   Greater than 75%, then we can recommend the routes for the in-app navigation based on the insight on traffic gathered from other users’ phones.
+
+5. **On average, what parking payment option is used the most by the users of the app?**  
+   Parking payment option XXXX, then we can arrange the parking payment option list to give more visibility to option XXXX.
+
+## Type 3:
+6. **Which parking-related feature (spot reservation, real-time availability, or navigation assistance) is used most frequently by our users on a weekly basis?**
+
+7. **What percentage of users have clicked on the license plate recognition beta feature for automated entry?**
+
+8. **Is the usage frequency of parking spots in the Santodomingo building through our app exceeding the parking lot's capacity? Consequently, should we expand to nearby independent parking lots?**
+
+## Type 4:
+9. **We are a business that collects real-time position data about our users. What are the geographical locations within the city where many students go through at a given time while commuting?**  
+   Those locations are X, Y, and Z, then we can sell this information to marketing agencies that are interested in advertising products to students.
+
+## Type 5:
+10. **How does the implementation of our real-time spot detection system impact both the app's performance metrics (such as server response time and data accuracy) and user behavior patterns (like frequency of app usage and time spent searching for parking)?**
