@@ -45,7 +45,9 @@ Above is the defined Data Pipeline for the project. Each of the layers shown wer
 
 For the data source, we are opting for a structured relational database, using MySQL / Firebase, depending on the availability. Given the information the app is going to handle (parking sports, routes, user profiles, etc.), we concluded that a relational database would be the easiest to manage and work with.
 
-For the integration layer we opted for API Rest, which will communicate with our storage layer to save data to SQL Databases. As mentioned before, this choice was made primarily due to the type of data the app is going to interact with.
+For the integration layer we opted for API Rest, which will communicate with our storage layer to save data to SQL Databases. As mentioned before, this choice was made primarily due to the type of data the app is going to interact with. Additionally, given the data source identified, it made sense that the data was stored in a similar way.
+
+In the processing layer, we decided to use self hosted scripts that will handle the data being received and output the expected results. For this sprint, we identified two main functionalities, namely, the filtering and identification of parking spot sgiven certain parameters, and the calculation of fees after someone has finished using a parking spot, given their circumstances.
 
 # Architectural Design
 
