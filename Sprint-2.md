@@ -51,6 +51,10 @@ In the processing layer, we decided to use self hosted scripts that will handle 
 
 # Architectural Design
 
+## Architecture Definition
+
+![layered-architecture](https://github.com/user-attachments/assets/5e10d863-764a-4da6-b0c4-757dabd07f4f)
+
 ## Class-Entity Diagram
 
 ![image](https://github.com/user-attachments/assets/55c1c29b-1730-430f-b5d0-3c3dc568a5c5)
