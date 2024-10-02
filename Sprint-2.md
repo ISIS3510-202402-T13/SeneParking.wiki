@@ -123,49 +123,54 @@ Below are the implemented functionalities in the SeneParking that address the sp
 ## Features
 
 ### Map with real-time location
-- Function: A blue dot will show the user current location in real-time, working with the mobile device location sensors.
-- BQ: Do we have real-time information on the user’s location?
-- Answer: Yes, this functionality identifies the user's exact location and displays nearby parking lots on the map, improving the overall parking experience helping him locate himself in the map and nearby parking spots.
+- **Function**: A blue dot will show the user current location in real-time, working with the mobile device location sensors.
+- **BQ**: Do we have real-time information on the user’s location?
+- **Answer**: Yes, this functionality identifies the user's exact location and displays nearby parking lots on the map, improving the overall parking experience helping him locate himself in the map and nearby parking spots.
 
 ### Detailed information for Santo Domingo (SD) parking lots
-- Function: Provide detailed information on the status of parking spots in the SD, this includes: availability, price and additional services. 
-- BQ: Do we have real-time information on the user’s location?
-- Answer: Yes, with this, we can use his location and elaborate based on his context, using real-time location in the SD parking lot and suggest parking spots, we may even include EV spots availability withing the SD.
+- **Function**: Provide detailed information on the status of parking spots in the SD, this includes: availability, price and additional services. 
+- **BQ**: Do we have real-time information on the user’s location?
+- **Answer**: Yes, with this, we can use his location and elaborate based on his context, using real-time location in the SD parking lot and suggest parking spots, we may even include EV spots availability withing the SD.
 
 ### Smart feature
-- Function: 
-- BQ:
-- Answer:
+- **Function**: 
+- **BQ**:
+- **Answer**:
 
 ### Authentication views
-- Function: Login and registration views, enabling users to authenticate and securely use the functions withing the app. 
-- BQ: Which parking-related feature (spot reservation, real-time availability, or navigation assistance) is used most frequently by our users on a weekly basis?
-- Answer: Authentication will allow us to track behaviors and analyze the features the registered user used. That way we can know what feature is most/least used. 
+- **Function**: Login and registration views, enabling users to authenticate and securely use the functions withing the app. 
+- **BQ**: Which parking-related feature (spot reservation, real-time availability, or navigation assistance) is used most frequently by our users on a weekly basis?
+- **Answer**: Authentication will allow us to track behaviors and analyze the features the registered user used. That way we can know what feature is most/least used. 
 
 ### Red pin for SD parking lots on Google Maps
-- Function: Displays a red pin in Google Maps that indicates the location of the available parking spots in the SD parking lot. 
-- BQ: Do we have real-time information on the user’s location?
-- Answer: Yes, as we have the users location, we can display with the red dots only those nearby available parking spots, helping him to successfully and effectively park. 
+- **Function**: Displays a red pin in Google Maps that indicates the location of the available parking spots in the SD parking lot. 
+- **BQ**: Do we have real-time information on the user’s location?
+- **Answer**: Yes, as we have the users location, we can display with the red dots only those nearby available parking spots, helping him to successfully and effectively park. 
 
 ### Green pin for EV parking lots
-- Function: 
-- BQ:
-- Answer:
+- **Function**: Displays a green pin in Google Maps that indicates the location of the available EV parking spots in the SD parking lot. 
+- **BQ**: Do we have information on what parking lots have spots available for EV use?
+- **Answer**: Yes, this feature helps EV users identify nearby available spots. Getting rid of the time it takes to locate one. 
 
 ## Future Features
 
 ### Recommendation of cheapest parking lot nearby
-- Function: 
-- BQ:
-- Answer:
+- **Function**: Recommends the cheapest available spot based on real-time location and price data.
+- **BQ**: Do we have information on the cheapest spots to park?
+- Answer: Yes, this feature will analyze the pricing of various parking lots and recommend the most affordable options to users, particularly outside of SD where prices vary.
 
-### Real-time availability updates
-- Function: 
-- BQ:
-- Answer:
+### Recommendation of Available Parking Spots
+- **Function**: The system will recommend available parking spots based on real-time occupancy data from various parking lots.
+- **BQ**: Do we have real-time information on the user’s location?
+- **Answer**: Yes, this future functionality will recommend the most suitable nearby parking spots based on the user’s current location.
 
 ### Crash prevention and app stability improvement
-- Function: 
-- BQ:
-- Answer:
+- **Function**: Analyze and resolve sections of code where the app experiences frequent crashes, ensuring better overall stability.
+- **BQ**: How does the implementation of our real-time spot detection system impact both the app's performance metrics (such as server response time and data accuracy) and user behavior patterns (like frequency of app usage and time spent searching for parking)?
+- **Answer**: By improving app stability and performance, we can better track how users interact with the real-time spot detection system and how it impacts overall app usage.
+
+### Real-time Availability Updates
+- **Function**: Implement a system that provides real-time updates on the number of available parking spots, ensuring quick response times.
+- **BQ**: What is the average response time for real-time parking spot availability updates, and does it exceed our target of 1 second?
+- **Answer**: This feature will track the response time for parking spot availability updates, ensuring it remains below 1 second.
 
