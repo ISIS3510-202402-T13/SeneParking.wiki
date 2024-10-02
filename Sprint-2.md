@@ -120,8 +120,8 @@ Below are the implemented functionalities in the SeneParking that address the sp
 ## Features
 
 ### Map with real-time location
-- Function: 
-- BQ:
+- Function: A blue dot will show the user current location in real-time, working with the mobile device location sensors.
+- BQ: Do we have information on the nearest parking lots for the user?
 - Answer:
 
 ### Detailed information for Santo Domingo (SD) parking lots
