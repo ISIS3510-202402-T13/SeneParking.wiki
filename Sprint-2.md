@@ -114,3 +114,50 @@ Reservation and Payment classes handle the booking and financial aspects of the 
 This structure supports the app's core functionalities, including real-time parking spot detection, smart access, and in-app payments, while also allowing for future expansions such as integration with nearby parking lots. The relationships between classes represent the real-world interactions between these entities, ensuring a scalable system architecture for SeneParking.
 
 # Implemented Features
+
+Below are the implemented functionalities in the SeneParking that address the specific Business Questions (BQ), providing key features to enhance the user experience and deliver real-time, satisfactory and intelligent parking solutions:
+
+## Features
+
+### Map with real-time location
+- Function: 
+- BQ:
+- Answer:
+
+###
+- Function: 
+- BQ:
+- Answer:
+
+###
+- Function: 
+- BQ:
+- Answer:
+
+###
+- Function: 
+- BQ:
+- Answer:
+
+###
+- Function: 
+- BQ:
+- Answer:
+
+## Future Features
+
+###
+- Function: 
+- BQ:
+- Answer:
+
+###
+- Function: 
+- BQ:
+- Answer:
+
+###
+- Function: 
+- BQ:
+- Answer:
+
