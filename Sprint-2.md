@@ -57,6 +57,51 @@ Lastly, in the presentation layer, we have decide to employ software like Power 
 
 ![layered-architecture](https://github.com/user-attachments/assets/5e10d863-764a-4da6-b0c4-757dabd07f4f)
 
+### 1. Layered Architecture
+The architecture is divided into three primary layers: **Presentation Layer**, **Data Access Layer**, and **Mobile Support Infrastructure**. This separation of concerns ensures better modularity, maintainability, and scalability of the mobile application.
+
+#### Presentation Layer
+This layer is responsible for managing the user interface (UI) and user interactions. It includes:
+
+- **View**: The `View Base` and `App Views` components provide the UI, ensuring the application's visual representation.
+- **ViewModel**: The `ViewModel Base` and `App ViewModels` act as intermediaries between the View and the Model, providing lifecycle-aware data-binding and managing UI-related logic. This separation allows the UI to stay reactive to changes in data.
+
+#### Data Access Layer
+This layer manages data processing and is divided into:
+
+- **Model**: Represents the data layer, containing the business logic and data definitions.
+- **Data Access**: This section includes `Data Access Components` for accessing local data or cache and `Service Agents` for communicating with external services. This setup ensures that data access is abstracted and reusable, making it easier to integrate with various data sources.
+
+#### Mobile Support Infrastructure
+This layer consists of **Local Data and Cache** and external **Data Sources and Services**.
+
+- **Local Data and Cache** stores frequently used data to reduce latency and server load, enhancing the performance and scalability of the app.
+- **Data Sources and Services** provide remote data and services, which are accessed through the Data Access Layer.
+
+### 2. Architectural Style: Data Flow
+The data-flow architectural style enables the smooth flow of data between the different layers, ensuring efficient handling of data transformations and updates:
+
+- **Data flow from Services** is handled by `Service Agents`, which fetch data from remote sources.
+- **Data transformation** occurs in the `Data Access Components`, where data may be cached locally for improved performance.
+- The **ViewModel layer** observes changes in the Model and updates the Views accordingly. This unidirectional data flow ensures data consistency and reduces the chances of unexpected side effects in the application.
+
+### 3. Architectural Pattern: MVVM
+The **MVVM (Model-ViewModel-View) pattern** is chosen to separate the concerns of data management, UI logic, and UI presentation:
+
+- The **Model** is isolated from the View, ensuring that business logic remains separate from UI components.
+- The **ViewModel** exposes data to the View and reacts to changes in the underlying data through observable mechanisms, making the UI responsive and adaptive without direct coupling with the data layer.
+- The **View** is kept as passive as possible, mainly responsible for displaying data and reacting to user input. The View binds to the ViewModel, which manages the UI logic, providing cleaner and more testable code.
+
+### 4. Tactic: Database Caching for Scalability
+To enhance the app's scalability, a **caching strategy** is employed:
+
+- **Local Data and Cache**: Storing frequently accessed data locally minimizes the need to frequently request data from remote services. This not only reduces the server load but also improves application performance, especially in offline or poor network conditions.
+- The **Data Access Layer** effectively uses local caching to serve data to the ViewModel whenever possible, falling back to service calls only when the cached data is outdated or unavailable.
+
+### 5. Scalability
+- The **use of caching** and the layered architecture enhances the system's scalability by reducing load on backend services and minimizing latency for end-users.
+- The **Service Agents** and **Data Access Components** handle the complexity of interacting with external services, making it easier to adapt to changes in the backend without affecting other layers of the application.
+
 ## Class-Entity Diagram
 
 ![image](https://github.com/user-attachments/assets/55c1c29b-1730-430f-b5d0-3c3dc568a5c5)
