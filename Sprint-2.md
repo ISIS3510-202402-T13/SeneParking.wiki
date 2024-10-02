@@ -124,39 +124,44 @@ Below are the implemented functionalities in the SeneParking that address the sp
 - BQ:
 - Answer:
 
-###
+### Detailed information for Santo Domingo (SD) parking lots
 - Function: 
 - BQ:
 - Answer:
 
-###
+### Smart feature
 - Function: 
 - BQ:
 - Answer:
 
-###
+### Authentication views
 - Function: 
 - BQ:
 - Answer:
 
-###
+### Red pin for SD parking lots on Google Maps
+- Function: 
+- BQ:
+- Answer:
+
+### Green pin for EV parking lots
 - Function: 
 - BQ:
 - Answer:
 
 ## Future Features
 
-###
+### Recommendation of cheapest parking lot nearby
 - Function: 
 - BQ:
 - Answer:
 
-###
+### Real-time availability updates
 - Function: 
 - BQ:
 - Answer:
 
-###
+### Crash prevention and app stability improvement
 - Function: 
 - BQ:
 - Answer:
