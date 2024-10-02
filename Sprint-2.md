@@ -47,7 +47,9 @@ For the data source, we are opting for a structured relational database, using M
 
 For the integration layer we opted for API Rest, which will communicate with our storage layer to save data to SQL Databases. As mentioned before, this choice was made primarily due to the type of data the app is going to interact with. Additionally, given the data source identified, it made sense that the data was stored in a similar way.
 
-In the processing layer, we decided to use self hosted scripts that will handle the data being received and output the expected results. For this sprint, we identified two main functionalities, namely, the filtering and identification of parking spot sgiven certain parameters, and the calculation of fees after someone has finished using a parking spot, given their circumstances.
+In the processing layer, we decided to use self hosted scripts that will handle the data being received and output the expected results. For this sprint, we identified two main functionalities, namely, the filtering and identification of parking spot given certain parameters, and the calculation of fees after someone has finished using a parking spot, given their circumstances.
+
+Lastly, in the presentation layer, we have decide to employ software like Power BI and Tableu, to facilitate data analysis should the need present itself. The choice of these technologies was made due to the familiarity we share with said resources and because they allow for both simple and complex data views.
 
 # Architectural Design
 
