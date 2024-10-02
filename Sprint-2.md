@@ -14,7 +14,7 @@ For detailed documentation and deliverables, please refer to the following item 
 2. **Do we have information on the cheapest spots to park?**  
    Yes, then we can recommend a user park on one of those spots.
 
-2.1. **Do we have information on the nearest parking lots for the user?**  
+2.1. **Do we have real-time information on the user’s location?**  
    Yes, then we can recommend a user park on one of those nearby spots.
 
 3. **Do we have information on what parking lots have spots available for EV use?**  
@@ -124,13 +124,13 @@ Below are the implemented functionalities in the SeneParking that address the sp
 
 ### Map with real-time location
 - Function: A blue dot will show the user current location in real-time, working with the mobile device location sensors.
-- BQ: Do we have information on the nearest parking lots for the user?
-- Answer:
+- BQ: Do we have real-time information on the user’s location?
+- Answer: Yes, this functionality identifies the user's exact location and displays nearby parking lots on the map, improving the overall parking experience helping him locate himself in the map and nearby parking spots.
 
 ### Detailed information for Santo Domingo (SD) parking lots
-- Function: 
-- BQ:
-- Answer:
+- Function: Provide detailed information on the status of parking spots in the SD, this includes: availability, price and additional services. 
+- BQ: Do we have real-time information on the user’s location?
+- Answer: Yes, with this, we can use his location and elaborate based on his context, using real-time location in the SD parking lot and suggest parking spots, we may even include EV spots availability withing the SD.
 
 ### Smart feature
 - Function: 
@@ -138,14 +138,14 @@ Below are the implemented functionalities in the SeneParking that address the sp
 - Answer:
 
 ### Authentication views
-- Function: 
-- BQ:
-- Answer:
+- Function: Login and registration views, enabling users to authenticate and securely use the functions withing the app. 
+- BQ: Which parking-related feature (spot reservation, real-time availability, or navigation assistance) is used most frequently by our users on a weekly basis?
+- Answer: Authentication will allow us to track behaviors and analyze the features the registered user used. That way we can know what feature is most/least used. 
 
 ### Red pin for SD parking lots on Google Maps
-- Function: 
-- BQ:
-- Answer:
+- Function: Displays a red pin in Google Maps that indicates the location of the available parking spots in the SD parking lot. 
+- BQ: Do we have real-time information on the user’s location?
+- Answer: Yes, as we have the users location, we can display with the red dots only those nearby available parking spots, helping him to successfully and effectively park. 
 
 ### Green pin for EV parking lots
 - Function: 
