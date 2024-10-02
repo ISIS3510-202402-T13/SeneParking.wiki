@@ -14,7 +14,7 @@ For detailed documentation and deliverables, please refer to the following item 
 2. **Do we have information on the cheapest spots to park?**  
    Yes, then we can recommend a user park on one of those spots.
 
-2.1. **Do we have information on the nearest parking lots for the user?**  
+2.1. **Do we have information on the nearest parking lots for the user?**
    Yes, then we can recommend a user park on one of the nearby spots.
 
 3. **Do we have information on what parking lots have spots available for EV use?**  
