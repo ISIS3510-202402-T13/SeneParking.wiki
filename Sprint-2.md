@@ -176,4 +176,4 @@ Below are the implemented functionalities in the SeneParking that address the sp
 
 # Ethics Components
 
-[Video](www.aca.com)
+[Video](https://1drv.ms/v/s!ArGoqBOEYY1snq1Zkfhq1MbKp4ILlA?e=uTK40j)
