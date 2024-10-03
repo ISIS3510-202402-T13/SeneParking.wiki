@@ -174,3 +174,6 @@ Below are the implemented functionalities in the SeneParking that address the sp
 - **BQ**: What is the average response time for real-time parking spot availability updates, and does it exceed our target of 1 second?
 - **Answer**: This feature will track the response time for parking spot availability updates, ensuring it remains below 1 second.
 
+# Ethics Components
+
+[Video](www.aca.com)
