@@ -142,12 +142,12 @@ Below are the implemented functionalities in the SeneParking that address the sp
 - **BQ**: Which parking-related feature (spot reservation, real-time availability, or navigation assistance) is used most frequently by our users on a weekly basis?
 - **Answer**: Authentication will allow us to track behaviors and analyze the features the registered user used. That way we can know what feature is most/least used. 
 
-### Red pin for SD parking lots on Google Maps
-- **Function**: Displays a red pin in Google Maps that indicates the location of the available parking spots in the SD parking lot. 
+### A pin for SD parking lots on Google Maps
+- **Function**: Displays a pin in Google Maps that indicates the location of the available parking spots in the SD parking lot. Given that it is a parking lot with spots for electronic vehicles it is shown in blue. Parking lots without EV spots are shown in green and full parking lots are shown in red.
 - **BQ**: Do we have real-time information on the user’s location?
 - **Answer**: Yes, as we have the users location, we can display with the red dots only those nearby available parking spots, helping him to successfully and effectively park. 
 
-### Green pin for EV parking lots
+### Blue pin for EV parking lots
 - **Function**: Displays a green pin in Google Maps that indicates the location of the available EV parking spots in the SD parking lot. 
 - **BQ**: Do we have information on what parking lots have spots available for EV use?
 - **Answer**: Yes, this feature helps EV users identify nearby available spots. Getting rid of the time it takes to locate one. 
