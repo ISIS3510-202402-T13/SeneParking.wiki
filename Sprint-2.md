@@ -132,10 +132,10 @@ Below are the implemented functionalities in the SeneParking that address the sp
 - **BQ**: Do we have real-time information on the user’s location?
 - **Answer**: Yes, with this, we can use his location and elaborate based on his context, using real-time location in the SD parking lot and suggest parking spots, we may even include EV spots availability withing the SD.
 
-### Smart feature
-- **Function**: 
-- **BQ**:
-- **Answer**:
+### Smart feature: Plate Recognition for Real-Time Parking Updates
+- **Function**: This feature integrates the university’s plate reading software to provide up-to-the-minute information about parking availability. It automates parking processes by reading license plates, reducing the need for manual inputs, and streamlining the user experience.
+- **BQ**: What is the average response time for real-time parking spot availability updates, and does it exceed our target of 1 second?
+- **Answer**: The plate recognition system enhances real-time data collection, ensuring that parking availability updates are timely and accurate, helping us stay within the 1-second response time target.
 
 ### Authentication views
 - **Function**: Login and registration views, enabling users to authenticate and securely use the functions withing the app. 
@@ -151,28 +151,6 @@ Below are the implemented functionalities in the SeneParking that address the sp
 - **Function**: Displays a green pin in Google Maps that indicates the location of the available EV parking spots in the SD parking lot. 
 - **BQ**: Do we have information on what parking lots have spots available for EV use?
 - **Answer**: Yes, this feature helps EV users identify nearby available spots. Getting rid of the time it takes to locate one. 
-
-## Future Features
-
-### Recommendation of cheapest parking lot nearby
-- **Function**: Recommends the cheapest available spot based on real-time location and price data.
-- **BQ**: Do we have information on the cheapest spots to park?
-- Answer: Yes, this feature will analyze the pricing of various parking lots and recommend the most affordable options to users, particularly outside of SD where prices vary.
-
-### Recommendation of Available Parking Spots
-- **Function**: The system will recommend available parking spots based on real-time occupancy data from various parking lots.
-- **BQ**: Do we have real-time information on the user’s location?
-- **Answer**: Yes, this future functionality will recommend the most suitable nearby parking spots based on the user’s current location.
-
-### Crash prevention and app stability improvement
-- **Function**: Analyze and resolve sections of code where the app experiences frequent crashes, ensuring better overall stability.
-- **BQ**: How does the implementation of our real-time spot detection system impact both the app's performance metrics (such as server response time and data accuracy) and user behavior patterns (like frequency of app usage and time spent searching for parking)?
-- **Answer**: By improving app stability and performance, we can better track how users interact with the real-time spot detection system and how it impacts overall app usage.
-
-### Real-time Availability Updates
-- **Function**: Implement a system that provides real-time updates on the number of available parking spots, ensuring quick response times.
-- **BQ**: What is the average response time for real-time parking spot availability updates, and does it exceed our target of 1 second?
-- **Answer**: This feature will track the response time for parking spot availability updates, ensuring it remains below 1 second.
 
 # Ethics Components
 
