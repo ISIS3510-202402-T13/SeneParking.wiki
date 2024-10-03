@@ -132,10 +132,12 @@ Below are the implemented functionalities in the SeneParking that address the sp
 - **BQ**: Do we have real-time information on the user’s location?
 - **Answer**: Yes, with this, we can use his location and elaborate based on his context, using real-time location in the SD parking lot and suggest parking spots, we may even include EV spots availability withing the SD.
 
-### Smart feature: Plate Recognition for Real-Time Parking Updates
-- **Function**: This feature integrates the university’s plate reading software to provide up-to-the-minute information about parking availability. It automates parking processes by reading license plates, reducing the need for manual inputs, and streamlining the user experience.
-- **BQ**: What is the average response time for real-time parking spot availability updates, and does it exceed our target of 1 second?
-- **Answer**: The plate recognition system enhances real-time data collection, ensuring that parking availability updates are timely and accurate, helping us stay within the 1-second response time target.
+### Smart Feature: Automated License Plate Recognition for Seamless Parking Access and Payment
+
+- **Function**: This feature integrates advanced license plate recognition technology at parking lot entrances and exits. When a car approaches the entrance, the system quickly scans and recognizes the license plate, automatically opening the barrier for registered users. Upon exit, the system again recognizes the plate, calculates the parking duration, and automatically charges the user's linked account based on the time spent.
+- **BQ**: What is the accuracy rate of our license plate recognition system for entry and exit transactions, and how does it impact user wait times at parking barriers?
+- **Answer**: The license plate recognition system significantly reduces wait times at parking barriers by automating the entry and exit process. It eliminates the need for manual ticket dispensing or card swiping. The system's accuracy rate directly correlates with smoother traffic flow and user satisfaction. For instance, an accuracy rate of 98% could mean that only 2 out of 100 cars might require manual intervention, dramatically reducing queue times compared to traditional systems.
+- **Value Addition**: This smart feature enhances the user experience by providing a frictionless, contactless parking process. It eliminates the need for physical tickets or access cards, reducing the potential for lost tickets or forgotten payments. The automatic calculation and charging based on actual parking time ensure fair and transparent billing. Moreover, the system can provide valuable data on parking patterns and usage, allowing for more efficient management of parking resources and potentially informing future expansion decisions.
 
 ### Authentication views
 - **Function**: Login and registration views, enabling users to authenticate and securely use the functions withing the app. 
