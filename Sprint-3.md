@@ -1,6 +1,59 @@
-## 1. Design solutions with eventual connectivity strategies and argue your choices. You must describe which eventual connectivity scenarios are you going to manage. Moreover, you should describe your eventual connectivity scenarios and show how the app behaves on them.
+# 1. Eventual Connectivity Scenarios and Their Solutions
 
-### a. Multi-Threading/Concurrency Strategy
+
+SeneParking operates in an environment where network reliability cannot be guaranteed. Students and faculty often navigate through areas with poor connectivity within campus buildings, underground parking structures, or during peak usage times. Our eventual connectivity strategy is designed to ensure the app remains functional and reliable across various network conditions, providing a seamless parking experience even when connectivity is compromised.
+
+## Core Connectivity Scenarios
+
+### Complete Network Loss
+
+The most challenging scenario occurs when a user completely loses network connectivity. This typically happens in underground parking areas or elevators. In these situations, the app transitions smoothly into an offline mode that maintains critical functionality. The app continues to operate using locally cached data, including the last known state of parking spots, stored maps, and user information.
+
+When operating in offline mode, the app clearly communicates its status to users through a persistent indicator. Any actions that require network connectivity are queued locally, with the app providing immediate feedback to users about the status of their requests. For example, if a user attempts to reserve a parking spot, the app securely stores the data and processes it automatically once connectivity is restored. In this specific case, it must notify the user wether or not the desired parking spot still is available.
+
+### Intermittent Connectivity
+
+Perhaps more common than complete network loss is the challenge of intermittent connectivity, where users experience frequent connection drops or unstable network conditions. This scenario requires a more nuanced approach to data synchronization and user experience management.
+
+The app implements a progressive loading strategy that prioritizes essential information. When connectivity is unstable, the app focuses on maintaining real-time parking spot availability updates while deferring less critical data synchronization like analytics. This ensures that users can still find parking lots and reserve parking spots even under sub-optimal network conditions.
+
+To handle this scenario effectively, the app implements an optimistic update system. When a user performs an action, the app immediately shows the expected result while attempting to synchronize with the server in the background. If synchronization fails, the app queues the operation and continues to retry using an exponential backoff strategy to prevent network congestion.
+
+### Weak but Stable Connectivity
+
+In situations where users have consistent but poor network connections, the app adapts its behavior to optimize for reduced bandwidth usage. This commonly occurs during peak hours when network infrastructure is under heavy load. The app implements adaptive quality controls that automatically reduces the frequency of real-time updates to match available bandwidth.
+
+## Technical Implementation Approach
+
+SeneParking's connectivity strategy revolves around three core components: a Local Storage Manager for offline data persistence, a Sync Manager for handling data synchronization, and a Network Monitor for detecting connectivity changes. These components work together to maintain app functionality across varying network conditions, focusing particularly on critical features like user registration, map display, and parking reservations.
+
+The system prioritizes data synchronization based on user impact, with registration and reservations taking precedence over less critical updates like user preferences or historical data. This ensures that when connectivity returns, the most important user operations are processed first.
+
+## Feature-Specific Adaptations
+
+### User Registration
+
+During online operation, user registration proceeds normally with immediate server validation and account creation. When offline, the system securely caches validated registration data locally and queues it for processing when connectivity returns. Users receive clear notification that their account creation is pending, and the system handles potential conflicts (like duplicate emails) upon synchronization.
+
+### Main Map and Parking Availability
+
+The map interface maintains a cache of parking lot locations and their last known availability status. During normal operation, it provides real-time updates of parking spot availability. When offline, it displays cached data with clear timestamps indicating when the information was last updated. This allows users to make informed decisions even with older data, while clearly communicating the data's age.
+
+### Parking Spot Reservation
+
+The reservation system allows users to queue reservation requests even when offline. During normal operation, reservations are processed immediately with real-time confirmation. In offline mode, the system stores reservation intents locally and provides users with provisional confirmations. When connectivity returns, these queued reservations are processed in order, with the system handling conflicts such as spots that are no longer available by suggesting alternatives.
+
+This streamlined approach ensures essential functionality remains available while maintaining data integrity and user trust. The system is transparent about its current operational status and data freshness, allowing users to make informed decisions regardless of connectivity state.
+
+## User Experience Considerations
+
+Throughout all connectivity scenarios, maintaining a clear and honest communication channel with users is crucial. The app uses a status indication system that keeps users informed about connectivity status and data freshness without being intrusive. When operating with cached data, the app clearly indicates this fact.
+
+Error handling is implemented with a user-first approach, providing clear feedback when operations fail due to connectivity issues. Rather than showing technical error messages, the app offers guidance on what to expect once connectivity is restored. The app also implements intelligent background syncing to minimize the impact on user experience. When connectivity is restored, the app prioritizes syncing operations based on their importance and the current context of use, ensuring that the most relevant data is updated first.
+
+# 2. Implemented Strategies
+
+## a. Multi-Threading/Concurrency Strategy
 The parking reservation feature implemented uses a Concurrent Validation Strategy utilizing multiple background threads to efficiently process reservation requests. This strategy was chosen because making a parking reservation requires several independent validations - checking spot availability, processing payment information, and verifying user credentials - which traditionally would be performed sequentially, creating unnecessary delays and a poor user experience.
 
 Instead of performing these validations one after another, our strategy leverages Swift's Combine framework and dispatch queues to execute these operations concurrently on separate background threads. While the main thread remains responsible for the user interface, keeping the app responsive, multiple background threads simultaneously handle the intensive validation tasks. This approach significantly reduces the total processing time - what would typically take three or more seconds sequentially can be completed in just over a second, as the total time becomes only as long as the slowest individual validation.
@@ -11,14 +64,15 @@ To maintain thread safety, all UI updates are explicitly dispatched back to the 
 
 This concurrent validation strategy is particularly valuable in a real-world context where these operations would involve actual network calls, database queries, and payment processing systems, each with their own latencies and potential points of failure. The strategy's design allows for easy extension with additional validation steps or processes without significantly impacting the overall performance or user experience, making it a robust solution for handling complex, multi-step operations in mobile applications.
 
-### b. Local Storage Strategy
-### c. Eventual Connectivity Strategy
-### d. Caching strategy
+## b. Local Storage Strategy
+## c. Eventual Connectivity Strategy
+## d. Caching strategy
 
-## 2. Implemented Features
+# 3. Implemented Features
 
-## 3. Implemented Business Questions
+# 4. Implemented Business Questions
+* How can we improve both user satisfaction and parking space utilization by implementing a real-time reservation system that processes multiple validations concurrently?
 
-## 4. Ethics
+# 5. Ethics
 
 
