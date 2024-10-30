@@ -3,7 +3,7 @@
 
 SeneParking operates in an environment where network reliability cannot be guaranteed. Students and faculty often navigate through areas with poor connectivity within campus buildings, underground parking structures, or during peak usage times. Our eventual connectivity strategy is designed to ensure the app remains functional and reliable across various network conditions, providing a seamless parking experience even when connectivity is compromised.
 
-## Core Connectivity Scenarios
+## a. Core Connectivity Scenarios
 
 ### Complete Network Loss
 
@@ -23,13 +23,13 @@ To handle this scenario effectively, the app implements an optimistic update sys
 
 In situations where users have consistent but poor network connections, the app adapts its behavior to optimize for reduced bandwidth usage. This commonly occurs during peak hours when network infrastructure is under heavy load. The app implements adaptive quality controls that automatically reduces the frequency of real-time updates to match available bandwidth.
 
-## Technical Implementation Approach
+## b. Technical Implementation Approach
 
 SeneParking's connectivity strategy revolves around three core components: a Local Storage Manager for offline data persistence, a Sync Manager for handling data synchronization, and a Network Monitor for detecting connectivity changes. These components work together to maintain app functionality across varying network conditions, focusing particularly on critical features like user registration, map display, and parking reservations.
 
 The system prioritizes data synchronization based on user impact, with registration and reservations taking precedence over less critical updates like user preferences or historical data. This ensures that when connectivity returns, the most important user operations are processed first.
 
-## Feature-Specific Adaptations
+## c. Feature-Specific Adaptations
 
 ### User Registration
 
@@ -45,7 +45,7 @@ The reservation system allows users to queue reservation requests even when offl
 
 This streamlined approach ensures essential functionality remains available while maintaining data integrity and user trust. The system is transparent about its current operational status and data freshness, allowing users to make informed decisions regardless of connectivity state.
 
-## User Experience Considerations
+## d. User Experience Considerations
 
 Throughout all connectivity scenarios, maintaining a clear and honest communication channel with users is crucial. The app uses a status indication system that keeps users informed about connectivity status and data freshness without being intrusive. When operating with cached data, the app clearly indicates this fact.
 
