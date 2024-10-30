@@ -5,4 +5,7 @@ Welcome to the SeneParking wiki! Please use the Project Sidebar to navigate to e
 
 [Sprint 2](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/Sprint-2)
 
+[Sprint 2](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/Sprint-3)
+
+
 
