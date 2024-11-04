@@ -66,7 +66,29 @@ This concurrent validation strategy is particularly valuable in a real-world con
 
 ## b. Local Storage Strategy
 ## c. Eventual Connectivity Strategy
+
+
 ## d. Caching strategy
+
+### Caching Strategy in SeneParking
+
+#### Where It Was Used
+The caching strategy was implemented in the **MainMapView** of SeneParking, specifically for fetching parking lot data from the database. This allows users to see parking lot details (locations, availability, EV spots, etc.) on the map even when the internet connection is unavailable or disrupted. The cached data is retained in the device’s local memory while the app remains open, providing users a smoother experience with continuous access to critical information.
+
+#### Why It Was Used
+The caching strategy was introduced to address two primary needs:
+1. **Offline Availability**: Since users may access the app in areas with limited connectivity, caching allows them to continue viewing parking lot information when offline.
+2. **Performance Optimization**: Reducing repeated requests to the database minimizes load times and network usage, optimizing app performance and improving responsiveness.
+
+#### Strategy Overview
+The caching approach used is **In-Memory Caching**. This strategy stores parking lot data locally in memory while the app is running, avoiding the need for repeated database fetches. 
+
+Here's a general breakdown of the strategy:
+- **Data Fetching and Storing**: Parking lot data is fetched from the database on the map's initial load or whenever there is a request to refresh. The data is then saved into an in-memory array, which acts as the cache.
+- **Data Retrieval**: If users return to the map or adjust filters, the app first checks the cached data rather than querying the database again, resulting in faster response times.
+- **Cache Refresh**: Users can refresh the cache manually by triggering a fetch action (for instance, reloading the map or navigating back to the main screen). This flexibility ensures that data accuracy is maintained while also allowing offline access when needed.
+
+This strategy aligns well with cross-platform implementations, as both iOS (Swift) and Android (Kotlin) can support similar in-memory storage models, making it adaptable across mobile platforms.
 
 # 3. Implemented Features
 
