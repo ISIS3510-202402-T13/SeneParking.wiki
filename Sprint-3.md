@@ -74,8 +74,27 @@ Our local storage strategy in SeneParking focuses on user experience by reducing
 
 This strategy aligns with SeneParking’s focus on reliability and user-centric design, ensuring essential functionality and improved performance by reducing unnecessary network requests.
 
-## c. Eventual Connectivity Strategy
+## c. Eventual Connectivity Strategy in SeneParking
 
+### Where It Was Used
+The eventual connectivity strategy was implemented across critical app features including **User Registration**, **MainMapView**, and **Parking Spot Reservation** components. The strategy ensures the app remains functional during network interruptions by implementing robust offline capabilities and synchronization mechanisms.
+
+### Why It Was Used
+The strategy addresses three key scenarios:
+1. **Complete Network Loss**: Common in underground parking areas and elevators
+2. **Intermittent Connectivity**: Frequent connection drops in campus buildings
+3. **Weak but Stable Connectivity**: Peak usage times with reduced bandwidth
+
+### Strategy Overview
+The approach uses a **Progressive Loading and Queuing System**. This strategy maintains app functionality across varying network conditions while ensuring data integrity and user trust.
+
+Here's how the strategy works:
+* **Offline Mode Operation**: The app transitions smoothly to offline mode using locally cached data, clearly indicating connectivity status to users
+* **Data Synchronization**: When connectivity returns, the system prioritizes syncing critical operations (like reservations) using an exponential backoff strategy
+* **Progressive Loading**: Essential information like parking spot availability is prioritized over less critical data during poor connectivity
+* **Optimistic Updates**: The app shows expected results immediately while attempting background synchronization, queuing operations if sync fails
+
+This strategy ensures seamless operation across different network conditions while maintaining transparency with users about data freshness and system status.
 
 ## d. Caching strategy
 
