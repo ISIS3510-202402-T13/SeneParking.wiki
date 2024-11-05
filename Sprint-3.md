@@ -92,6 +92,41 @@ This strategy aligns well with cross-platform implementations, as both iOS (Swif
 
 # 3. Implemented Features
 
+### Parking Lot Registration Feature in SeneParking
+
+#### Purpose
+The **Parking Lot Registration** feature allows parking lot owners to add their parking lot information directly to the SeneParking system. This information includes essential details such as the name, coordinates, availability, EV spots, rates, and operating hours. This feature aims to keep parking information accurate and updated, ultimately improving user experience by providing real-time data.
+
+#### Implementation Overview
+The feature is implemented in the **RegisterParkingLotView**, a dedicated SwiftUI view that owners can access via the "I'm a Parking Lot Owner" button on the SignInView. It uses Firestore as the backend to store and manage the parking lot data.
+
+#### Feature Details
+
+1. **Form Structure**: The form in the RegisterParkingLotView includes the following input fields:
+   - **Parking Lot Name**: Text field for identifying the parking lot.
+   - **Fare per Day**: Number input field to specify daily rates.
+   - **Open and Close Time**: Text fields that accept time in "hh:mmam" or "hh:mmpm" format.
+   - **Available Spots and EV Spots**: Number fields for standard and EV spots, indicating parking capacity.
+   - **Coordinates (Latitude and Longitude)**: Number fields for the parking lot's geographic location.
+   
+2. **Validation**: Each input field has validations that ensure:
+   - All required fields are completed.
+   - Proper formats are followed (e.g., time format for open and close hours).
+   - Data types are appropriate (e.g., integers for available spots and fare).
+   If a field contains invalid input, a descriptive error message appears below that specific field, helping users resolve issues efficiently.
+
+3. **Data Submission**: Upon successful validation, the form sends a **POST request** to Firestore, creating a new entry in the database. The parking lot information is then accessible within the app's map view for end-users.
+
+4. **Error Handling**: If registration fails, users see specific error messages detailing what went wrong. For instance, if network issues prevent saving to Firestore, a network-related error message appears, ensuring users understand the problem without ambiguity.
+
+#### User Flow
+1. **Accessing the Feature**: After signing in, owners navigate to the registration form.
+2. **Inputting Details**: Owners complete the form with their parking lot information.
+3. **Validating and Submitting**: If the data is valid, the form submits to Firestore; otherwise, targeted error messages guide the owner to correct any issues.
+4. **Confirmation**: On success, a confirmation message appears, and the parking lot becomes visible on the map for users.
+
+This feature is built to be adaptable across platforms and could be similarly implemented in Android (Kotlin), ensuring a seamless experience for parking lot owners regardless of device type.
+
 # 4. Implemented Business Questions
 * How can we improve both user satisfaction and parking space utilization by implementing a real-time reservation system that processes multiple validations concurrently?
 
