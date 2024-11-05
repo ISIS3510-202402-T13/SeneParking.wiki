@@ -170,8 +170,48 @@ The feature is implemented in the **RegisterParkingLotView**, a dedicated SwiftU
 
 This feature is built to be adaptable across platforms and could be similarly implemented in Android (Kotlin), ensuring a seamless experience for parking lot owners regardless of device type.
 
+### Parking Lot Reservation Feature in SeneParking
+
+#### Purpose
+The **Parking Lot Reservation** feature allows parking users to book a parking spot on the SeneParking app. This information includes essential details such as the name, coordinates, availability, EV spots, rates, and operating hours for the chosen parking spot. This feature aims to keep parking information accurate and updated, ultimately improving user experience by providing real-time data.
+
+#### Implementation Overview
+The feature is implemented in the **ReserveParkingLotView**, a dedicated SwiftUI view that users can access via the parking lot detail view.
+
+#### Feature Details
+
+1. **Form Structure**: The form in the `ReserveParkingSpotView` includes the following input fields:
+   - **User ID**: Hidden field that captures the user's identifier for reservation tracking.
+   - **Parking Lot ID**: Hidden field that identifies the specific parking lot for the reservation.
+   - **Spot Type**: Dropdown selection for choosing between standard and EV spots.
+   - **Reservation Date and Time**: Date and time pickers that allow users to set their desired reservation period, with time fields in "hh:mmam" or "hh:mmpm" format.
+   - **Duration**: Number input field for specifying the reservation length in hours.
+   
+2. **Validation**: Each input field has validations to ensure:
+   - All required fields are completed accurately.
+   - Proper formats are followed (e.g., time format for reservation start and end times).
+   - The reservation duration does not exceed the parking lot's operating hours.
+   If any field contains invalid input, a descriptive error message appears below that specific field, guiding users in resolving issues quickly.
+
+3. **Data Submission**: Upon successful validation, the form sends a **POST request** to Firestore, creating a new reservation entry in the database. The system checks for spot availability in real-time, ensuring concurrent requests can be handled without double-booking spots.
+
+4. **Error Handling**: If the reservation fails, users receive specific error messages that explain the issue. For example, if a spot becomes unavailable during submission due to concurrent requests, an availability error message appears, prompting the user to select a new time or spot.
+
+#### User Flow
+1. **Accessing the Feature**: After logging in, users navigate to the spot reservation form.
+2. **Inputting Details**: Users complete the form with their reservation details, including selecting the parking spot type, date, and time.
+3. **Validating and Submitting**: If the data is valid, the reservation is submitted to Firestore, with real-time availability checks to prevent double-booking. Otherwise, targeted error messages guide the user in correcting any issues.
+4. **Confirmation**: Upon successful reservation, a confirmation message appears, and the spot is marked as reserved for the specified time, visible on the app's map view.
+
+This feature is built to support high concurrency, ensuring accurate spot tracking even with simultaneous requests, and can be implemented similarly across platforms like Android (Kotlin) for a seamless experience across devices.
+
+
+
+
 # 4. Implemented Business Questions
 * How can we improve both user satisfaction and parking space utilization by implementing a real-time reservation system that processes multiple validations concurrently?
+
+* How can the app improve user satisfaction and optimize parking space usage by implementing a real-time, concurrent reservation system with validations that ensure availability and prevent double-booking?
 
 # 5. Ethics
 
