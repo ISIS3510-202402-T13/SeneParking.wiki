@@ -175,4 +175,4 @@ This feature is built to be adaptable across platforms and could be similarly im
 
 # 5. Ethics
 
-
+[Ethics Video](https://1drv.ms/v/s!ArGoqBOEYY1sns4Oih7_6eHC6QeUjA?e=CFjSgR)
