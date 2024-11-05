@@ -100,6 +100,40 @@ Here's a general breakdown of the strategy:
 This strategy aligns well with cross-platform implementations, as both iOS (Swift) and Android (Kotlin) can support similar in-memory storage models, making it adaptable across mobile platforms.
 
 # 3. Implemented Features
+## Past
+### Map with real-time location
+- **Function**: A blue dot will show the user current location in real-time, working with the mobile device location sensors.
+- **BQ**: Do we have real-time information on the user’s location?
+- **Answer**: Yes, this functionality identifies the user's exact location and displays nearby parking lots on the map, improving the overall parking experience helping him locate himself in the map and nearby parking spots.
+
+### Detailed information for Santo Domingo (SD) parking lots
+- **Function**: Provide detailed information on the status of parking spots in the SD, this includes: availability, price and additional services. 
+- **BQ**: Do we have real-time information on the user’s location?
+- **Answer**: Yes, with this, we can use his location and elaborate based on his context, using real-time location in the SD parking lot and suggest parking spots, we may even include EV spots availability withing the SD.
+
+### Smart Feature: Automated License Plate Recognition for Seamless Parking Access and Payment
+
+- **Function**: This feature integrates advanced license plate recognition technology at parking lot entrances and exits. When a car approaches the entrance, the system quickly scans and recognizes the license plate, automatically opening the barrier for registered users. Upon exit, the system again recognizes the plate, calculates the parking duration, and automatically charges the user's linked account based on the time spent.
+- **BQ**: What percentage of users have clicked on the license plate recognition beta feature for automated entry?
+- **Answer**: This business question helps us gauge user interest and adoption of the new license plate recognition feature. A high percentage of clicks indicates strong user interest, suggesting that the feature is addressing a real need. For example, if 75% of users have clicked on the beta feature, it shows a high level of curiosity and potential adoption, indicating that we should prioritize fully implementing and refining this feature.
+- **Value Addition**: This smart feature enhances the user experience by providing a frictionless, contactless parking process. It eliminates the need for physical tickets or access cards, reducing the potential for lost tickets or forgotten payments. The automatic calculation and charging based on actual parking time ensure fair and transparent billing. Moreover, the system can provide valuable data on parking patterns and usage, allowing for more efficient management of parking resources and potentially informing future expansion decisions.
+
+### Authentication views
+- **Function**: Login and registration views, enabling users to authenticate and securely use the functions withing the app. 
+- **BQ**: Which parking-related feature (spot reservation, real-time availability, or navigation assistance) is used most frequently by our users on a weekly basis?
+- **Answer**: Authentication will allow us to track behaviors and analyze the features the registered user used. That way we can know what feature is most/least used. 
+
+### A pin for SD parking lots on Google Maps
+- **Function**: Displays a pin in Google Maps that indicates the location of the available parking spots in the SD parking lot. Given that it is a parking lot with spots for electronic vehicles it is shown in blue. Parking lots without EV spots are shown in green and full parking lots are shown in red.
+- **BQ**: Do we have real-time information on the user’s location?
+- **Answer**: Yes, as we have the users location, we can display with the red dots only those nearby available parking spots, helping him to successfully and effectively park. 
+
+### Blue pin for EV parking lots
+- **Function**: Displays a green pin in Google Maps that indicates the location of the available EV parking spots in the SD parking lot. 
+- **BQ**: Do we have information on what parking lots have spots available for EV use?
+- **Answer**: Yes, this feature helps EV users identify nearby available spots. Getting rid of the time it takes to locate one. 
+
+## Current 
 
 ### Parking Lot Registration Feature in SeneParking
 
