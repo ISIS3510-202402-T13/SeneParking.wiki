@@ -65,6 +65,15 @@ To maintain thread safety, all UI updates are explicitly dispatched back to the 
 This concurrent validation strategy is particularly valuable in a real-world context where these operations would involve actual network calls, database queries, and payment processing systems, each with their own latencies and potential points of failure. The strategy's design allows for easy extension with additional validation steps or processes without significantly impacting the overall performance or user experience, making it a robust solution for handling complex, multi-step operations in mobile applications.
 
 ## b. Local Storage Strategy
+
+Our local storage strategy in SeneParking focuses on user experience by reducing repeated authentication and ensuring access to personalized data offline. We use local storage to retain essential information, including:
+
+1. **User Credentials**: By securely storing user credentials locally, we eliminate the need for repeated logins, providing a seamless experience that allows users to access features immediately, especially in low-connectivity areas.
+
+2. **Favorite Parking Spots**: We store information on users' favorite parking spots locally, ensuring they can view and navigate to frequently visited locations even without connectivity. 
+
+This strategy aligns with SeneParking’s focus on reliability and user-centric design, ensuring essential functionality and improved performance by reducing unnecessary network requests.
+
 ## c. Eventual Connectivity Strategy
 
 
