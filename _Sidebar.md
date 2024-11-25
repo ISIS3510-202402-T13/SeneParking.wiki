@@ -21,5 +21,8 @@
 ### Sprint 3
 - [Sprint 3: Home](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/Sprint-3)
 
+### Sprint 4
+- [Sprint 4: Home](https://github.com/ISIS3510-202402-T13/SeneParking/wiki/Sprint-4)
+
 
 
