@@ -53,9 +53,9 @@ Business partners gain access to a targeted university demographic and valuable 
 - *y esta*
 
 ## c. Sprint 4:
-- *esta [multi-threading/concurrency strategy]*
-- *esta [local storage strategy]*
-- *y esta [caching strategy*
+- Cancel Reservation [multi-threading/concurrency strategy]
+- Manage a Parking Lot [local storage strategy by saving Parking Lot id]
+- Pagos [caching strategy - see 5 previews payments]
 - *Note:* Every feature has Eventual Connectivity (ECn) strategies related to it. For the first feature, X does Y. For the second feature, X does Y. For the third feature, X does Y.
 
 # 4. Final List of Implemented Views
@@ -70,9 +70,9 @@ Business partners gain access to a targeted university demographic and valuable 
 - *y esta*
 
 ## c. Sprint 4:
-- *esta*
-- *esta*
-- *y esta*
+- My Reservations
+- Payments
+- Parking Lot Manager (2 views: log into an existing Parking Lot and Manage the Parking Lot)
 
 # 5. Final List of Implemented Business Questions
 ## a. Sprint 2:
