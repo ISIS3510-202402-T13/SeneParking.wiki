@@ -76,9 +76,43 @@ Business partners gain access to a targeted university demographic and valuable 
 
 # 5. Final List of Implemented Business Questions
 ## a. Sprint 2:
-- *esta*
-- *esta*
-- *y esta*
+- Type 1:
+
+    What is the average response time for real-time parking spot availability updates, and does it exceed our target of 1 second?
+
+- Type 2:
+
+    Do we have information on the cheapest spots to park?
+    Yes, then we can recommend a user park on one of those spots.
+
+    Do we have real-time information on the user’s location?
+    Yes, then we can recommend a user park on one of those nearby spots.
+
+    Do we have information on what parking lots have spots available for EV use?
+    Yes, then we can recommend an EV user park on one of those spots.
+
+    What percentage of users activate the in-app navigation feature when approaching the campus parking areas?
+    Greater than 75%, then we can recommend the routes for the in-app navigation based on the insight on traffic gathered from other users’ phones.
+
+    On average, what parking payment option is used the most by the users of the app?
+    Parking payment option XXXX, then we can arrange the parking payment option list to give more visibility to option XXXX.
+
+- Type 3:
+
+    Which parking-related feature (spot reservation, real-time availability, or navigation assistance) is used most frequently by our users on a weekly basis?
+
+    What percentage of users have clicked on the license plate recognition beta feature for automated entry?
+
+    Is the usage frequency of parking spots in the Santodomingo building through our app exceeding the parking lot's capacity? Consequently, should we expand to nearby independent parking lots?
+
+- Type 4:
+
+    We are a business that collects real-time position data about our users. What are the geographical locations within the city where many students go through at a given time while commuting?
+    Those locations are X, Y, and Z, then we can sell this information to marketing agencies that are interested in advertising products to students.
+
+- Type 5:
+
+    How does the implementation of our real-time spot detection system impact both the app's performance metrics (such as server response time and data accuracy) and user behavior patterns (like frequency of app usage and time spent searching for parking)?
 
 ## b. Sprint 3:
 - *esta*
