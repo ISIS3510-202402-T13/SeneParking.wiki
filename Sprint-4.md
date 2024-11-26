@@ -115,9 +115,8 @@ Business partners gain access to a targeted university demographic and valuable 
     How does the implementation of our real-time spot detection system impact both the app's performance metrics (such as server response time and data accuracy) and user behavior patterns (like frequency of app usage and time spent searching for parking)?
 
 ## b. Sprint 3:
-- *esta*
-- *esta*
-- *y esta*
+- How can we improve both user satisfaction and parking space utilization by implementing a real-time reservation system that processes multiple validations concurrently?
+- How can the app improve user satisfaction and optimize parking space usage by implementing a real-time, concurrent reservation system with validations that ensure availability and prevent double-booking?
 
 ## c. Sprint 4:
 - *esta*
