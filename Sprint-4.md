@@ -55,7 +55,10 @@ Business partners gain access to a targeted university demographic and valuable 
 ## c. Sprint 4:
 - Cancel Reservation [multi-threading/concurrency strategy]
 - Manage a Parking Lot [local storage strategy by saving Parking Lot id]
-- Pagos [caching strategy - see 5 previews payments]
+- **Payments**: The SeneParking payment system provides a streamlined process for users to pay for their parking reservations. The feature supports multiple payment methods including credit/debit cards and digital payment platforms (Nequi and Daviplata), with real-time validation and clear feedback. Users can view their payment summary, including duration and total amount, before confirming their transaction. The interface guides users through the payment process with intuitive form progression and clear error messages, ensuring a smooth experience from reservation to payment completion.
+
+**Caching Strategy**
+The feature implements a lightweight caching system using UserDefaults, storing only non-sensitive payment information to enhance user experience while maintaining security. The system caches the last four digits of previously used cards, cardholder names, and a payment history log (limited to the last 10 transactions). This approach allows returning users to quickly select previous payment methods while still requiring secure information (CVV, expiry date) for each transaction. The caching strategy was chosen for its simplicity, built-in persistence, and minimal storage footprint, perfectly suiting the app's needs without compromising security or user privacy.
 - *Note:* Every feature has Eventual Connectivity (ECn) strategies related to it. For the first feature, X does Y. For the second feature, X does Y. For the third feature, X does Y.
 
 # 4. Final List of Implemented Views
@@ -70,9 +73,9 @@ Business partners gain access to a targeted university demographic and valuable 
 - *y esta*
 
 ## c. Sprint 4:
-- My Reservations
-- Payments
-- Parking Lot Manager (2 views: log into an existing Parking Lot and Manage the Parking Lot)
+- **My Reservations**:
+- **Payments**: Handles the final step of the parking reservation process. It appears after a successful spot reservation and consists of three main sections: a payment summary card displaying reservation details and total amount, a payment method selector with support for cards and digital payments, and a dynamic form that adapts based on the selected payment method. When using card payments, the view presents a form with real-time formatting and validation for card number, expiration date, and CVV, along with the option to save card information for future use. The view maintains the app's existing design language, using consistent colors, spacing, and feedback mechanisms, while adding specific UI elements for payment processing such as loading states during transaction processing and success/failure alerts. Navigation is handled automatically, with the view appearing after reservation confirmation and returning to the main map upon successful payment.
+- **Parking Lot Manager**: (2 views: log into an existing Parking Lot and Manage the Parking Lot)
 
 # 5. Final List of Implemented Business Questions
 ## a. Sprint 2:
