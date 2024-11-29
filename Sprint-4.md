@@ -37,7 +37,7 @@ Business partners gain access to a targeted university demographic and valuable 
 # 2. Micro-Optimization Strategies
 ## a. Initial Performance Evaluation
 
-Scenario steps:
+**Scenario steps:**
 
 1. Open the app and log in.
 2. Search for a parking lot.
