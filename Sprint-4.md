@@ -37,14 +37,13 @@ Business partners gain access to a targeted university demographic and valuable 
 # 2. Micro-Optimization Strategies
 ## a. Initial Performance Evaluation
 
-Scenario Testing Overview:
+Scenario steps:
 
-The test involves the following steps:
+1. Open the app and log in.
+2. Search for a parking lot.
+3. Make a reservation.
 
-Open the app and log in.
-Search for a parking lot.
-Make a reservation.
-Our objective is to conduct a performance evaluation prior to implementing micro-optimizations. Based on the results, we will propose targeted micro-optimization strategies and perform a subsequent round of testing to assess their impact.
+Our objective is to conduct a performance evaluation before implementing micro-optimizations. Based on the results, we will propose targeted micro-optimization strategies and perform a subsequent round of testing to assess their impact.
 
 We are utilizing the Xcode Instruments tool to measure key performance metrics, including overdrawing, CPU usage, GPU performance, and memory management efficiency.
 
