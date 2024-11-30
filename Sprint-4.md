@@ -41,11 +41,31 @@ Business partners gain access to a targeted university demographic and valuable 
 
 1. Open the app and log in.
 2. Search for a parking lot.
-3. Make a reservation.
+3. Make a reservation and select payment.
 
 Our objective is to conduct a performance evaluation before implementing micro-optimizations. Based on the results, we will propose targeted micro-optimization strategies and perform a subsequent round of testing to assess their impact.
 
 We are utilizing the Xcode Instruments tool to measure key performance metrics, including overdrawing, CPU usage, GPU performance, and memory management efficiency.
+
+### Pre-Micro Optimization Analysis of SeneParking
+Key Findings:
+CPU Utilization:
+
+High usage on the main thread dominated by operations such as dyld3::MachOFile (dynamic linking) and strcmp (string comparisons).
+Dynamic linker overhead suggests inefficiencies in loading frameworks and resolving dependencies during runtime.
+Memory Allocations:
+
+Significant transient memory usage (~2.7 GB) indicates heavy reliance on temporary memory for operations like animations and image processing.
+Persistent memory (~155 MB) is within reasonable limits, but high transient allocation may impact low-memory devices.
+Leaks and GPU:
+
+No memory leaks detected, confirming effective use of ARC.
+No GPU usage recorded, implying that rendering tasks may be CPU-bound, potentially impacting performance in animation-heavy interfaces.
+Performance Bottlenecks:
+
+The app's initialization and runtime operations are slowed by dependency resolution and frequent string operations.
+Animation-related processes (Core Animation) contribute to transient memory usage, which could be optimized.
+
 
 ## b. Strategies' Design and Justification
 
