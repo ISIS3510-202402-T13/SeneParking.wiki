@@ -91,6 +91,7 @@ Impact: Reduces runtime CPU usage on the main thread, improving responsiveness.
 Safety: Non-disruptive changes that maintain existing functionality while enhancing code readability and scalability.
 
 **Example**
+
 Before:
 
 `if parkingState == "reserved" { handleReservation() }`
