@@ -74,6 +74,34 @@ Animation-related processes (Core Animation) contribute to transient memory usag
 
 ## b. Strategies' Design and Justification
 
+**String Handling Optimization: **
+**Design**
+
+- Replace Raw Strings with Enums: Use enums instead of raw strings for states (e.g., reserved, available) to enable efficient comparisons.
+
+- Cache or Precompute Results: Store results of frequent string comparisons or use hashed values to reduce redundant operations.
+
+- Dictionary-Based Logic: Replace multiple conditional checks with dictionary lookups for faster and cleaner code.
+
+**Justification**
+
+Why: Profiling revealed excessive strcmp calls causing CPU inefficiencies.
+Impact: Reduces runtime CPU usage on the main thread, improving responsiveness.
+Safety: Non-disruptive changes that maintain existing functionality while enhancing code readability and scalability.
+
+**Example**
+Before:
+
+`if parkingState == "reserved" { handleReservation() }`
+
+After:
+
+`enum ParkingState: String { case reserved, available }`
+`let actions: [ParkingState: () -> Void] = [.reserved: handleReservation]`
+`if let state = ParkingState(rawValue: parkingState) { actions[state]?() }`
+
+**Conclusion**: This optimization is a high-impact improvement for SeneParking.
+
 ## c. Post-Optimization Performance Evaluation
 
 # 3. Final List of Implemented Features
