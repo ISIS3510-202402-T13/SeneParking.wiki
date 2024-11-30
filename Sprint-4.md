@@ -74,7 +74,8 @@ Animation-related processes (Core Animation) contribute to transient memory usag
 
 ## b. Strategies' Design and Justification
 
-**String Handling Optimization: **
+**String Handling Optimization:**
+
 **Design**
 
 - Replace Raw Strings with Enums: Use enums instead of raw strings for states (e.g., reserved, available) to enable efficient comparisons.
@@ -96,7 +97,7 @@ Before:
 
 After:
 
-`enum ParkingState: String { case reserved, available }`
+`enum ParkingState: String { case reserved, available }/n a`
 `let actions: [ParkingState: () -> Void] = [.reserved: handleReservation]`
 `if let state = ParkingState(rawValue: parkingState) { actions[state]?() }`
 
