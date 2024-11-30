@@ -48,6 +48,9 @@ Our objective is to conduct a performance evaluation before implementing micro-o
 We are utilizing the Xcode Instruments tool to measure key performance metrics, including overdrawing, CPU usage, GPU performance, and memory management efficiency.
 
 ### Pre-Micro Optimization Analysis of SeneParking
+
+![image](https://github.com/user-attachments/assets/3194ab26-5418-4ff1-99e5-a52a4634e3e7)
+
 1. CPU Utilization:
 
 High usage on the main thread dominated by operations such as dyld3::MachOFile (dynamic linking) and strcmp (string comparisons).
