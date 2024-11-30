@@ -97,8 +97,10 @@ Before:
 
 After:
 
-`enum ParkingState: String { case reserved, available }/n a`
+`enum ParkingState: String { case reserved, available }`
+
 `let actions: [ParkingState: () -> Void] = [.reserved: handleReservation]`
+
 `if let state = ParkingState(rawValue: parkingState) { actions[state]?() }`
 
 **Conclusion**: This optimization is a high-impact improvement for SeneParking.
