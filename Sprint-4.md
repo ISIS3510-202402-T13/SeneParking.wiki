@@ -87,7 +87,9 @@ Animation-related processes (Core Animation) contribute to transient memory usag
 **Justification**
 
 Why: Profiling revealed excessive strcmp calls causing CPU inefficiencies.
+
 Impact: Reduces runtime CPU usage on the main thread, improving responsiveness.
+
 Safety: Non-disruptive changes that maintain existing functionality while enhancing code readability and scalability.
 
 **Example**
