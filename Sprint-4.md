@@ -112,16 +112,20 @@ After:
 
 <img width="872" alt="image" src="https://github.com/user-attachments/assets/fb4c935b-c200-4d09-895d-1e0aef4386ca">
 
-CPU Utilization:
+1. CPU Utilization:
+
 After applying the optimizations, CPU usage on the main thread has significantly decreased. The removal of raw string comparisons, replaced by enums, reduced the reliance on strcmp and other string-handling operations, leading to faster execution. Background threading for network requests further reduced CPU strain on the main thread, improving app responsiveness.
 
-Memory Allocations:
+2. Memory Allocations:
+
 Transient memory usage has been notably reduced, with a decrease in temporary memory allocations, particularly during network operations and UI updates. Caching availability results and offloading tasks to background threads helped reduce peak memory usage. Persistent memory usage remains stable, indicating improved memory management without introducing new issues.
 
-Leaks and GPU:
+3. Leaks and GPU:
+
 No memory leaks were detected, confirming continued effective use of ARC. While GPU usage was still not explicitly recorded, the optimization of CPU-bound tasks, especially for UI rendering and animations, likely allowed the system to leverage GPU resources more effectively, resulting in smoother animations and transitions.
 
-Performance Bottlenecks:
+4. Performance Bottlenecks:
+
 The main performance bottlenecks related to dynamic linking and string operations were effectively addressed. With string operations optimized via enums and heavy tasks offloaded to background threads, the app now performs faster with lower initialization times and smoother UI transitions, reducing the impact of animation-related memory spikes.
 
 **Conclusion**:
