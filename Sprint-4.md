@@ -110,6 +110,8 @@ After:
 
 ## c. Post-Optimization Performance Evaluation
 
+<img width="872" alt="image" src="https://github.com/user-attachments/assets/fb4c935b-c200-4d09-895d-1e0aef4386ca">
+
 # 3. Final List of Implemented Features
 ## a. Sprint 2:
 - *esta*
