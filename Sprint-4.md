@@ -110,7 +110,7 @@ After:
 
 ## c. Post-Optimization Performance Evaluation
 
-Overall Scenario Duration:
+**Overall Scenario Duration:**
 
 Pre-Optimization Duration: The scenario took significant time to complete due to heavy string comparisons, redundant network calls, and inefficient memory usage.
 
