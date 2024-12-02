@@ -110,6 +110,12 @@ After:
 
 ## c. Post-Optimization Performance Evaluation
 
+Overall Scenario Duration:
+
+Pre-Optimization Duration: The scenario took significant time to complete due to heavy string comparisons, redundant network calls, and inefficient memory usage.
+
+Post-Optimization Duration: The scenario was almost twice as fast post-optimization. The improved performance is primarily due to reduced CPU usage (from string handling optimizations), faster network calls (by caching availability), and more efficient memory management.
+
 <img width="872" alt="image" src="https://github.com/user-attachments/assets/fb4c935b-c200-4d09-895d-1e0aef4386ca">
 
 1. CPU Utilization:
