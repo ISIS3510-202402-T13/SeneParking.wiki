@@ -108,6 +108,16 @@ After:
 
 **Conclusion**: This optimization is a high-impact improvement for SeneParking.
 
+_**Code changes in ParkingLotDetaill**_
+![image](https://github.com/user-attachments/assets/4b20460f-1696-41ef-bacd-eb98a9b5a97c)
+
+_**Changes in ParkingReservationManager**_
+![image](https://github.com/user-attachments/assets/ebadb43b-8479-4496-a4fd-d905f7504c38)
+
+_**Changes in TimeSelectionView**_
+![image](https://github.com/user-attachments/assets/a50d0037-4bee-42c0-93ed-f42daaaeeb36)
+
+
 ## c. Post-Optimization Performance Evaluation
 
 **Overall Scenario Duration:**
