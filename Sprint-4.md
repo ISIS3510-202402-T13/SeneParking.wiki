@@ -255,67 +255,74 @@ This feature is built to support high concurrency, ensuring accurate spot tracki
 
 ## c. Sprint 4:
 
-### View My Reservations and Cancel Reservation Feature
+### View My Reservations Feature
 
 #### Purpose
-The **My Reservations** feature provides users with a comprehensive view of their parking reservations, categorized into current, upcoming, and past reservations. Users can monitor their parking activities and manage upcoming reservations through a clean, intuitive interface. The cancellation functionality allows users to modify their parking plans flexibly.
+The **View My Reservations** feature provides users with a comprehensive view of their parking reservations, categorized into current, upcoming, and past reservations. Users can monitor their parking activities through a clean, intuitive interface that presents their complete parking history and active sessions.
 
 #### Implementation Overview
-The feature is implemented in the **MyReservationsView**, using SwiftUI and following MVVM architecture patterns. It integrates with Firestore for data persistence and real-time updates, ensuring users always see the latest status of their reservations.
+The feature is implemented in the **MyReservationsView** component of the application, using SwiftUI and following MVVM architecture patterns. It integrates with Firestore for data persistence and real-time updates, ensuring users always see the latest status of their reservations.
 
 #### Feature Details
 
 ##### View Structure
 The view presents reservations in three distinct sections:
 - **Current Reservations**: Active parking sessions
-- **Upcoming Reservations**: Future bookings that can be cancelled
-- **Past Reservations**: Completed or cancelled bookings
+- **Upcoming Reservations**: Future bookings
+- **Past Reservations**: Completed parking sessions
 
 ##### Functionality
 The feature includes:
 - Real-time status updates for all reservations
 - Detailed information display (parking lot name, time, duration, cost)
-- Cancellation capability for upcoming reservations
 - Empty state handling with appropriate messaging
+- Filtering and sorting capabilities
 
 ##### Multi-threading Strategy
 The implementation employs a robust concurrency approach:
 - Uses `@MainActor` for UI updates to ensure thread safety
 - Implements background fetch of reservation data using `URLSession` tasks
-- Employs `DispatchQueue.main.async` for UI updates while performing network operations in the background
-- Utilizes Swift's structured concurrency with async/await for reservation cancellation operations
-- Implements a queue-based system for handling multiple concurrent reservation updates
+- Employs `DispatchQueue.main.async` for UI updates while performing network operations
+- Implements a queue-based system for handling multiple concurrent data updates
 
 ##### Error Handling
 Comprehensive error management includes:
 - Network error detection and user notification
 - Graceful degradation during connectivity issues
-- Validation checks before cancellation operations
-- Clear error messaging for failed operations
+- Clear error messaging for failed data fetches
+- Automatic retry mechanisms for failed operations
 
-### Manage Parking Lot Feature
+### Cancel Reservation Feature
 
 #### Purpose
-The **Manage Parking Lot** feature enables efficient parking lot administration through a user-friendly interface, with robust local storage capabilities for offline access and improved performance.
+The **Cancel Reservation** feature enables users to modify their parking plans flexibly by cancelling upcoming reservations. It provides a straightforward process for managing bookings while ensuring proper system updates and user notification.
 
 #### Implementation Overview
-Implemented through a combination of views including **MainMapView** and supporting components, utilizing Swift's native storage capabilities and Firestore for remote data synchronization.
+The cancellation functionality is implemented within the **MyReservationsView** as a core feature, utilizing Swift's latest concurrency features for reliable transaction processing. It maintains consistent state across the application while handling cancellation requests.
 
 #### Feature Details
 
-##### Local Storage Strategy
-- Implements `OfflineDataManager` singleton for managing cached data
-- Stores frequently accessed parking lot data in `UserDefaults`
-- Maintains a timestamp of last data update
-- Implements automatic cache invalidation after 24 hours
-- Uses a queue-based system for managing cache updates
-- Stores search history for quick access to frequently viewed parking lots
+##### Functionality
+The feature includes:
+- One-click cancellation for upcoming reservations
+- Confirmation dialogs to prevent accidental cancellations
+- Real-time status updates after cancellation
+- Automatic refund initiation when applicable
 
-##### Data Synchronization
-- Periodic background refresh of parking lot data
-- Conflict resolution for concurrent updates
-- Bandwidth-efficient delta updates
-- Automatic retry mechanism for failed synchronization attempts
+##### Multi-threading Strategy
+The cancellation system implements:
+- Utilizes Swift's structured concurrency with async/await for cancellation operations
+- Implements atomic transactions to prevent partial cancellations
+- Manages concurrent cancellation requests through a queue system
+- Ensures database consistency through transaction locks
+
+##### Error Handling
+The cancellation error management includes:
+- Validation checks before cancellation operations
+- Timeout handling for long-running cancellation requests
+- Rollback mechanisms for failed cancellations
+- User notification for cancellation status
+- Recovery procedures for interrupted operations
 
 ### Payment Feature
 
