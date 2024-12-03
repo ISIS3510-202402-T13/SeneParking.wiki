@@ -386,7 +386,6 @@ The implementation includes:
 - Automatic data expiration
 - Secure payment method handling
 
-```markdown
 ### Manage Parking Lot Feature
 
 #### Purpose
