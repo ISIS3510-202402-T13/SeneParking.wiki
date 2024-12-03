@@ -343,20 +343,46 @@ Each feature has ECn strategies that ensures a smooth user experience regardless
 
 
 # 4. Final List of Implemented Views
-## a. Sprint 2:
-- *esta*
-- *esta*
-- *y esta*
 
-## b. Sprint 3:
-- *esta*
-- *esta*
-- *y esta*
+## Authentication Views
 
-## c. Sprint 4:
-- **My Reservations**:
-- **Payments**: Handles the final step of the parking reservation process. It appears after a successful spot reservation and consists of three main sections: a payment summary card displaying reservation details and total amount, a payment method selector with support for cards and digital payments, and a dynamic form that adapts based on the selected payment method. When using card payments, the view presents a form with real-time formatting and validation for card number, expiration date, and CVV, along with the option to save card information for future use. The view maintains the app's existing design language, using consistent colors, spacing, and feedback mechanisms, while adding specific UI elements for payment processing such as loading states during transaction processing and success/failure alerts. Navigation is handled automatically, with the view appearing after reservation confirmation and returning to the main map upon successful payment.
-- **Parking Lot Manager**: (2 views: log into an existing Parking Lot and Manage the Parking Lot)
+**SignInView**: 
+Serves as the main entry point to the application. Features a clean interface with fields for mobile number and password, along with options for password recovery and new account creation. Includes real-time validation, secure credential handling, and a special access path for parking lot owners. The view maintains session state using UserDefaults and provides clear feedback for authentication errors.
+
+**SignUpView**: 
+Handles new user registration with a comprehensive form collecting essential user information. Implements real-time field validation for email format, mobile number length, and password strength. Features age verification through date of birth and special validation for Uniandes student codes. Includes offline support by queuing registration requests when connectivity is unavailable.
+
+**ForgotPasswordView**: 
+Provides password recovery functionality through email or mobile number verification. Features a simple, focused interface that guides users through the recovery process with clear instructions and feedback. Implements input validation and displays appropriate success/error messages while maintaining the app's visual consistency.
+
+## Core Features' Views
+
+**MainMapView**: 
+The central navigation hub of the application, displaying an interactive map with real-time parking spot availability. Implements custom map annotations with color-coding for different parking types (regular/EV), includes a toggle for EV-only spots, and provides real-time location tracking. Features offline support through local caching of parking lot data and visual indicators for connectivity status.
+
+**ParkingLotDetailView**: 
+Provides comprehensive information about a selected parking lot, including availability, pricing, and operating hours. Features an interactive map section, real-time spot availability updates, and a reservation system with time slot selection. Implements notification toggles for lot availability and supports both online and offline viewing of basic lot information.
+
+**TimeSelectionView**: 
+Handles parking duration selection with an intuitive interface for choosing start time and duration. Features a graphical calendar picker, predefined duration options, and custom duration input. Implements real-time availability checking and provides clear feedback about selected time slots and pricing.
+
+**MyReservationsView**:
+Displays user's parking history categorized into current, upcoming, and past reservations. Features reservation management capabilities including cancellation of upcoming bookings. Implements offline support for viewing reservation history and queues cancellation requests when offline.
+
+**PaymentView**: 
+Handles the final step of the parking reservation process. Consists of three main sections: payment summary card, payment method selector, and dynamic payment form. Features real-time card validation, digital payment integration, and secure payment processing. Maintains transaction history and supports offline receipt generation.
+
+### Parking Lot Management Views
+
+**ParkingLotRegistrationView**: 
+Enables parking lot owners to register their facilities in the system. Features comprehensive form validation for all required fields, including geographic coordinates, operating hours, and spot availability. Implements image upload for lot photos and supports offline data collection with later synchronization.
+
+**LicensePlateRecognitionView**: 
+Implements camera-based license plate recognition for automated entry/exit management. Features real-time image processing, plate number extraction, and immediate feedback. Includes manual input fallback and maintains a history of recognized plates for quick future reference.
+
+**ParkingManagerView**: 
+Provides parking lot owners with real-time management capabilities for their facilities. Features live updates of spot availability, pricing adjustments, and operating hours modifications. Includes analytics dashboard for occupancy rates and revenue tracking. Implements offline editing capabilities with synchronization upon connectivity restoration.
+
 
 # 5. Final List of Implemented Business Questions
 ## a. Sprint 2:
