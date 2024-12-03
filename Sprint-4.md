@@ -403,7 +403,11 @@ Each feature has ECn strategies that ensures a smooth user experience regardless
 - How can the app improve user satisfaction and optimize parking space usage by implementing a real-time, concurrent reservation system with validations that ensure availability and prevent double-booking?
 
 ## c. Sprint 4:
-- *esta*
+- Type 1: App's Telemetry
+
+    What is the average CPU usage of the app when performing its usual operations?
+
+    This will help evaluate app performance, understanding how it behaves when correctly used by our users.
 - *esta*
 - *y esta*
 
