@@ -139,14 +139,109 @@ Post-optimization, SeneParking performs significantly better with reduced CPU us
 
 # 3. Final List of Implemented Features
 ## a. Sprint 2:
-- *esta*
-- *esta*
-- *y esta*
+### Map with real-time location
+- **Function**: A blue dot will show the user current location in real-time, working with the mobile device location sensors.
+- **BQ**: Do we have real-time information on the user’s location?
+- **Answer**: Yes, this functionality identifies the user's exact location and displays nearby parking lots on the map, improving the overall parking experience helping him locate himself in the map and nearby parking spots.
+
+### Detailed information for Santo Domingo (SD) parking lots
+- **Function**: Provide detailed information on the status of parking spots in the SD, this includes: availability, price and additional services. 
+- **BQ**: Do we have real-time information on the user’s location?
+- **Answer**: Yes, with this, we can use his location and elaborate based on his context, using real-time location in the SD parking lot and suggest parking spots, we may even include EV spots availability withing the SD.
+
+### Smart Feature: Automated License Plate Recognition for Seamless Parking Access and Payment
+
+- **Function**: This feature integrates advanced license plate recognition technology at parking lot entrances and exits. When a car approaches the entrance, the system quickly scans and recognizes the license plate, automatically opening the barrier for registered users. Upon exit, the system again recognizes the plate, calculates the parking duration, and automatically charges the user's linked account based on the time spent.
+- **BQ**: What percentage of users have clicked on the license plate recognition beta feature for automated entry?
+- **Answer**: This business question helps us gauge user interest and adoption of the new license plate recognition feature. A high percentage of clicks indicates strong user interest, suggesting that the feature is addressing a real need. For example, if 75% of users have clicked on the beta feature, it shows a high level of curiosity and potential adoption, indicating that we should prioritize fully implementing and refining this feature.
+- **Value Addition**: This smart feature enhances the user experience by providing a frictionless, contactless parking process. It eliminates the need for physical tickets or access cards, reducing the potential for lost tickets or forgotten payments. The automatic calculation and charging based on actual parking time ensure fair and transparent billing. Moreover, the system can provide valuable data on parking patterns and usage, allowing for more efficient management of parking resources and potentially informing future expansion decisions.
+
+### Authentication views
+- **Function**: Login and registration views, enabling users to authenticate and securely use the functions withing the app. 
+- **BQ**: Which parking-related feature (spot reservation, real-time availability, or navigation assistance) is used most frequently by our users on a weekly basis?
+- **Answer**: Authentication will allow us to track behaviors and analyze the features the registered user used. That way we can know what feature is most/least used. 
+
+### A pin for SD parking lots on Google Maps
+- **Function**: Displays a pin in Google Maps that indicates the location of the available parking spots in the SD parking lot. Given that it is a parking lot with spots for electronic vehicles it is shown in blue. Parking lots without EV spots are shown in green and full parking lots are shown in red.
+- **BQ**: Do we have real-time information on the user’s location?
+- **Answer**: Yes, as we have the users location, we can display with the red dots only those nearby available parking spots, helping him to successfully and effectively park. 
+
+### Blue pin for EV parking lots
+- **Function**: Displays a green pin in Google Maps that indicates the location of the available EV parking spots in the SD parking lot. 
+- **BQ**: Do we have information on what parking lots have spots available for EV use?
+- **Answer**: Yes, this feature helps EV users identify nearby available spots. Getting rid of the time it takes to locate one. 
 
 ## b. Sprint 3:
-- *esta*
-- *esta*
-- *y esta*
+
+### Parking Lot Registration Feature in SeneParking
+
+#### Purpose
+The **Parking Lot Registration** feature allows parking lot owners to add their parking lot information directly to the SeneParking system. This information includes essential details such as the name, coordinates, availability, EV spots, rates, and operating hours. This feature aims to keep parking information accurate and updated, ultimately improving user experience by providing real-time data.
+
+#### Implementation Overview
+The feature is implemented in the **RegisterParkingLotView**, a dedicated SwiftUI view that owners can access via the "I'm a Parking Lot Owner" button on the SignInView. It uses Firestore as the backend to store and manage the parking lot data.
+
+#### Feature Details
+
+1. **Form Structure**: The form in the RegisterParkingLotView includes the following input fields:
+   - **Parking Lot Name**: Text field for identifying the parking lot.
+   - **Fare per Day**: Number input field to specify daily rates.
+   - **Open and Close Time**: Text fields that accept time in "hh:mmam" or "hh:mmpm" format.
+   - **Available Spots and EV Spots**: Number fields for standard and EV spots, indicating parking capacity.
+   - **Coordinates (Latitude and Longitude)**: Number fields for the parking lot's geographic location.
+   
+2. **Validation**: Each input field has validations that ensure:
+   - All required fields are completed.
+   - Proper formats are followed (e.g., time format for open and close hours).
+   - Data types are appropriate (e.g., integers for available spots and fare).
+   If a field contains invalid input, a descriptive error message appears below that specific field, helping users resolve issues efficiently.
+
+3. **Data Submission**: Upon successful validation, the form sends a **POST request** to Firestore, creating a new entry in the database. The parking lot information is then accessible within the app's map view for end-users.
+
+4. **Error Handling**: If registration fails, users see specific error messages detailing what went wrong. For instance, if network issues prevent saving to Firestore, a network-related error message appears, ensuring users understand the problem without ambiguity.
+
+#### User Flow
+1. **Accessing the Feature**: After signing in, owners navigate to the registration form.
+2. **Inputting Details**: Owners complete the form with their parking lot information.
+3. **Validating and Submitting**: If the data is valid, the form submits to Firestore; otherwise, targeted error messages guide the owner to correct any issues.
+4. **Confirmation**: On success, a confirmation message appears, and the parking lot becomes visible on the map for users.
+
+This feature is built to be adaptable across platforms and could be similarly implemented in Android (Kotlin), ensuring a seamless experience for parking lot owners regardless of device type.
+
+### Parking Lot Reservation Feature in SeneParking
+
+#### Purpose
+The **Parking Lot Reservation** feature allows parking users to book a parking spot on the SeneParking app. This information includes essential details such as the name, coordinates, availability, EV spots, rates, and operating hours for the chosen parking spot. This feature aims to keep parking information accurate and updated, ultimately improving user experience by providing real-time data.
+
+#### Implementation Overview
+The feature is implemented in the **ReserveParkingLotView**, a dedicated SwiftUI view that users can access via the parking lot detail view.
+
+#### Feature Details
+
+1. **Form Structure**: The form in the `ReserveParkingSpotView` includes the following input fields:
+   - **User ID**: Hidden field that captures the user's identifier for reservation tracking.
+   - **Parking Lot ID**: Hidden field that identifies the specific parking lot for the reservation.
+   - **Spot Type**: Dropdown selection for choosing between standard and EV spots.
+   - **Reservation Date and Time**: Date and time pickers that allow users to set their desired reservation period, with time fields in "hh:mmam" or "hh:mmpm" format.
+   - **Duration**: Number input field for specifying the reservation length in hours.
+   
+2. **Validation**: Each input field has validations to ensure:
+   - All required fields are completed accurately.
+   - Proper formats are followed (e.g., time format for reservation start and end times).
+   - The reservation duration does not exceed the parking lot's operating hours.
+   If any field contains invalid input, a descriptive error message appears below that specific field, guiding users in resolving issues quickly.
+
+3. **Data Submission**: Upon successful validation, the form sends a **POST request** to Firestore, creating a new reservation entry in the database. The system checks for spot availability in real-time, ensuring concurrent requests can be handled without double-booking spots.
+
+4. **Error Handling**: If the reservation fails, users receive specific error messages that explain the issue. For example, if a spot becomes unavailable during submission due to concurrent requests, an availability error message appears, prompting the user to select a new time or spot.
+
+#### User Flow
+1. **Accessing the Feature**: After logging in, users navigate to the spot reservation form.
+2. **Inputting Details**: Users complete the form with their reservation details, including selecting the parking spot type, date, and time.
+3. **Validating and Submitting**: If the data is valid, the reservation is submitted to Firestore, with real-time availability checks to prevent double-booking. Otherwise, targeted error messages guide the user in correcting any issues.
+4. **Confirmation**: Upon successful reservation, a confirmation message appears, and the spot is marked as reserved for the specified time, visible on the app's map view.
+
+This feature is built to support high concurrency, ensuring accurate spot tracking even with simultaneous requests, and can be implemented similarly across platforms like Android (Kotlin) for a seamless experience across devices.
 
 ## c. Sprint 4:
 - Cancel Reservation [multi-threading/concurrency strategy]
@@ -155,6 +250,105 @@ Post-optimization, SeneParking performs significantly better with reduced CPU us
   - **Caching Strategy**:
 The feature implements a lightweight caching system using UserDefaults, storing only non-sensitive payment information to enhance user experience while maintaining security. The system caches the last four digits of previously used cards, cardholder names, and a payment history log (limited to the last 10 transactions). This approach allows returning users to quickly select previous payment methods while still requiring secure information (CVV, expiry date) for each transaction. The caching strategy was chosen for its simplicity, built-in persistence, and minimal storage footprint, perfectly suiting the app's needs without compromising security or user privacy.
 - *Note:* Every feature has Eventual Connectivity (ECn) strategies related to it. For the first feature, X does Y. For the second feature, X does Y. For the third feature, X does Y.
+
+## c. Sprint 4:
+# SeneParking Feature Documentation
+
+## View My Reservations and Cancel Reservation Feature
+
+### Purpose
+The **My Reservations** feature provides users with a comprehensive view of their parking reservations, categorized into current, upcoming, and past reservations. Users can monitor their parking activities and manage upcoming reservations through a clean, intuitive interface. The cancellation functionality allows users to modify their parking plans flexibly.
+
+### Implementation Overview
+The feature is implemented in the **MyReservationsView**, using SwiftUI and following MVVM architecture patterns. It integrates with Firestore for data persistence and real-time updates, ensuring users always see the latest status of their reservations.
+
+### Feature Details
+
+#### View Structure
+The view presents reservations in three distinct sections:
+- **Current Reservations**: Active parking sessions
+- **Upcoming Reservations**: Future bookings that can be cancelled
+- **Past Reservations**: Completed or cancelled bookings
+
+#### Functionality
+The feature includes:
+- Real-time status updates for all reservations
+- Detailed information display (parking lot name, time, duration, cost)
+- Cancellation capability for upcoming reservations
+- Empty state handling with appropriate messaging
+
+#### Multi-threading Strategy
+The implementation employs a robust concurrency approach:
+- Uses `@MainActor` for UI updates to ensure thread safety
+- Implements background fetch of reservation data using `URLSession` tasks
+- Employs `DispatchQueue.main.async` for UI updates while performing network operations in the background
+- Utilizes Swift's structured concurrency with async/await for reservation cancellation operations
+- Implements a queue-based system for handling multiple concurrent reservation updates
+
+#### Error Handling
+Comprehensive error management includes:
+- Network error detection and user notification
+- Graceful degradation during connectivity issues
+- Validation checks before cancellation operations
+- Clear error messaging for failed operations
+
+## Manage Parking Lot Feature
+
+### Purpose
+The **Manage Parking Lot** feature enables efficient parking lot administration through a user-friendly interface, with robust local storage capabilities for offline access and improved performance.
+
+### Implementation Overview
+Implemented through a combination of views including **MainMapView** and supporting components, utilizing Swift's native storage capabilities and Firestore for remote data synchronization.
+
+### Feature Details
+
+#### Local Storage Strategy
+- Implements `OfflineDataManager` singleton for managing cached data
+- Stores frequently accessed parking lot data in `UserDefaults`
+- Maintains a timestamp of last data update
+- Implements automatic cache invalidation after 24 hours
+- Uses a queue-based system for managing cache updates
+- Stores search history for quick access to frequently viewed parking lots
+
+#### Data Synchronization
+- Periodic background refresh of parking lot data
+- Conflict resolution for concurrent updates
+- Bandwidth-efficient delta updates
+- Automatic retry mechanism for failed synchronization attempts
+
+## Payment Feature
+
+### Purpose
+The **Payment** feature provides a secure and efficient payment processing system for parking reservations, supporting multiple payment methods and maintaining a history of transactions.
+
+### Implementation Overview
+Implemented through the **PaymentView** and supporting components, the feature handles payment processing, validation, and history management while maintaining high security standards.
+
+## Eventual Connectivity (ECn) Strategies
+
+### My Reservations Feature
+- Caches reservation data locally using `OfflineDataManager`
+- Implements offline queue for cancellation requests
+- Synchronizes data automatically when connectivity is restored
+- Provides visual indicators for offline mode
+- Maintains reservation state consistency across offline periods
+
+### Manage Parking Lot Feature
+- Stores parking lot data locally for offline access
+- Implements background sync when connectivity is available
+- Uses local storage for search history and frequently accessed lots
+- Provides offline-first experience with cached data
+- Updates UI to reflect connectivity status
+
+### Payment Feature
+- Queues payment transactions when offline
+- Stores payment details securely for retry
+- Implements robust error recovery for interrupted payments
+- Maintains transaction logs for reconciliation
+- Provides offline receipt generation
+- Synchronizes payment status when connectivity is restored
+
+Each feature's ECn strategy ensures a smooth user experience regardless of network conditions, with appropriate feedback and data consistency mechanisms in place.
 
 # 4. Final List of Implemented Views
 ## a. Sprint 2:
