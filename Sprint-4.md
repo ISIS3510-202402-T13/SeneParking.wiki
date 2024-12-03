@@ -327,36 +327,92 @@ The cancellation error management includes:
 ### Payment Feature
 
 #### Purpose
-The **Payment** feature provides a secure and efficient payment processing system for parking reservations, supporting multiple payment methods and maintaining a history of transactions.
+The **Payment** feature provides a secure and efficient payment processing system for parking reservations, supporting multiple payment methods (credit/debit cards, Nequi, Daviplata) and maintaining a history of transactions. It ensures a smooth payment experience while maintaining strict security standards and providing offline capabilities.
 
 #### Implementation Overview
-Implemented through the **PaymentView** and supporting components, the feature handles payment processing, validation, and history management while maintaining high security standards.
+The feature is implemented through the **PaymentView** and supported by the **PaymentDataManager** singleton, using SwiftUI and following MVVM architecture patterns. It handles payment processing, validation, and history management while implementing a robust local storage strategy for enhanced user experience.
 
-### Eventual Connectivity (ECn) Strategies
+#### Feature Details
 
-Each feature has ECn strategies that ensures a smooth user experience regardless of network conditions, with appropriate feedback and data consistency mechanisms in place.
+##### View Structure
+The interface consists of three main sections:
+- **Payment Summary**: Displays reservation details and total amount
+- **Payment Method Selection**: Supports cards and digital payment platforms
+- **Dynamic Payment Form**: Adapts based on selected payment method with real-time validation
 
-#### My Reservations Feature
-- Caches reservation data locally using `OfflineDataManager`
-- Implements offline queue for cancellation requests
-- Synchronizes data automatically when connectivity is restored
-- Provides visual indicators for offline mode
-- Maintains reservation state consistency across offline periods
+##### Local Storage Strategy
+The feature implements a sophisticated local storage approach using `PaymentDataManager`:
+- **Cached Payment Methods**:
+  - Stores last four digits of previously used cards
+  - Saves cardholder names for quick refill
+  - Maintains default payment method preferences
+  - Implements automatic cleanup for old payment methods
 
-#### Manage Parking Lot Feature
-- Stores parking lot data locally for offline access
-- Implements background sync when connectivity is available
-- Uses local storage for search history and frequently accessed lots
-- Provides offline-first experience with cached data
-- Updates UI to reflect connectivity status
+- **Transaction History**:
+  - Caches last 10 transactions locally
+  - Stores basic transaction metadata (amount, date, parking lot)
+  - Implements size-limited storage with FIFO eviction
+  - Maintains separate offline transaction queue
 
-#### Payment Feature
-- Queues payment transactions when offline
-- Stores payment details securely for retry
-- Implements robust error recovery for interrupted payments
-- Maintains transaction logs for reconciliation
-- Provides offline receipt generation
-- Synchronizes payment status when connectivity is restored
+- **Security Measures**:
+  - Never stores complete card numbers
+  - Encrypts sensitive payment data
+  - Implements secure data clearing
+  - Uses keychain for sensitive information
+
+##### Functionality
+The feature includes:
+- Real-time payment validation
+- Multiple payment method support
+- Transaction history viewing
+- Saved payment method management
+- Auto-fill capabilities for returning users
+- Offline transaction queuing
+
+##### Error Handling
+Comprehensive error management includes:
+- Payment validation errors
+- Network transaction failures
+- Concurrent payment processing
+- Storage capacity management
+- Data corruption recovery
+- Timeout handling
+
+#### Security Considerations
+The implementation includes:
+- PCI compliance measures
+- Secure data transmission
+- Encrypted local storage
+- Automatic data expiration
+- Secure payment method handling
+
+### Manage Parking Lot Feature
+
+#### Purpose
+The **Manage Parking Lot** feature provides parking lot owners with a comprehensive interface to monitor and update their parking facilities' information. It implements efficient caching mechanisms to handle facility identifiers and ensure smooth operation even with complex database references.
+
+#### Implementation Overview
+The feature is implemented through multiple components including the **ParkingLotRegistrationView** and supported by the **OfflineDataManager** singleton. It follows MVVM architecture patterns and implements a robust caching system for handling complex database identifiers and facility data.
+
+#### Feature Details
+
+##### Caching Strategy
+The feature implements a sophisticated caching system through `OfflineDataManager`:
+
+- **Identifier Caching**:
+ - Stores complex Firestore parking lot IDs (e.g., "jed87hwubc87n") locally
+ - Maps readable names to complex IDs for quick lookup
+ - Implements automatic validation of cached IDs
+ - Maintains last access timestamp for cache management
+
+- **Data Structure**:
+```swift
+struct CachedParkingLot {
+   let id: String           // Complex Firestore ID
+   let readableName: String // User-friendly identifier
+   let lastAccessed: Date   // For cache management
+   let expiresAt: Date     // Cache validity period
+}
 
 
 # 4. Final List of Implemented Views
