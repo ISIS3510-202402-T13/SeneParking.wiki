@@ -431,7 +431,11 @@ Provides parking lot owners with real-time management capabilities for their fac
 
     It focuses on enhancing the user experience through a real-time system (concurrent validations improve reliability and reduce errors), while also optimizing parking space utilization through better data handling.
 
-- How can the app improve user satisfaction and optimize parking space usage by implementing a real-time, concurrent reservation system with validations that ensure availability and prevent double-booking?
+- Type: Combination (Type 5: Combination of Type 2 and Type 4)
+
+    How can the app improve user satisfaction and optimize parking space usage by implementing a real-time, concurrent reservation system with validations that ensure availability and prevent double-booking?
+
+    Looks to enhance user satisfaction (Type 2) by ensuring reservations are accurate and reliable. It also deals with data-driven optimization (Type 4), focusing on how concurrent validations help manage parking space availability efficiently, preventing double-bookings and improving overall system performance.
 
 ## c. Sprint 4:
 - Type 1: App's Telemetry
