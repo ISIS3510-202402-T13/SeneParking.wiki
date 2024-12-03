@@ -517,6 +517,35 @@ Implements camera-based license plate recognition for automated entry/exit manag
 **ParkingManagerView**: 
 Provides parking lot owners with real-time management capabilities for their facilities. Features live updates of spot availability, pricing adjustments, and operating hours modifications. Includes analytics dashboard for occupancy rates and revenue tracking. Implements offline editing capabilities with synchronization upon connectivity restoration.
 
+## Eventual Connectivity (ECn) Strategies
+
+Each feature's ECn strategies ensure a smooth user experience regardless of network conditions, with appropriate feedback and data consistency mechanisms in place.
+
+### My Reservations Feature
+
+- Caches reservation data locally using OfflineDataManager
+- Implements offline queue for cancellation requests
+- Synchronizes data automatically when connectivity is restored
+- Provides visual indicators for offline mode
+- Maintains reservation state consistency across offline periods
+
+### Manage Parking Lot Feature
+
+- Stores parking lot data locally for offline access
+- Implements background sync when connectivity is available
+- Uses local storage for search history and frequently accessed lots
+- Provides offline-first experience with cached data
+- Updates UI to reflect connectivity status
+
+### Payment Feature
+
+- Queues payment transactions when offline
+- Stores payment details securely for retry
+- Implements robust error recovery for interrupted payments
+- Maintains transaction logs for reconciliation
+- Provides offline receipt generation
+- Synchronizes payment status when connectivity is restored
+
 
 # 5. Final List of Implemented Business Questions
 ## a. Sprint 2:
