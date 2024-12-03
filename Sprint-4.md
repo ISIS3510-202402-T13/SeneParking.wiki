@@ -386,6 +386,7 @@ The implementation includes:
 - Automatic data expiration
 - Secure payment method handling
 
+```markdown
 ### Manage Parking Lot Feature
 
 #### Purpose
@@ -400,19 +401,83 @@ The feature is implemented through multiple components including the **ParkingLo
 The feature implements a sophisticated caching system through `OfflineDataManager`:
 
 - **Identifier Caching**:
- - Stores complex Firestore parking lot IDs (e.g., "jed87hwubc87n") locally
- - Maps readable names to complex IDs for quick lookup
- - Implements automatic validation of cached IDs
- - Maintains last access timestamp for cache management
+  - Stores complex Firestore parking lot IDs (e.g., "jed87hwubc87n") locally
+  - Maps readable names to complex IDs for quick lookup
+  - Implements automatic validation of cached IDs
+  - Maintains last access timestamp for cache management
 
 - **Data Structure**:
 ```swift
 struct CachedParkingLot {
-   let id: String           // Complex Firestore ID
-   let readableName: String // User-friendly identifier
-   let lastAccessed: Date   // For cache management
-   let expiresAt: Date     // Cache validity period
+    let id: String           // Complex Firestore ID
+    let readableName: String // User-friendly identifier
+    let lastAccessed: Date   // For cache management
+    let expiresAt: Date     // Cache validity period
 }
+```
+
+- **Cache Management**:
+  - Implements LRU (Least Recently Used) eviction policy
+  - Maintains maximum of 10 most recently accessed lots
+  - Automatic cleanup of expired cache entries
+  - Background synchronization of cached data
+
+##### View Structure
+The management interface includes:
+- Dashboard with key metrics
+- Real-time spot availability management
+- Operating hours configuration
+- Pricing adjustment controls
+- Historical data visualization
+
+##### Functionality
+Core features include:
+- Real-time spot status updates
+- Operating hours modification
+- Pricing adjustments
+- Analytics dashboard
+- Revenue tracking
+- Occupancy monitoring
+
+##### Error Handling
+Comprehensive error management:
+- Cache miss handling
+- ID validation errors
+- Network synchronization failures
+- Concurrent modification conflicts
+- Data inconsistency resolution
+- Automatic error recovery
+
+#### Usage Example
+```swift
+// Example of ID caching in use
+class ParkingLotManager {
+    func loadParkingLot(name: String) -> ParkingLot? {
+        // First check local cache for complex ID
+        if let cachedId = OfflineDataManager.shared.getCachedParkingLotId(forName: name) {
+            return fetchParkingLotDetails(id: cachedId)
+        }
+        
+        // If not in cache, fetch from network and cache
+        let parkingLot = fetchFromNetwork(name: name)
+        if let lot = parkingLot {
+            OfflineDataManager.shared.cacheParkingLotId(lot.id, forName: name)
+        }
+        return parkingLot
+    }
+}
+```
+
+#### Security Considerations
+The implementation ensures:
+- Secure storage of facility data
+- Access control validation
+- Audit logging of changes
+- Data integrity checks
+- Secure cache management
+```
+
+This feature maintains a balance between efficient data access through caching and secure facility management. The caching strategy specifically addresses the challenge of working with complex Firestore IDs by providing a more manageable local reference system. Would you like me to elaborate on any aspect of the caching implementation or other features?
 
 
 # 4. Final List of Implemented Views
