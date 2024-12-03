@@ -408,8 +408,18 @@ Each feature has ECn strategies that ensures a smooth user experience regardless
     What is the average CPU usage of the app when performing its usual operations?
 
     This will help evaluate app performance, understanding how it behaves when correctly used by our users.
-- *esta*
-- *y esta*
+
+- Type 2: Direct User Experience Improvement
+
+    Can we provide our users with reliable and accurate information regarding prices and how they compare to other options in their area of interest?
+
+    This directly analyzes how capable our app is of providing users with really important information.
+
+- Type 4: Benefits from Data
+
+    What are the peak usage hours for the parking reservation feature, and how can this data help optimize parking spot allocation?
+
+    This data can inform capacity planning and promotional strategies, ensuring efficient parking space utilization and revenue growth
 
 # 6. Ethics Video
 
