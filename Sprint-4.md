@@ -244,40 +244,31 @@ The feature is implemented in the **ReserveParkingLotView**, a dedicated SwiftUI
 This feature is built to support high concurrency, ensuring accurate spot tracking even with simultaneous requests, and can be implemented similarly across platforms like Android (Kotlin) for a seamless experience across devices.
 
 ## c. Sprint 4:
-- Cancel Reservation [multi-threading/concurrency strategy]
-- Manage a Parking Lot [local storage strategy by saving Parking Lot id]
-- **Payments**: The SeneParking payment system provides a streamlined process for users to pay for their parking reservations. The feature supports multiple payment methods including credit/debit cards and digital payment platforms (Nequi and Daviplata), with real-time validation and clear feedback. Users can view their payment summary, including duration and total amount, before confirming their transaction. The interface guides users through the payment process with intuitive form progression and clear error messages, ensuring a smooth experience from reservation to payment completion.
-  - **Caching Strategy**:
-The feature implements a lightweight caching system using UserDefaults, storing only non-sensitive payment information to enhance user experience while maintaining security. The system caches the last four digits of previously used cards, cardholder names, and a payment history log (limited to the last 10 transactions). This approach allows returning users to quickly select previous payment methods while still requiring secure information (CVV, expiry date) for each transaction. The caching strategy was chosen for its simplicity, built-in persistence, and minimal storage footprint, perfectly suiting the app's needs without compromising security or user privacy.
-- *Note:* Every feature has Eventual Connectivity (ECn) strategies related to it. For the first feature, X does Y. For the second feature, X does Y. For the third feature, X does Y.
 
-## c. Sprint 4:
-# SeneParking Feature Documentation
+### View My Reservations and Cancel Reservation Feature
 
-## View My Reservations and Cancel Reservation Feature
-
-### Purpose
+#### Purpose
 The **My Reservations** feature provides users with a comprehensive view of their parking reservations, categorized into current, upcoming, and past reservations. Users can monitor their parking activities and manage upcoming reservations through a clean, intuitive interface. The cancellation functionality allows users to modify their parking plans flexibly.
 
-### Implementation Overview
+#### Implementation Overview
 The feature is implemented in the **MyReservationsView**, using SwiftUI and following MVVM architecture patterns. It integrates with Firestore for data persistence and real-time updates, ensuring users always see the latest status of their reservations.
 
-### Feature Details
+#### Feature Details
 
-#### View Structure
+##### View Structure
 The view presents reservations in three distinct sections:
 - **Current Reservations**: Active parking sessions
 - **Upcoming Reservations**: Future bookings that can be cancelled
 - **Past Reservations**: Completed or cancelled bookings
 
-#### Functionality
+##### Functionality
 The feature includes:
 - Real-time status updates for all reservations
 - Detailed information display (parking lot name, time, duration, cost)
 - Cancellation capability for upcoming reservations
 - Empty state handling with appropriate messaging
 
-#### Multi-threading Strategy
+##### Multi-threading Strategy
 The implementation employs a robust concurrency approach:
 - Uses `@MainActor` for UI updates to ensure thread safety
 - Implements background fetch of reservation data using `URLSession` tasks
@@ -285,24 +276,24 @@ The implementation employs a robust concurrency approach:
 - Utilizes Swift's structured concurrency with async/await for reservation cancellation operations
 - Implements a queue-based system for handling multiple concurrent reservation updates
 
-#### Error Handling
+##### Error Handling
 Comprehensive error management includes:
 - Network error detection and user notification
 - Graceful degradation during connectivity issues
 - Validation checks before cancellation operations
 - Clear error messaging for failed operations
 
-## Manage Parking Lot Feature
+### Manage Parking Lot Feature
 
-### Purpose
+#### Purpose
 The **Manage Parking Lot** feature enables efficient parking lot administration through a user-friendly interface, with robust local storage capabilities for offline access and improved performance.
 
-### Implementation Overview
+#### Implementation Overview
 Implemented through a combination of views including **MainMapView** and supporting components, utilizing Swift's native storage capabilities and Firestore for remote data synchronization.
 
-### Feature Details
+#### Feature Details
 
-#### Local Storage Strategy
+##### Local Storage Strategy
 - Implements `OfflineDataManager` singleton for managing cached data
 - Stores frequently accessed parking lot data in `UserDefaults`
 - Maintains a timestamp of last data update
@@ -310,37 +301,39 @@ Implemented through a combination of views including **MainMapView** and support
 - Uses a queue-based system for managing cache updates
 - Stores search history for quick access to frequently viewed parking lots
 
-#### Data Synchronization
+##### Data Synchronization
 - Periodic background refresh of parking lot data
 - Conflict resolution for concurrent updates
 - Bandwidth-efficient delta updates
 - Automatic retry mechanism for failed synchronization attempts
 
-## Payment Feature
+### Payment Feature
 
-### Purpose
+#### Purpose
 The **Payment** feature provides a secure and efficient payment processing system for parking reservations, supporting multiple payment methods and maintaining a history of transactions.
 
-### Implementation Overview
+#### Implementation Overview
 Implemented through the **PaymentView** and supporting components, the feature handles payment processing, validation, and history management while maintaining high security standards.
 
-## Eventual Connectivity (ECn) Strategies
+### Eventual Connectivity (ECn) Strategies
 
-### My Reservations Feature
+Each feature has ECn strategies that ensures a smooth user experience regardless of network conditions, with appropriate feedback and data consistency mechanisms in place.
+
+#### My Reservations Feature
 - Caches reservation data locally using `OfflineDataManager`
 - Implements offline queue for cancellation requests
 - Synchronizes data automatically when connectivity is restored
 - Provides visual indicators for offline mode
 - Maintains reservation state consistency across offline periods
 
-### Manage Parking Lot Feature
+#### Manage Parking Lot Feature
 - Stores parking lot data locally for offline access
 - Implements background sync when connectivity is available
 - Uses local storage for search history and frequently accessed lots
 - Provides offline-first experience with cached data
 - Updates UI to reflect connectivity status
 
-### Payment Feature
+#### Payment Feature
 - Queues payment transactions when offline
 - Stores payment details securely for retry
 - Implements robust error recovery for interrupted payments
@@ -348,7 +341,6 @@ Implemented through the **PaymentView** and supporting components, the feature h
 - Provides offline receipt generation
 - Synchronizes payment status when connectivity is restored
 
-Each feature's ECn strategy ensures a smooth user experience regardless of network conditions, with appropriate feedback and data consistency mechanisms in place.
 
 # 4. Final List of Implemented Views
 ## a. Sprint 2:
